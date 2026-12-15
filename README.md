@@ -1,250 +1,308 @@
-<div align="right">
-    This page also in:
-    <a title="Русский" href="README_ru-ru.md"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Russia.svg" height="11px"/></a>
-    <a title="Italiano" href="README_it-it.md"><img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Italy.svg" height="11px"/></a>
-    <a title="Українська" href="README_uk-ua.md"><img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Ukraine.svg" height="11px"/></a>
+🌐 [English](/README.md) | [Русский](/README_ru-ru.md)
+
+<div align="center">
+
+<img src="./img/SophiApp.svg" alt="SophiApp for Windows" width="350">
+
+# SophiApp for Windows
+
+The next chapter of [Sophia Script for Windows](https://github.com/farag2/Sophia-Script-for-Windows): an app for fine-tuning Windows 11
+
+Made with <img src="./img/heart.svg" height="17px"/> of Windows
+
+<kbd>
+	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/Sophia-Community/SophiApp.svg?variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/github/release/Sophia-Community/SophiApp.svg?variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+<kbd>
+	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Windows%2011.svg?logo=windows11&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Windows%2011.svg?logo=windows11&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+<kbd>
+	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Since%202021.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Since%202021.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+
+<br>
+
+<kbd>
+	<a href="https://github.com/Sophia-Community/SophiApp/releases">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/Sophia-Community/SophiApp.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/github/downloads/Sophia-Community/SophiApp.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+
+<br>
+
+<kbd>
+	<a href="https://t.me/sophianews">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Sophia%20News.svg?logo=telegram&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Sophia%20News.svg?logo=telegram&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+<kbd>
+	<a href="https://t.me/sophia_chat">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Sophia%20Chat.svg?logo=telegram&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Sophia%20Chat.svg?logo=telegram&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+<kbd>
+	<a href="https://discord.gg/sSryhaEv79">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Discord.svg?logo=discord&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Discord.svg?logo=discord&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+
+<br>
+<br>
+
+<kbd>
+	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Download.svg?logo=download&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Download.svg?logo=download&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+
+<br>
+<br>
+
+<img src="./img/Privacy.png" width='800' alt="SophiApp for Windows">
+
 </div>
 
-# SophiApp. The next chapter of the [Sophia Script](https://github.com/farag2/Sophia-Script-for-Windows) project
-
-<img src="https://raw.githubusercontent.com/Sophia-Community/SophiApp/master/img/sophiapp_big.svg" alt="Sophia Script" width='350' align="right">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Windows_10_Logo.svg" height="30px"/> &emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Windows_11_logo.svg" height="30px"/> &emsp; <a href="https://pvs-studio.com/pvs-studio"><img src="https://cdn.pvs-studio.com/static/images/logo/pvs_logo_7.svg" height="50px"/></a>
-
-<p align="left">
-  <a href="https://github.com/Sophia-Community/SophiApp/actions"><img src="https://img.shields.io/github/actions/workflow/status/Sophia-Community/SophiApp/SophiApp.yml?label=GitHub%20Actions&logo=GitHub"></a> <a href="https://github.com/Sophia-Community/SophiApp/commits/main"><img src="https://img.shields.io/github/commit-activity/m/Sophia-Community/SophiApp?label=Commits&style=flat"></a>
-
-  <a href="https://github.com/Sophia-Community/sophiapp/releases/latest"><img src="https://img.shields.io/github/v/release/Sophia-Community/SophiApp"></a>
-  <a href="https://github.com/Sophia-Community/sophiapp/releases"><img src="https://img.shields.io/github/v/release/Sophia-Community/SophiApp?include_prereleases&label=pre-release&style=flat"></a>
-  <a href="https://github.com/Sophia-Community/sophiapp/releases"><img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/farag2/c9f6b02ff4037050dcaade30c574bac7/raw/SophiApp.json"></a>
-
-  <a href="https://github.com/Sophia-Community/sophiapp/releases"><img src="https://img.shields.io/github/downloads/Sophia-Community/sophiapp/total?label=downloads%20%28since%20September%202021%29"></a>
-  <a href="https://community.chocolatey.org/packages/sophiapp"><img src="https://img.shields.io/chocolatey/dt/sophiapp?color=blue&label=chocolatey%20package"></a>
-
-  <a href="https://www.linkedin.com/in/vladimir-nameless-132745a1"><img src="https://img.shields.io/badge/UI/UX%20by-Vladimir%20Nameless-blue?style=flat&logo=linkedin"></a>
-  <a href="https://www.linkedin.com/in/наталия-гуменюк-ba4a04161"><img src="https://img.shields.io/badge/Logo%20by-Natalia-blue?style=flat&logo=linkedin"></a>
-  <img src="https://img.shields.io/badge/Made%20with-149ce2.svg?color=149ce2"><img src="https://raw.githubusercontent.com/Sophia-Community/SophiApp/master/img/heart.svg" height="17px"/>
-
-  [telegram-news-badge]: https://img.shields.io/badge/Sophia%20News-Telegram-blue?style=flat&logo=Telegram
-  [telegram-news]: https://t.me/sophianews
-  [telegram-group]: https://t.me/sophia_chat
-  [telegram-group-badge]: https://img.shields.io/badge/Sophia%20Chat-Telegram-blue?style=flat&logo=Telegram
-
-  [![Telegram][telegram-news-badge]][telegram-news]
-  [![Telegram][telegram-group-badge]][telegram-group]
-
-  [discord-news-badge]: https://discordapp.com/api/guilds/1006179075263561779/widget.png?style=shield
-  [discord-link]: https://discord.gg/sSryhaEv79
-
-  [![Discord][discord-news-badge]][discord-link]
-</p>
-
-<p align="left">
-  <img title="English" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Flag_of_the_United_Kingdom_(1-2).svg" height="20px"/>
-  &nbsp;
-  <img title="中国人" src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People's_Republic_of_China.svg" height="20px"/>
-  &nbsp;
-  <img title="Deutsch" src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Flag_of_Germany.svg" height="20px"/>
-  &nbsp;
-  <img title="Français" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Flag_of_France.svg" height="20px"/>
-  &nbsp;
-  <img title="Italiano" src="https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Italy.svg" height="20px"/>
-  &nbsp;
-  <img title="Русский" src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Russia.svg" height="20px"/>
-  &nbsp;
-  <img title="Українська" src="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Ukraine.svg" height="20px"/>
-  &nbsp;
-  <img title="Türkçe" src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Turkey.svg" height="20px"/>
-  &nbsp;
-  <img title="Español" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Flag_of_Spain.svg" height="20px"/>
-  &nbsp;
-  <img title="Português" src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Portugal.svg" height="20px"/>
-  &nbsp;
-  <img title="Magyar" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Flag_of_Hungary.svg" height="20px"/>
-  &nbsp;
-  <img title="Polski" src="https://upload.wikimedia.org/wikipedia/commons/1/12/Flag_of_Poland.svg" height="20px"/>
-</p>
-
-***
-
-<a href="https://github.com/Sophia-Community/SophiApp/releases/latest"><img src="https://raw.githubusercontent.com/Sophia-Community/SophiApp/refs/heads/dev-SophiApp2/img/get-it-on-github.svg" width="50%" height="50%"></a>
-
-***
-
-<p align="center">
-    •
-    <a href="#donations">Donations</a>
-    •
-    <a href="#system-requirements">System Requirements</a>
-    •
-    <a href="#installation">Installation</a>
-    •
-    <a href="#key-features">Key features</a>
-    •
-    <a href="#videos">Videos</a>
-    •
-    <a href="#screenshots">Screenshots</a>
-    •
-    <a href="#addendum">Addendum</a>
-    •
-    <a href="#translating">Translating</a>
-    •
-    <a href="#media">Media</a>
-    •
-    <a href="https://github.com/Sophia-Community/SophiApp/blob/master/CHANGELOG.md">Changelog</a>
-</p>
-
-***
-
-> [!CAUTION]  
-> **Please avoid using Sophia 1.0.97**
->
-> Sophia 1.0.97 is deprecated. Please avoid using it until `SophiApp 2.0 | Daria` will be release (2025 H2). Follow the development in a test branch [here](https://github.com/Sophia-Community/SophiApp/commits/dev-SophiApp2). [Details](https://t.me/SophiaNews/3897).
-
-## About SophiApp
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size30&pause=1000&width=435&lines=Made+with+%E2%9D%A4%EF%B8%8F+of+Windows%C2%AE)
-
-> **Note**: `SophiApp` is a free, open-source app for fine-tuning `Windows 10` & `Windows 11`. It offers a modern UI/UX, more than 130 unique tweaks, and shows how Windows can be configured without making any harm to Windows.
-
-## Donations
-
-<a href="https://yoomoney.ru/to/4100116615568835"><img src="https://yoomoney.ru/i/shop/iomoney_logo_color_example.png" width=220px height=46px align="left"></a>
-<a href="https://ko-fi.com/farag"><img src="https://www.ko-fi.com/img/githubbutton_sm.svg" width=220px height=46px align="left"></a>
-
-| ![ko-fi](https://img.shields.io/badge/tether-168363?style=for-the-badge&logo=tether&logoColor=white) |
-|:----------------------------------------------------------------------------------------------------:|
-|                                             USDT (TRC20)                                             |
-|                                 `TQtMjdocUWbKAeg1kLtB4ApjAVHt1v8Rtf`                                 |
-
-### System Requirements
-
-|             Version             |   Marketing name    |    Build    | Arch |         Editions         |
-|:-------------------------------:|:-------------------:|:-----------:|:----:|:------------------------:|
-| Windows 11 Insider Preview 23H2 | 2023 Update         | 25206+      |      | Home/Pro/Enterprise      |
-| Windows 11 22H2                 | 2022 Update         | 22621+      |      | Home/Pro/Enterprise      |
-| Windows 11 21H2                 |                     | 22000.739+  |      | Home/Pro/Enterprise      |
-| Windows 10 22H2                 | 2022 Update         | 19045.2006+ | x64  | Home/Pro/Enterprise      |
-| Windows 10 21H2                 | October 2021 Update | 19044.1706+ | x64  | Home/Pro/Enterprise/LTSC |
-
-> **Note**: Check out the [Windows 10](https://support.microsoft.com/en-us/topic/windows-10-update-history-857b8ccb-71e4-49e5-b3f6-7073197d98fb), [Windows 11](https://support.microsoft.com/topic/windows-11-update-history-a19cd327-b57f-44b9-84e0-26ced7109ba9), and [Windows 11 Insider Preview](https://docs.microsoft.com/en-us/windows-insider/flight-hub/) release history.
-
-## Installation
-
-### Download SophiApp via PowerShell/Chocolatey/Scoop
-
-Download the always latest SophiApp archive by invoking (`not as administrator too`) in PowerShell
-
-```powershell
-irm app.sophi.app -useb | iex
-```
-
-[Chocolatey](https://community.chocolatey.org/packages/sophiapp)
-
-```powershell
-choco install sophiapp --confirm
-```
-
-[Scoop](https://scoop.sh/#/apps?q=sophiapp&s=2&d=1&o=true)
-
-```powershell
-scoop bucket add extras
-scoop install sophiapp
-```
-
-[Beta versions](https://github.com/Sophia-Community/SophiApp/releases)
-
-> **Note**: `SophiApp` is fully portable: it doesn't have any config (yet) and doesn't save any data into the registry. Just extract the `SophiApp` folder with `Bin` folder and `SophiApp.exe.config` file, and run `SophiApp.exe`.
-
-***
-
-### Warning
-
-* It's allowed to be logged in as one admin user only during application startup.
-* 🔥🔥🔥`SophiApp` may not work on a homebrew Windows. Especially, if the homebrew image was created by OS makers being all thumbs who break Microsoft Defender and disable OS telemetry by purposely uprooting system components
+> [!IMPORTANT]
+> `SophiApp for Windows` is going to get a paid Pro edition. The Free edition stays free. Stay tuned: the start of sales will be announced in [Sophia News](https://t.me/sophianews).
 
 ## Key features
 
-* 130+ tweaks.
-* Configure your Windows by officially documented methods.
-* SophiApp has a dynamically rendered UI—nothing is hardcoded. 👻
-* SophiApp displays the current state of every feature for your Windows.
-* `SophiApp` uses the [MVVM](https://en.wikipedia.org/wiki/Model-view-viewmodel) pattern.
-* Multithreading support.
-* Checked by the [static analyzer](https://pvs-studio.com/pvs-studio), the license for which by courtesy of PVS-Studio.
-  * Big thanks to them for providing us the [license](https://pvs-studio.com/en/order/open-source-license).
-* All builds are compiled in cloud via [GitHub Actions](https://github.com/Sophia-Community/SophiApp/actions)
-  * You may compare a zip archive hash sum on the release page with the hash in cloud console in the `Compress Files` category to be sure that the archive wasn't spoofed (you have to be logged into your GitHub account to be able to view Actions logs);
-* High resolutions support.
-* Built-in search engine.
-  * Functions can be found by searching their headers and descriptions.
-* Dark & light themes support.
-  * The app can change its' theme instantly when you change your default Windows theme mode for apps.
-* Configure Privacy & Telemetry.
-* Configure UI & Personalization of your system.
-* Install the latest `Microsoft Visual C++ Redistributable Packages 2015–2022 x86/x64`;
-* Install the latest `.NET Desktop Runtime 7 x86/x64`;
-* Uninstall OneDrive "correctly".
-* Uninstall UWP apps using a dynamically rendered list of apps with localized packages names and native icons.
-* Download and install the [HEVC Video Extensions from Device Manufacturer](https://www.microsoft.com/p/hevc-video-extensions-from-device-manufacturer/9n4wgh0z6vhq) to let you open .heic and .heif formats.
-* Create a scheduled task to clean up Windows unused files and updates using a native toast notification.
-  * A native toast notification will be displayed where you can choose to snooze, run the cleanup task or dismiss.
-* Configure Windows Security.
-* The ability to copy functions' descriptions or headers.
-* Many unique tweaks.
+* `SophiApp for Windows` takes care of your Windows stability: it checks Windows every time it starts and warns you if it detects a problem
+* More than 110 settings to configure Windows using Microsoft's officially documented ways without harming the system
+  * The app shows the current state of every setting on your PC
+  * Every setting can be returned to the Windows default: one by one, or all at once
+* Nothing is changed until you select `Apply`, and the app offers to create a restore point first
+* [Presets](#presets): the ready-made `Gamer` and `Full`, and your own, which you export to a JSON file and import on another PC
+* [Command line](#command-line) for an unattended setup
+* Portable: one file, no installation
+* The app does not change game files and does not interfere with anti-cheats such as [VAC](https://help.steampowered.com/faqs/view/571A-97DA-70E9-FF74#whatisvac) and Easy Anti-Cheat
+* Configure Windows privacy, security, and personalization: File Explorer, the taskbar, Start, appearance
+* Configure Windows AI: Recall, Click to Do, Copilot in Notepad, Paint, Microsoft 365 apps, and Microsoft Edge
+* Uninstall UWP apps showing their localized names and icons
+* Uninstall OneDrive
+* Applied registry policies are displayed in the Local Group Policy Editor snap-in (gpedit.msc)
+* Enable DNS-over-HTTPS using
+  * [Cloudflare DNS](https://developers.cloudflare.com/1.1.1.1/setup/windows/)
+  * [Google Public DNS](https://developers.google.com/speed/public-dns/docs/using)
+  * [Quad9 DNS](https://quad9.net/service/service-addresses-and-features/)
+  * [AdGuard DNS](https://adguard-dns.io/public-dns.html)
+  * [OpenDNS](https://www.cisco.com/c/en/us/support/docs/security/umbrella/224705-configure-dns-over-https-doh-with.html)
+* Change the location of user folders: Desktop, Documents, Downloads, Music, Pictures, Videos
+* Install the free `Windows 11 Cursors Concept` cursors (light and dark) from [Jepri Creations](https://www.deviantart.com/jepricreations/art/Windows-11-Cursors-Concept-886489356)
+* Set a default app for a file type without the `How do you want to open this file?` pop-up
+* Install a WSL Linux distribution
+* Create scheduled tasks with a [native toast notification](#screenshots)
+  * `Windows Cleanup` to clean up unused files and Windows Update files
+  * `SoftwareDistribution` to clean up `%SystemRoot%\SoftwareDistribution\Download`
+  * `Temp` to clean up temporary folders and files
+* Install the latest Microsoft Visual C++ Redistributable Packages 2017–2026 x86/x64
+* Install the latest .NET Desktop Runtime 10, 11
+* Built-in search by the names and descriptions of the settings
+* Light and dark themes
+* English and Russian UI
 
-## Videos
+## Table of Contents
 
-[![YT](https://img.youtube.com/vi/J0cvbVG9TGw/2.jpg)](https://www.youtube.com/watch?v=J0cvbVG9TGw&t=387s) [![YT](https://img.youtube.com/vi/CyA-oAkybFo/2.jpg)](https://www.youtube.com/watch?v=CyA-oAkybFo)
+* [Key features](#key-features)
+* [Editions](#editions)
+* [How to download](#how-to-download)
+* [How to use](#how-to-use)
+  * [Presets](#presets)
+  * [How to revert changes](#how-to-revert-changes)
+  * [Command line](#command-line)
+* [System Requirements](#system-requirements)
+* [Screenshots](#screenshots)
+* [Privacy](#privacy)
+* [How to translate](#how-to-translate)
+* [Media](#media)
+* [Acknowledgements](#acknowledgements)
+* [Changelog](CHANGELOG.md)
+
+## Editions
+
+|                                                              | Free | Pro |
+|:-------------------------------------------------------------|:----:|:---:|
+| `Privacy`, `Personalization`, `Security`, `Context menu` pages | ✔   | ✔   |
+| Search, restore points                                       | ✔    | ✔   |
+| Returning any setting to the Windows default                 | ✔    | ✔   |
+| `System`, `UWP \| Gaming`, `Task Scheduler` pages             |      | ✔   |
+| Presets: ready-made, import, and export                      |      | ✔   |
+| Applying presets from the command line                       |      | ✔   |
+
+* The Free edition is and stays free, for personal and for business use. It shows the Pro pages too, so you can look through their settings
+* Pro is not on sale yet. It will be a one-time purchase, not a subscription
+* One license will cover one PC. For several PCs, several licenses bought in one order will come with one key for all of them
+* A license will include 12 months of updates. Every version released within these months will stay Pro forever
+* Both editions check Windows in the same way when they start, and a license will not turn these checks off
+* The license agreement, the privacy policy, and the refund policy are in the app: `Settings` → `Legal`
+
+Stay tuned: the price and the start of sales will be announced in [Sophia News](https://t.me/sophianews).
+
+## How to download
+
+Download the app from the [release page](https://github.com/Sophia-Community/SophiApp/releases/latest). It is one portable file: no installation is needed.
+
+> [!NOTE]
+> `SophiApp` 1.x is deprecated and is no longer updated.
+
+## How to use
+
+* Run the app and confirm the User Account Control prompt
+* The app checks Windows first. If it detects a problem, it tells you what is wrong and how to fix it
+* On the first run, read and accept the license agreement and the privacy policy
+* Go through the pages and choose the settings. The app shows the current state of every setting, and nothing is changed yet
+* Select `Apply`. The app lists what will be changed and offers to create a restore point
+
+> [!WARNING]
+> The app does not start on Windows whose components are removed or broken, for example Microsoft Defender or the UWP components, and after the tweakers that are known to damage Windows. This is common for homebrew Windows images.
+
+### Presets
+
+A preset chooses a ready-made list of settings on their pages. Nothing is applied until you select `Apply`.
+
+* `Gamer`: the settings that matter in games
+* `Full`: the whole recommended set of settings
+* Your own preset: choose the settings, then `Presets` → `Export the current settings as a preset`. The JSON file can be imported on another PC or passed to the command line
+
+### How to revert changes
+
+* Every setting shows its current state, so you can change it back on its page
+* `Settings` → `Windows default settings` returns all the settings of the app to the values of a clean Windows. Uninstalled UWP apps are not restored
+* The app offers to create a restore point before it applies settings. The restore points it has created are listed in `Settings`
+
+### Command line
+
+The app applies presets and answers its own startup questions from the command line, so nobody is needed at the PC. Run `SophiApp2.exe /?` to see the help.
+
+| Argument | What it does |
+|:---------|:-------------|
+| `-Preset <name or file>, <name or file>` | Applies presets right after the start, one over another. Presets that come with the app: `Gaming`, `Full`, `Default` (the values of a clean Windows). Needs the Pro edition; without a license only `Default` is applied |
+| `-RestorePointCreate`, `-RestorePointSkip` | A restore point is created before the presets are applied, or is not |
+| `-Close` | Closes the app when the presets are applied |
+| `-LicenseKey <key>` | Activates a license on this PC |
+| `-TermsAccept` | You have read the license agreement and the privacy policy and accept them, so the welcome page is not shown |
+| `-BitLockerDecrypt`, `-BitLockerSkip` | The system drive is encrypted, although BitLocker is turned off: the drive is decrypted, or is left as it is |
+| `-SecureBootSkip` | Secure Boot is turned off: the app goes on |
+| `-UEFICertificatesSkip` | The Secure Boot certificates are to be updated: the app goes on |
+| `-LegacyBootSkip` | Windows starts in Legacy BIOS mode instead of UEFI mode: the app goes on |
+| `-InternetSkip` | The sites the app reads its data from cannot be reached: the app goes on without that data |
+
+Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be read or a setting could not be applied, `2` a preset needs the Pro edition, `3` the license was not activated.
+
+```powershell
+# Apply two presets one over another
+.\SophiApp2.exe -Preset Gaming, Full
+
+# Apply your own preset
+.\SophiApp2.exe -Preset "C:\Presets\Mine.json"
+
+# Activate a license and close the app
+.\SophiApp2.exe -LicenseKey XXXXX-XXXXX-XXXXX-XXXXX -TermsAccept -Close
+
+# Unattended setup: nobody is needed at the PC
+.\SophiApp2.exe -Preset Full -RestorePointCreate -BitLockerSkip -SecureBootSkip -UEFICertificatesSkip -LegacyBootSkip -InternetSkip -TermsAccept -Close
+```
+
+## System Requirements
+
+[Windows-11]: https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
+[Windows-11-LTSC-2024]: https://support.microsoft.com/servicing/os/windows-11/2024/09/windows-11-version-24h2-update-history
+
+|               Version               |             Build             |       Edition       |
+|:------------------------------------|:-----------------------------:|:-------------------:|
+| Windows 11 x64                      | [Latest stable][Windows-11]   | Home/Pro/Enterprise |
+| Windows 11 Enterprise LTSC 2024 x64 | [Latest stable][Windows-11-LTSC-2024] | Enterprise  |
+
+* The minimal supported builds are listed in [Windows_Builds.json](Windows_Builds.json): the app asks you to update Windows if your build is older
+* An administrator account
 
 ## Screenshots
 
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/0.gif)
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/1.png)
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/2.png)
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/3.png)
+<table>
+  <tr>
+    <td align="center">
+      <img src="./img/Personalization.png" width="400" alt="Personalization"><br>
+      <sub>Personalization</sub>
+    </td>
+    <td align="center">
+      <img src="./img/System.png" width="400" alt="System (Pro)"><br>
+      <sub>System (Pro)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./img/Security.png" width="400" alt="Security"><br>
+      <sub>Security</sub>
+    </td>
+    <td align="center">
+      <img src="./img/Presets.png" width="400" alt="Presets"><br>
+      <sub>Presets</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./img/Settings.png" width="400" alt="App settings"><br>
+      <sub>App settings</sub>
+    </td>
+    <td align="center">
+      <img src="./img/Toasts.png" width="400" alt="Toast notifications of the scheduled tasks"><br>
+      <sub>Toast notifications of the scheduled tasks</sub>
+    </td>
+  </tr>
+</table>
 
-## Localized UWP packages names
+## Privacy
 
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/4.png)
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/5.png)
+* The Free edition sends us nothing: no accounts, no telemetry, no analytics, no ads
+* When you activate a Pro license, the app sends the license key and the device identifier to our license server. The identifier is a hash of hardware numbers; the numbers themselves cannot be restored from it
+* The app keeps its settings, its log, and a Pro license (the `License.json` file) in its own folder, and nothing outside it
+* The app needs the Internet to check for a new version and to download the components you choose yourself. The sites it connects to:
+  * <https://raw.githubusercontent.com> and <https://github.com>: the latest version of the app, the supported Windows builds, the list of WSL distributions, the cursors
+  * <https://aka.ms> and <https://builds.dotnet.microsoft.com>: Microsoft Visual C++ Redistributable Packages and .NET Desktop Runtime
+  * <https://g.live.com>: the OneDrive installer
+  * the license server of Team Sophia: only when you activate, restore, or have a Pro license
 
-## Searching feature
+The full text of the privacy policy is in the app: `Settings` → `Legal`.
 
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/search.gif)
+## How to translate
 
-## Instantly changing theme
-
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/theme.gif)
-
-### Native interactive toasts for the `Windows Cleanup` scheduled task
-
-![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/Toasts.png)
-
-## Addendum
-
-* Some functions depend on Internet access. If not, they will be hidden in UI until the access appears back.
-* You can enable hidden functions in UI by turning on the `Advanced settings` in the Settings.
-  * The hidden functions will be marked with a gear in UI.
-* After closing `SophiApp`, it creates a log file that you can attach to an open issue (or send to the [Telegram](https://t.me/sophia_chat) group) to help us understand the bug. The log file doesn't contain any sensitive personal information. We do not store any data neither in the Windows registry or any other server.
-* The list of domains the app interacts with
-  * <https://raw.githubusercontent.com>
-  * <https://github.com>
-  * <https://download.visualstudio.microsoft.com>
-  * <https://builds.dotnet.microsoft.com>
-  * <https://www.google.com>
-  * <https://g.live.com>
-  * <https://oneclient.sfx.ms>
-
-## Translating
-
-* Feel free to translate the UI into your language by taking as a basis one of [UIData_xx.json](https://github.com/Sophia-Community/SophiApp/tree/master/src/SophiApp/Localizations) and creating a new [.xaml](https://github.com/Sophia-Community/SophiApp/tree/master/src/SophiApp/Localizations) file.
+The UI is translated by Team Sophia. If you have found a mistake in a translation, [tell us](https://github.com/Sophia-Community/SophiApp/issues).
 
 ## Media
 
-* [![Discord](https://discordapp.com/api/guilds/1006179075263561779/widget.png?style=shield)](https://discord.gg/sSryhaEv79)
-* [Telegram discussion group](https://t.me/sophia_chat)
-* [Telegram channel](https://t.me/sophianews)
+<details>
+<summary>Articles and mentions</summary>
+
 * [Ru-Board](https://forum.ru-board.com/topic.cgi?forum=5&topic=50903)
 * [RuTracker.org](https://rutracker.org/forum/viewtopic.php?t=6218047)
 * [Comss.ru](https://www.comss.ru/page.php?id=9679)
@@ -255,3 +313,11 @@ scoop install sophiapp
 * [My Digital Life](https://forums.mydigitallife.net/threads/win32-sophiapp-for-windows-10-windows-11-1-0-0-50-x64-2022.85225/)
 * [DTF](https://dtf.ru/flood/1325292-sophiapp-ili-kak-my-delali-opensors-programmu-dlya-nastroyki-windows-10-11)
 * [Habr](https://habr.com/post/683452/)
+
+</details>
+
+## Acknowledgements
+
+* UI/UX: [Vladimir Nameless](https://www.linkedin.com/in/vladimir-nameless-132745a1)
+* Logo: [Natalia](https://www.linkedin.com/in/наталия-гуменюк-ba4a04161)
+* Cursors: [Jepri Creations](https://www.deviantart.com/jepricreations/art/Windows-11-Cursors-Concept-886489356)

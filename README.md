@@ -310,7 +310,15 @@ The full text of the privacy policy is in the app: `Settings` → `Legal`.
 
 ## How to translate
 
-The UI is translated by Team Sophia. If you have found a mistake in a translation, [tell us](https://github.com/Sophia-Community/SophiApp/issues).
+The texts of the UI are in the [Strings](Strings) folder: one `Resources.resw` file for each language. To translate the app into your language:
+
+1. Copy [Strings/en-us/Resources.resw](Strings/en-us/Resources.resw) into a new folder named after your language, such as `Strings/pt-br`
+2. Translate only the text between `<value>` and `</value>`. Leave the `name` of every entry as it is, and keep the placeholders (`{0}`, `{1}`), the Markdown marks (`**bold**`, `` `code` ``, `[text](link)`) and the links
+3. Send the file in a pull request or attach it to an [issue](https://github.com/Sophia-Community/SophiApp/issues)
+
+A new language is added with the next version of the app. By sending a translation you allow Team Sophia to use it in the app, the Pro edition included.
+
+If you have found a mistake in a translation, [tell us](https://github.com/Sophia-Community/SophiApp/issues).
 
 ## Media
 

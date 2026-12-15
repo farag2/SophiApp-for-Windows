@@ -1,0 +1,2487 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>SophiApp for Windows</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>SophiApp for Windows</value>
+  </data>
+  <data name="CommandLine_Usage" xml:space="preserve">
+    <value>Usage:</value>
+  </data>
+  <data name="CommandLine_Placeholder" xml:space="preserve">
+    <value>name or file</value>
+  </data>
+  <data name="CommandLine_Preset" xml:space="preserve">
+    <value>Applies presets right after the start, without questions, one over another.</value>
+  </data>
+  <data name="CommandLine_PresetNames" xml:space="preserve">
+    <value>Presets that come with the app: {0}, {1}, {2} (the values of a clean Windows).</value>
+  </data>
+  <data name="CommandLine_PresetFile" xml:space="preserve">
+    <value>Your own preset is a JSON file made in the app: Presets &gt; Export the current settings as a preset.</value>
+  </data>
+  <data name="CommandLine_RestorePoint" xml:space="preserve">
+    <value>A restore point is created first, unless the question about it is turned off in the app settings.</value>
+  </data>
+  <data name="CommandLine_SecondCopy" xml:space="preserve">
+    <value>If the app is already open, the presets are applied in it.</value>
+  </data>
+  <data name="CommandLine_RestorePointKey" xml:space="preserve">
+    <value>A restore point is created before the presets are applied.</value>
+  </data>
+  <data name="CommandLine_RestorePointSkip" xml:space="preserve">
+    <value>The presets are applied without a restore point.</value>
+  </data>
+  <data name="CommandLine_Close" xml:space="preserve">
+    <value>Closes the app when the presets are applied. The exit code is 0 if everything was applied, and 1 if a preset could not be read or a setting could not be applied.</value>
+  </data>
+  <data name="CommandLine_CloseStays" xml:space="preserve">
+    <value>The app stays open if its start is stopped by a check that cannot be passed by, such as a pending restart.</value>
+  </data>
+  <data name="CommandLine_Answers" xml:space="preserve">
+    <value>The questions the app asks while it starts can be answered here, so nobody is needed at the PC:</value>
+  </data>
+  <data name="CommandLine_BitLocker" xml:space="preserve">
+    <value>The system drive is encrypted, although BitLocker is turned off: the drive is decrypted.</value>
+  </data>
+  <data name="CommandLine_BitLockerSkip" xml:space="preserve">
+    <value>The system drive is encrypted, although BitLocker is turned off: the drive is left as it is.</value>
+  </data>
+  <data name="CommandLine_SecureBoot" xml:space="preserve">
+    <value>Secure Boot is turned off: the app goes on.</value>
+  </data>
+  <data name="CommandLine_UefiCertificates" xml:space="preserve">
+    <value>The Secure Boot certificates are to be updated: the app goes on.</value>
+  </data>
+  <data name="CommandLine_LegacyBoot" xml:space="preserve">
+    <value>Windows starts in Legacy BIOS mode instead of UEFI mode: the app goes on.</value>
+  </data>
+  <data name="CommandLine_Internet" xml:space="preserve">
+    <value>The sites the app reads its data from cannot be reached: the app goes on without that data.</value>
+  </data>
+  <data name="CommandLine_Terms" xml:space="preserve">
+    <value>You have read the license agreement and the privacy policy of the app and accept them, so the welcome page is not shown.</value>
+  </data>
+  <data name="CommandLine_Help" xml:space="preserve">
+    <value>Shows this help.</value>
+  </data>
+  <data name="CommandLine_Examples" xml:space="preserve">
+    <value>Examples:</value>
+  </data>
+  <data name="CommandLine_NoRights" xml:space="preserve">
+    <value>SophiApp for Windows needs administrator rights. The app is not started: the request for them was declined.</value>
+  </data>
+  <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Welcome_Title.Text" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="Welcome_Intro.Text" xml:space="preserve">
+    <value>A few things to know before you start.</value>
+  </data>
+  <data name="Welcome_Fact_Games" xml:space="preserve">
+    <value>The app does not change game files and does not interfere with anti-cheats such as **VAC** and **Easy Anti-Cheat**.</value>
+  </data>
+  <data name="Welcome_Fact_Team" xml:space="preserve">
+    <value>If you run into a problem, write to **Team Sophia** via GitHub, Telegram, Discord, or email: we will look into it.</value>
+  </data>
+  <data name="Welcome_Fact_Methods.Text" xml:space="preserve">
+    <value>Settings are changed with the tools of Windows itself: its API, policies, and the registry. The app does not patch system files, breaks nothing, and does not offer to turn off Microsoft Defender or Windows Update.</value>
+  </data>
+  <data name="Welcome_Fact_Privacy.Text" xml:space="preserve">
+    <value>The free edition sends us nothing. The Internet is used to check for new versions and to download the components you choose. Activating a Pro license sends us the key and the code of the PC: a hash of its hardware numbers.</value>
+  </data>
+  <data name="Welcome_Fact_Portable.Text" xml:space="preserve">
+    <value>The app is portable: it needs no installation, keeps its settings, its log, and a Pro license in its own folder, and removes its temporary files when it is closed.</value>
+  </data>
+  <data name="Welcome_ReadPolicy.Content" xml:space="preserve">
+    <value>Read the policy</value>
+  </data>
+  <data name="Welcome_Back.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Welcome_Back.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="ChangesDialog_Title.Text" xml:space="preserve">
+    <value>What's new</value>
+  </data>
+  <data name="ChangesDialog_NewSettings.Text" xml:space="preserve">
+    <value>New settings</value>
+  </data>
+  <data name="ChangesDialog_Changes.Text" xml:space="preserve">
+    <value>Other changes</value>
+  </data>
+  <data name="Button_DoNotShowAgain.Content" xml:space="preserve">
+    <value>Do not show again</value>
+  </data>
+  <data name="Button_GotIt.Content" xml:space="preserve">
+    <value>Got it</value>
+  </data>
+  <data name="ChangesDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Got it</value>
+  </data>
+  <data name="StartupPage_Title.Text" xml:space="preserve">
+    <value>Checking Windows</value>
+  </data>
+  <data name="StartupCheck_Passed" xml:space="preserve">
+    <value>passed</value>
+  </data>
+  <data name="StartupCheck_Failed" xml:space="preserve">
+    <value>not passed</value>
+  </data>
+  <data name="OsRequirements_GetWindowsComponentStability" xml:space="preserve">
+    <value>Checking Windows component stability…</value>
+  </data>
+  <data name="OsRequirements_WindowsComponentStabilityDisrupted" xml:space="preserve">
+    <value>An instability issue has been detected in the "{0}" component.</value>
+  </data>
+  <data name="OsRequirements_ReinstallWindows.Text" xml:space="preserve">
+    <value>SophiApp for Windows does not work on a damaged Windows. Reinstall Windows from an original Microsoft image, then start the app again.</value>
+  </data>
+  <data name="Button_DownloadWindows.Content" xml:space="preserve">
+    <value>Download Windows 11</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_1.Text" xml:space="preserve">
+    <value>Windows PowerShell was not allowed to start, so some settings cannot be read or applied.</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_Antivirus" xml:space="preserve">
+    <value>It is most likely blocked by the antivirus: {0}.</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_Unknown" xml:space="preserve">
+    <value>It is most likely blocked by a security program.</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_2.Text" xml:space="preserve">
+    <value>Allow SophiApp for Windows to start Windows PowerShell in that program, then start the app again.</value>
+  </data>
+  <data name="OsRequirements_GetCpuArchitecture" xml:space="preserve">
+    <value>Checking CPU architecture…</value>
+  </data>
+  <data name="OsRequirements_UnsupportedArchitecture_1" xml:space="preserve">
+    <value>Your CPU architecture is "{0}". SophiApp for Windows works only on x64-based CPUs, so it cannot be used on this PC.</value>
+  </data>
+  <data name="OsRequirements_GetAppNewVersion" xml:space="preserve">
+    <value>Checking the latest SophiApp for Windows version…</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionFound_1" xml:space="preserve">
+    <value>A new version is available: SophiApp for Windows {0}.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionFound_2.Text" xml:space="preserve">
+    <value>This version no longer runs. Select "Update" to open the page of the new version, download it, and run it instead of this one.</value>
+  </data>
+  <data name="Button_Update.Content" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="OsRequirements_RunFromLoggedUser" xml:space="preserve">
+    <value>Checking current user's rights…</value>
+  </data>
+  <data name="OsRequirements_LoggedUserNotAdmin_1" xml:space="preserve">
+    <value>The signed-in user "{0}" does not have administrator rights.</value>
+  </data>
+  <data name="OsRequirements_LoggedUserNotAdmin_2" xml:space="preserve">
+    <value>SophiApp for Windows was started as "{0}", so the settings would be applied to that account, not to yours.</value>
+  </data>
+  <data name="OsRequirements_LoggedUserNotAdmin_3.Text" xml:space="preserve">
+    <value>Sign in to Windows with an administrator account and start SophiApp for Windows again.</value>
+  </data>
+  <data name="OsRequirements_GetHarmfulTweaker" xml:space="preserve">
+    <value>Checking for harmful tweakers…</value>
+  </data>
+  <data name="OsRequirements_HarmfulTweakerFound" xml:space="preserve">
+    <value>Windows stability may have been compromised by using {0}.</value>
+  </data>
+  <data name="OsRequirements_Malware_GhostToolbox" xml:space="preserve">
+    <value>Ghost Toolbox</value>
+  </data>
+  <data name="OsRequirements_Malware_Win10Tweaker" xml:space="preserve">
+    <value>Win 10 Tweaker</value>
+  </data>
+  <data name="OsRequirements_Malware_BoosterX" xml:space="preserve">
+    <value>BoosterX</value>
+  </data>
+  <data name="OsRequirements_Malware_RevisionTool" xml:space="preserve">
+    <value>Revision Tool</value>
+  </data>
+  <data name="OsRequirements_Malware_WinClean" xml:space="preserve">
+    <value>WinClean</value>
+  </data>
+  <data name="OsRequirements_Malware_AtlasOS" xml:space="preserve">
+    <value>Atlas OS</value>
+  </data>
+  <data name="OsRequirements_Malware_AutoSettingsPS" xml:space="preserve">
+    <value>AutoSettingsPS</value>
+  </data>
+  <data name="OsRequirements_Malware_ModernTweaker" xml:space="preserve">
+    <value>Modern Tweaker</value>
+  </data>
+  <data name="OsRequirements_Malware_PCNP" xml:space="preserve">
+    <value>PCNP</value>
+  </data>
+  <data name="OsRequirements_Malware_Tron" xml:space="preserve">
+    <value>Tron</value>
+  </data>
+  <data name="OsRequirements_Malware_Defendnot" xml:space="preserve">
+    <value>Defendnot</value>
+  </data>
+  <data name="OsRequirements_Malware_CrystalCry" xml:space="preserve">
+    <value>CrystalCry</value>
+  </data>
+  <data name="OsRequirements_Malware_RemoveWindowsAI" xml:space="preserve">
+    <value>RemoveWindowsAI</value>
+  </data>
+  <data name="OsRequirements_GetUWPComponents" xml:space="preserve">
+    <value>Checking UWP components status…</value>
+  </data>
+  <data name="OsRequirements_UWPComponentsMissing" xml:space="preserve">
+    <value>The "{0}" UWP component is missing.</value>
+  </data>
+  <data name="OsRequirements_GetDefenderComponents" xml:space="preserve">
+    <value>Checking Microsoft Defender components status…</value>
+  </data>
+  <data name="OsRequirements_DefenderComponentsMissing" xml:space="preserve">
+    <value>The "{0}" component of Microsoft Defender is missing.</value>
+  </data>
+  <data name="OsRequirements_GetThirdPartyAntiviruses" xml:space="preserve">
+    <value>Looking for third-party antiviruses…</value>
+  </data>
+  <data name="OsRequirements_AntivirusTurnedOff" xml:space="preserve">
+    <value>{0} (turned off)</value>
+  </data>
+  <data name="OsRequirements_GetControlledFolderAccess" xml:space="preserve">
+    <value>Checking Controlled Folder access status…</value>
+  </data>
+  <data name="OsRequirements_DisableControlledFolderAccessPanel_1.Text" xml:space="preserve">
+    <value>Controlled folder access is turned on: it can block the changes SophiApp for Windows makes.</value>
+  </data>
+  <data name="OsRequirements_DisableControlledFolderAccessPanel_2.Text" xml:space="preserve">
+    <value>Turn it off in Windows Security and start SophiApp for Windows again.</value>
+  </data>
+  <data name="Button_OpenControlledFolderSettings.Content" xml:space="preserve">
+    <value>Open Controlled folder access settings</value>
+  </data>
+  <data name="OsRequirements_GetRebootPending" xml:space="preserve">
+    <value>Checking pending reboot status…</value>
+  </data>
+  <data name="OsRequirements_RebootPendingUpdates.Text" xml:space="preserve">
+    <value>Windows Update installed updates and is waiting for a restart to finish installing them. Restart your PC and start SophiApp for Windows again.</value>
+  </data>
+  <data name="OsRequirements_RebootPendingComponents.Text" xml:space="preserve">
+    <value>Windows is waiting for a restart to finish installing or removing Windows components, such as features, language packs or system packages. Restart your PC and start SophiApp for Windows again.</value>
+  </data>
+  <data name="OsRequirements_GetWindowsVersion" xml:space="preserve">
+    <value>Checking Windows version…</value>
+  </data>
+  <data name="OsRequirements_WrongWindowsVersion_1" xml:space="preserve">
+    <value>SophiApp for Windows supports Windows 11 26H2 and higher.</value>
+  </data>
+  <data name="OsRequirements_WrongWindowsVersion_2" xml:space="preserve">
+    <value>You're using {0} {1}.</value>
+  </data>
+  <data name="OsRequirements_WrongWindowsVersion_LTSC" xml:space="preserve">
+    <value>SophiApp for Windows supports only Windows 11 Enterprise LTSC 2024.</value>
+  </data>
+  <data name="OsRequirements_GetWindowsBuild" xml:space="preserve">
+    <value>Checking Windows build…</value>
+  </data>
+  <data name="OsRequirements_UpdateWindowsBuild_1" xml:space="preserve">
+    <value>SophiApp for Windows supports Windows 11 26H2 build {0}.{1} and higher.</value>
+  </data>
+  <data name="OsRequirements_UpdateWindowsBuild_2" xml:space="preserve">
+    <value>You're using Windows 11 {0} {1}.{2}.</value>
+  </data>
+  <data name="OsRequirements_UpdateWindowsBuild_LTSC" xml:space="preserve">
+    <value>SophiApp for Windows supports Windows 11 Enterprise LTSC 2024 build {0}.{1} and higher.</value>
+  </data>
+  <data name="OsRequirements_RunWinUpdate.Text" xml:space="preserve">
+    <value>Windows Update has been opened: install the updates, restart your PC, and start SophiApp for Windows again.</value>
+  </data>
+  <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
+    <value>Getting data from the Internet…</value>
+  </data>
+  <data name="OsRequirements_ExternalDataUnavailable_1.Text" xml:space="preserve">
+    <value>Could not connect to these sites:</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Title" xml:space="preserve">
+    <value>What can be in the way:</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Pac" xml:space="preserve">
+    <value>• a proxy auto-configuration script (PAC) is set in Windows: {0}</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Proxy" xml:space="preserve">
+    <value>• a proxy server is turned on in Windows: {0}</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Hosts" xml:space="preserve">
+    <value>• the hosts file has records for: {0}</value>
+  </data>
+  <data name="OsRequirements_ExternalDataUnavailable_2.Text" xml:space="preserve">
+    <value>To fix it, check your Internet connection, VPN, proxy, firewall, and the hosts file, then start SophiApp for Windows again.</value>
+  </data>
+  <data name="OsRequirements_Data_AppRelease" xml:space="preserve">
+    <value>the latest version of SophiApp for Windows</value>
+  </data>
+  <data name="OsRequirements_Data_WindowsBuilds" xml:space="preserve">
+    <value>supported Windows builds</value>
+  </data>
+  <data name="OsRequirements_Data_DotNet" xml:space="preserve">
+    <value>the latest versions of .NET</value>
+  </data>
+  <data name="OsRequirements_Data_VisualC" xml:space="preserve">
+    <value>the latest version of Visual C++</value>
+  </data>
+  <data name="OsRequirements_Data_VisualCInstaller" xml:space="preserve">
+    <value>the Visual C++ installer</value>
+  </data>
+  <data name="OsRequirements_Data_OneDrive" xml:space="preserve">
+    <value>the OneDrive installer</value>
+  </data>
+  <data name="OsRequirements_Data_Linux" xml:space="preserve">
+    <value>the list of Linux distributions</value>
+  </data>
+  <data name="OsRequirements_DoYouWantToContinue.Text" xml:space="preserve">
+    <value>Or continue without this data: the settings that need it will say so on their cards.</value>
+  </data>
+  <data name="Button_Continue.Content" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="OsRequirements_GetSystemDriveEncryptedBitLocker" xml:space="preserve">
+    <value>Checking BitLocker system drive encryption status…</value>
+  </data>
+  <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_1.Text" xml:space="preserve">
+    <value>The system drive is encrypted, although BitLocker is turned off.</value>
+  </data>
+  <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_2.Text" xml:space="preserve">
+    <value>Decrypt the drive? "Yes" starts the decryption in the background, "No" leaves the drive as it is. The app goes on either way.</value>
+  </data>
+  <data name="Button_Yes.Content" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Button_No.Content" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Button_OpenBitLockerSettings.Content" xml:space="preserve">
+    <value>Open BitLocker settings</value>
+  </data>
+  <data name="OsRequirements_SystemDriveDecryptionFailed.Message" xml:space="preserve">
+    <value>Windows could not start decrypting the drive. Restart your PC and try again, turn BitLocker off in its settings, or continue without decrypting.</value>
+  </data>
+  <data name="OsRequirements_GetUEFICertificates" xml:space="preserve">
+    <value>Checking UEFI certificate expiration status…</value>
+  </data>
+  <data name="OsRequirements_UpdateUEFICertificates_1.Text" xml:space="preserve">
+    <value>The "Microsoft Windows Production PCA 2011" Secure Boot certificate expired in October 2026.</value>
+  </data>
+  <data name="OsRequirements_UpdateUEFICertificates_2.Text" xml:space="preserve">
+    <value>Your device has not yet received the updated "Windows UEFI CA 2023" certificates.</value>
+  </data>
+  <data name="OsRequirements_UpdateUEFICertificates_3.Text" xml:space="preserve">
+    <value>You can install them manually by the guide, or continue without them.</value>
+  </data>
+  <data name="Button_UpdateUEFICertificates.Content" xml:space="preserve">
+    <value>Open guide</value>
+  </data>
+  <data name="OsRequirements_EnableSecureBoot.Text" xml:space="preserve">
+    <value>Secure Boot is turned off. Turn it on in the UEFI settings of your PC as the guide tells, or continue without it.</value>
+  </data>
+  <data name="Button_EnableSecureBoot.Content" xml:space="preserve">
+    <value>Open guide</value>
+  </data>
+  <data name="OsRequirements_GetFirmwareType" xml:space="preserve">
+    <value>Checking the boot mode of Windows…</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_1.Text" xml:space="preserve">
+    <value>Windows starts in Legacy BIOS mode, not in UEFI mode. Secure Boot cannot work in this mode, and Windows 11 needs UEFI with Secure Boot.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_2.Text" xml:space="preserve">
+    <value>To start Windows in UEFI mode, convert the system drive from MBR to GPT with the MBR2GPT tool as the guide tells, then turn on UEFI mode and turn off CSM (Legacy support) in the settings of your PC. Or continue as is.</value>
+  </data>
+  <data name="Button_ConvertToGpt.Content" xml:space="preserve">
+    <value>Open guide</value>
+  </data>
+  <data name="OsRequirements_ReadWindowsSettings" xml:space="preserve">
+    <value>Reading Windows settings…</value>
+  </data>
+  <data name="OsRequirements_GeneratingUserInterface" xml:space="preserve">
+    <value>Generating UI…</value>
+  </data>
+  <data name="Page_ContextMenu_OpenLogFile.Text" xml:space="preserve">
+    <value>Open log file</value>
+  </data>
+  <data name="Page_ContextMenu_OpenLogFolder.Text" xml:space="preserve">
+    <value>Open log folder</value>
+  </data>
+  <data name="AppFatalError_1.Text" xml:space="preserve">
+    <value>Fatal error:</value>
+  </data>
+  <data name="AppFatalError_2.Text" xml:space="preserve">
+    <value>SophiApp for Windows ran into an error and cannot continue. It may have been caused by a utility that tampers with Microsoft Defender, such as "Defender Killer". Start the app again; if the error repeats, send us the log file using the links below.</value>
+  </data>
+  <data name="NavigationItem_Privacy.Content" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+  <data name="NavigationItem_Personalization.Content" xml:space="preserve">
+    <value>Personalization</value>
+  </data>
+  <data name="NavigationItem_System.Content" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="NavigationItem_AI.Content" xml:space="preserve">
+    <value>Windows AI</value>
+  </data>
+  <data name="NavigationItem_UWP_Gaming.Content" xml:space="preserve">
+    <value>UWP | Gaming</value>
+  </data>
+  <data name="NavigationItem_TaskScheduler.Content" xml:space="preserve">
+    <value>Task Scheduler</value>
+  </data>
+  <data name="NavigationItem_Security.Content" xml:space="preserve">
+    <value>Security</value>
+  </data>
+  <data name="NavigationItem_ContextMenu.Content" xml:space="preserve">
+    <value>Context menu</value>
+  </data>
+  <data name="NavigationItem_Settings.Content" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="PresetButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Presets</value>
+  </data>
+  <data name="PresetButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Choose a ready-made list of settings</value>
+  </data>
+  <data name="PresetButton_Text.Text" xml:space="preserve">
+    <value>Presets</value>
+  </data>
+  <data name="PresetsDialog_Title.Text" xml:space="preserve">
+    <value>Presets</value>
+  </data>
+  <data name="PresetsDialog_Intro.Text" xml:space="preserve">
+    <value>A preset chooses a ready-made list of settings on their pages. Nothing is applied until you select Apply.</value>
+  </data>
+  <data name="PresetsDialog_Ready.Text" xml:space="preserve">
+    <value>Ready-made presets</value>
+  </data>
+  <data name="Preset_Gaming.Text" xml:space="preserve">
+    <value>Gamer</value>
+  </data>
+  <data name="PresetsDialog_Gaming.Text" xml:space="preserve">
+    <value>Settings that matter in games.</value>
+  </data>
+  <data name="Preset_Full.Text" xml:space="preserve">
+    <value>Full</value>
+  </data>
+  <data name="PresetsDialog_Full.Text" xml:space="preserve">
+    <value>The whole recommended set of settings.</value>
+  </data>
+  <data name="PresetsDialog_Own.Text" xml:space="preserve">
+    <value>Your own preset</value>
+  </data>
+  <data name="Preset_Import.Text" xml:space="preserve">
+    <value>Import custom preset</value>
+  </data>
+  <data name="PresetsDialog_Import.Text" xml:space="preserve">
+    <value>Choose the settings listed in a JSON file.</value>
+  </data>
+  <data name="Preset_Export.Text" xml:space="preserve">
+    <value>Export the current settings as a preset</value>
+  </data>
+  <data name="PresetsDialog_Export.Text" xml:space="preserve">
+    <value>Save the current values of the settings to a JSON file.</value>
+  </data>
+  <data name="PresetsDialog.CloseButtonText" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Preset_WindowsDefault.Text" xml:space="preserve">
+    <value>Windows defaults</value>
+  </data>
+  <data name="AutoSuggestBox.PlaceholderText" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="AutoSuggestBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Search settings</value>
+  </data>
+  <data name="SearchButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Search settings</value>
+  </data>
+  <data name="SearchButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SearchPage_NothingFound.Text" xml:space="preserve">
+    <value>Nothing was found for your request.</value>
+  </data>
+  <data name="PageNote_Settings_Title" xml:space="preserve">
+    <value>How the settings work</value>
+  </data>
+  <data name="PageNote_CurrentState" xml:space="preserve">
+    <value>Check boxes and lists show the current state of Windows. Changes take effect after you select **Apply**.</value>
+  </data>
+  <data name="PageNote_Policies" xml:space="preserve">
+    <value>SophiApp for Windows keeps the use of policies to a minimum. The settings that do create policies also show them in the Local Group Policy Editor snap-in (`gpedit.msc`), if it is available in your Windows edition.</value>
+  </data>
+  <data name="Page_DiagTrackMissing.Message" xml:space="preserve">
+    <value>The "DiagTrack" service (Connected User Experiences and Telemetry) was not found, so the telemetry service setting is unavailable. The service is a part of Windows: most likely this Windows has been modified.</value>
+  </data>
+  <data name="Setting_New.Text" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyTitle.Text" xml:space="preserve">
+    <value>Copy title</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyDescription.Text" xml:space="preserve">
+    <value>Copy description</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyLink" xml:space="preserve">
+    <value>Copy link</value>
+  </data>
+  <data name="ComboBox_NoOption.PlaceholderText" xml:space="preserve">
+    <value>Choose</value>
+  </data>
+  <data name="SettingOption_OpenWebPage" xml:space="preserve">
+    <value>Open the web page</value>
+  </data>
+  <data name="Button_ResetToDefault.Content" xml:space="preserve">
+    <value>Reset to default</value>
+  </data>
+  <data name="SettingsGroup_Diagnostics" xml:space="preserve">
+    <value>Diagnostics and feedback</value>
+  </data>
+  <data name="UIModel_DiagTrackService_Title" xml:space="preserve">
+    <value>Enable the telemetry-related service (DiagTrack)</value>
+  </data>
+  <data name="UIModel_DiagTrackService_Description" xml:space="preserve">
+    <value>Configure the `Connected User Experiences and Telemetry` (DiagTrack) service and the connection for the Unified Telemetry Client Outbound Traffic. Disabling the service may prevent you from getting XBOX achievements and affect Feedback Hub. The Windows Insider Program will also be unavailable.</value>
+  </data>
+  <data name="UIModel_Exception_DiagTrackServiceNotFound" xml:space="preserve">
+    <value>The "DiagTrack" service was not found.</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Title" xml:space="preserve">
+    <value>Configure the level of diagnostic data collected by Windows</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Description" xml:space="preserve">
+    <value>Required diagnostic data is the minimum that Windows needs to stay secure, up to date, and working as expected. Optional diagnostic data adds details about how you use apps and features. With required data only, the Windows Insider Program is unavailable. On the Enterprise and Education editions, diagnostic data is turned off instead.</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Title_1" xml:space="preserve">
+    <value>Optional diagnostic data</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Title_2" xml:space="preserve">
+    <value>Required diagnostic data only</value>
+  </data>
+  <data name="UIModel_ErrorReporting_Title" xml:space="preserve">
+    <value>Enable Windows Error Reporting</value>
+  </data>
+  <data name="UIModel_ErrorReporting_Description" xml:space="preserve">
+    <value>The error reporting feature enables users to notify Microsoft of application faults, kernel faults, unresponsive applications, and other application-specific problems. Microsoft can use the error reporting feature to provide customers with troubleshooting information, solutions, or updates for their specific problems.</value>
+  </data>
+  <data name="UIModel_Exception_ErrorReportingServiceNotFound" xml:space="preserve">
+    <value>An instability issue has been detected in the "Windows Error Reporting Service" component. Reinstall Windows using only a genuine ISO image.</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Title" xml:space="preserve">
+    <value>Recommended troubleshooting</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Description" xml:space="preserve">
+    <value>Microsoft can recommend and run troubleshooters to fix issues. How much do you want Microsoft to help when there are issues on your device that troubleshooters might be able to fix? For this feature to work, the diagnostic data level will be set to `Optional diagnostic data`, and Windows Error Reporting will be turned on.</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Title_1" xml:space="preserve">
+    <value>Run troubleshooters automatically, then notify</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Title_2" xml:space="preserve">
+    <value>Ask me before running troubleshooters</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Title" xml:space="preserve">
+    <value>Configure feedback frequency</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Description" xml:space="preserve">
+    <value>Choose how often Windows asks for your feedback.</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Title_1" xml:space="preserve">
+    <value>Automatically</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Title_2" xml:space="preserve">
+    <value>Never</value>
+  </data>
+  <data name="UIModel_ScheduledTasks_Title" xml:space="preserve">
+    <value>Diagnostic tracking scheduled tasks</value>
+  </data>
+  <data name="UIModel_ScheduledTasks_Description" xml:space="preserve">
+    <value>The telemetry-related scheduled tasks of Task Scheduler. A checked task is enabled.</value>
+  </data>
+  <data name="UIModel_Exception_ScheduledTasks" xml:space="preserve">
+    <value>No scheduled tasks found.</value>
+  </data>
+  <data name="SettingsGroup_Recommendations" xml:space="preserve">
+    <value>Ads and recommendations</value>
+  </data>
+  <data name="UIModel_AdvertisingID_Title" xml:space="preserve">
+    <value>Show personalized ads and offers</value>
+  </data>
+  <data name="UIModel_AdvertisingID_Description" xml:space="preserve">
+    <value>Apps show you personalized ads by using your advertising ID, and Microsoft uses your diagnostic data for personalized tips, ads, and recommendations.</value>
+  </data>
+  <data name="UIModel_LanguageListAccess_Title" xml:space="preserve">
+    <value>Let websites show me locally relevant content by accessing my language list</value>
+  </data>
+  <data name="UIModel_SettingsSuggestedContent_Title" xml:space="preserve">
+    <value>Show suggested content in the Settings app</value>
+  </data>
+  <data name="UIModel_WindowsTips_Title" xml:space="preserve">
+    <value>Get tips and suggestions when using Windows</value>
+  </data>
+  <data name="UIModel_AppsSilentInstalling_Title" xml:space="preserve">
+    <value>Enable automatic installation of suggested apps</value>
+  </data>
+  <data name="UIModel_AppsSilentInstalling_Description" xml:space="preserve">
+    <value>Windows may silently download and install some suggested apps from the Microsoft Store without any user confirmation.</value>
+  </data>
+  <data name="UIModel_BingSearch_Title" xml:space="preserve">
+    <value>Show web results and search highlights in search</value>
+  </data>
+  <data name="UIModel_BingSearch_Description" xml:space="preserve">
+    <value>By default, search in the Start menu also includes web results from Bing, and search highlights show notable moments of the day, such as holidays and anniversaries, in the search box and on the search home page. Search highlights come from the web search, so both are turned on and off together.</value>
+  </data>
+  <data name="UIModel_WindowsWelcomeExperience_Title" xml:space="preserve">
+    <value>Show Windows welcome experiences after updates and occasionally when signed in to highlight what's new and suggested</value>
+  </data>
+  <data name="UIModel_WindowsWelcomeExperience_Description" xml:space="preserve">
+    <value>Windows may open a pop-up window with information about what's new in the operating system.</value>
+  </data>
+  <data name="UIModel_WhatsNewInWindows_Title" xml:space="preserve">
+    <value>Show ways to get the most out of Windows and finish setting up this device</value>
+  </data>
+  <data name="UIModel_WhatsNewInWindows_Description" xml:space="preserve">
+    <value>Windows may occasionally display the `Let's finish setting up your device` prompt that offers additional services you can set up.</value>
+  </data>
+  <data name="UIModel_SigninInfo_Title" xml:space="preserve">
+    <value>Use sign-in info to automatically finish setting up device after an update</value>
+  </data>
+  <data name="UIModel_SigninInfo_Description" xml:space="preserve">
+    <value>Some updates require a restart and a sign-in to finish installing. With this setting, Windows uses your sign-in info to sign in automatically after the restart, finish setting up your PC, and lock it again.</value>
+  </data>
+  <data name="SettingsGroup_FileExplorer" xml:space="preserve">
+    <value>File Explorer</value>
+  </data>
+  <data name="UIModel_ThisPC_Title" xml:space="preserve">
+    <value>Show the `This PC` icon on the desktop</value>
+  </data>
+  <data name="UIModel_CheckBoxes_Title" xml:space="preserve">
+    <value>Use check boxes to select items in File Explorer</value>
+  </data>
+  <data name="UIModel_HiddenItems_Title" xml:space="preserve">
+    <value>Show hidden files, folders, and drives</value>
+  </data>
+  <data name="UIModel_FileExtensions_Title" xml:space="preserve">
+    <value>Show file name extensions</value>
+  </data>
+  <data name="UIModel_MergeConflicts_Title" xml:space="preserve">
+    <value>Show folder merge conflicts</value>
+  </data>
+  <data name="UIModel_MergeConflicts_Description" xml:space="preserve">
+    <value>When you copy or move a folder to a place that already has a folder with the same name, File Explorer asks whether to merge them.</value>
+  </data>
+  <data name="UIModel_OpenFileExplorerTo_Title" xml:space="preserve">
+    <value>Open File Explorer to</value>
+  </data>
+  <data name="UIModel_OpenFileExplorerTo_Title_1" xml:space="preserve">
+    <value>This PC</value>
+  </data>
+  <data name="UIModel_OpenFileExplorerTo_Title_2" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="UIModel_FileExplorerCompactMode_Title" xml:space="preserve">
+    <value>Use compact mode in File Explorer</value>
+  </data>
+  <data name="UIModel_FileExplorerCompactMode_Description" xml:space="preserve">
+    <value>File Explorer puts less space between files and folders, so more of them fit in the window. The same option is "View" → "Compact view" in File Explorer. It suits a mouse better than touch.</value>
+  </data>
+  <data name="UIModel_OneDriveFileExplorerAd_Title" xml:space="preserve">
+    <value>Show sync provider notifications within File Explorer</value>
+  </data>
+  <data name="UIModel_OneDriveFileExplorerAd_Description" xml:space="preserve">
+    <value>File Explorer can show notifications of the sync provider at the top of the window, for example ads of OneDrive and Microsoft 365.</value>
+  </data>
+  <data name="UIModel_FileTransferDialog_Title" xml:space="preserve">
+    <value>File transfer dialog view</value>
+  </data>
+  <data name="UIModel_FileTransferDialog_Title_1" xml:space="preserve">
+    <value>Detailed</value>
+  </data>
+  <data name="UIModel_FileTransferDialog_Title_2" xml:space="preserve">
+    <value>Compact</value>
+  </data>
+  <data name="UIModel_RecycleBinDeleteConfirmation_Title" xml:space="preserve">
+    <value>Display the Recycle Bin delete confirmation dialog</value>
+  </data>
+  <data name="UIModel_QuickAccessRecentFiles_Title" xml:space="preserve">
+    <value>Show recently used files in File Explorer Home</value>
+  </data>
+  <data name="UIModel_QuickAccessFrequentFolders_Title" xml:space="preserve">
+    <value>Show frequently used folders in Quick access</value>
+  </data>
+  <data name="UIModel_FolderGroupBy_Title" xml:space="preserve">
+    <value>Group files and folders in the Downloads folder</value>
+  </data>
+  <data name="UIModel_FolderGroupBy_Title_1" xml:space="preserve">
+    <value>Do not group</value>
+  </data>
+  <data name="UIModel_FolderGroupBy_Title_2" xml:space="preserve">
+    <value>By date modified</value>
+  </data>
+  <data name="UIModel_NavigationPaneExpand_Title" xml:space="preserve">
+    <value>Automatically expand to current folder in the navigation pane of File Explorer</value>
+  </data>
+  <data name="UIModel_ShortcutsSuffix_Title" xml:space="preserve">
+    <value>Add the `- Shortcut` suffix to filenames of new shortcuts you create</value>
+  </data>
+  <data name="SettingsGroup_Taskbar" xml:space="preserve">
+    <value>Taskbar</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title" xml:space="preserve">
+    <value>Set the taskbar position</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_1" xml:space="preserve">
+    <value>Bottom</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_2" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_3" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_4" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Title" xml:space="preserve">
+    <value>Set the taskbar alignment</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Description" xml:space="preserve">
+    <value>The Start button moves together with the taskbar icons.</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Title_1" xml:space="preserve">
+    <value>Center</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Title_2" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="UIModel_TaskbarWidgets_Title" xml:space="preserve">
+    <value>Show the Widgets icon on the taskbar</value>
+  </data>
+  <data name="UIModel_TaskbarWidgets_Description" xml:space="preserve">
+    <value>The setting is changed without disabling or removing the UCPD driver.</value>
+  </data>
+  <data name="UIModel_Exception_WidgetsNotInstalled" xml:space="preserve">
+    <value>Widgets are not installed.</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title" xml:space="preserve">
+    <value>Search button on the taskbar</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_1" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_2" xml:space="preserve">
+    <value>Search icon only</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_3" xml:space="preserve">
+    <value>Search icon and label</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_4" xml:space="preserve">
+    <value>Search box</value>
+  </data>
+  <data name="UIModel_TaskViewButton_Title" xml:space="preserve">
+    <value>Show the Task view button on the taskbar</value>
+  </data>
+  <data name="UIModel_SecondsInSystemClock_Title" xml:space="preserve">
+    <value>Show seconds on the taskbar clock</value>
+  </data>
+  <data name="UIModel_ShowClockInNotificationCenter_Title" xml:space="preserve">
+    <value>Show time in Notification Center</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title" xml:space="preserve">
+    <value>Combine taskbar buttons and hide labels</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title_1" xml:space="preserve">
+    <value>Always</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title_2" xml:space="preserve">
+    <value>When taskbar is full</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title_3" xml:space="preserve">
+    <value>Never</value>
+  </data>
+  <data name="UIModel_TaskbarEndTask_Title" xml:space="preserve">
+    <value>Enable `End task` in the taskbar by right-click</value>
+  </data>
+  <data name="SettingsGroup_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="UIModel_RecentlyAddedStartApps_Title" xml:space="preserve">
+    <value>Show recently added apps on Start</value>
+  </data>
+  <data name="UIModel_Exception_StartMenuInstalled" xml:space="preserve">
+    <value>A third-party Start menu is installed.</value>
+  </data>
+  <data name="UIModel_UnpinAllStartTiles_Title" xml:space="preserve">
+    <value>Unpin all apps from Start</value>
+  </data>
+  <data name="UIModel_UnpinAllStartTiles_Description" xml:space="preserve">
+    <value>All shortcuts pinned to the Start menu are unpinned at once. It is done once and cannot be undone: the apps you need have to be pinned again by hand.</value>
+  </data>
+  <data name="UIModel_UnpinAllStartTiles_Button" xml:space="preserve">
+    <value>Unpin</value>
+  </data>
+  <data name="UIModel_StartLayout_Title" xml:space="preserve">
+    <value>Start layout</value>
+  </data>
+  <data name="UIModel_StartLayout_Title_1" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="UIModel_StartLayout_Title_2" xml:space="preserve">
+    <value>More pins</value>
+  </data>
+  <data name="UIModel_StartLayout_Title_3" xml:space="preserve">
+    <value>More recommendations</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title" xml:space="preserve">
+    <value>Set the `All apps` view on Start</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title_1" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title_2" xml:space="preserve">
+    <value>Grid</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title_3" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="UIModel_MostUsedStartApps_Title" xml:space="preserve">
+    <value>Show most used apps on Start</value>
+  </data>
+  <data name="UIModel_StartRecommendedSection_Title" xml:space="preserve">
+    <value>Show the Recommended section on Start</value>
+  </data>
+  <data name="UIModel_StartRecommendationsTips_Title" xml:space="preserve">
+    <value>Show recommendations for tips, shortcuts, new apps, and more on Start</value>
+  </data>
+  <data name="UIModel_StartAccountNotifications_Title" xml:space="preserve">
+    <value>Show Microsoft account-related notifications on Start</value>
+  </data>
+  <data name="SettingsGroup_Appearance" xml:space="preserve">
+    <value>Appearance and windows</value>
+  </data>
+  <data name="UIModel_WindowsColorMode_Title" xml:space="preserve">
+    <value>Default Windows color mode</value>
+  </data>
+  <data name="UIModel_WindowsColorMode_Title_1" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="UIModel_WindowsColorMode_Title_2" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="UIModel_AppColorMode_Title" xml:space="preserve">
+    <value>Default app color mode</value>
+  </data>
+  <data name="UIModel_AppColorMode_Title_1" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="UIModel_AppColorMode_Title_2" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="UIModel_Cursors_Title" xml:space="preserve">
+    <value>Install the Sophia cursors</value>
+  </data>
+  <data name="UIModel_Cursors_Description" xml:space="preserve">
+    <value>Install the app's own cursors in the Windows 11 style, dark or light. The set has 17 pointers, each drawn in five sizes from 32 to 128 pixels, so they stay sharp at any display scale. The cursors are kept inside the app: no Internet connection is required.</value>
+  </data>
+  <data name="UIModel_Cursors_Title_1" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="UIModel_Cursors_Title_2" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="UIModel_Cursors_Title_3" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="UIModel_Cursors_ThirdParty" xml:space="preserve">
+    <value>Third-party cursor</value>
+  </data>
+  <data name="UIModel_MouseAcceleration_Title" xml:space="preserve">
+    <value>Enable mouse acceleration</value>
+  </data>
+  <data name="UIModel_MouseAcceleration_Description" xml:space="preserve">
+    <value>This is the `Enhance pointer precision` option of Windows: the faster the mouse is moved, the farther the pointer goes. With it turned off, the same hand movement always moves the pointer the same distance.</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Title" xml:space="preserve">
+    <value>Desktop wallpaper JPEG quality</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Description" xml:space="preserve">
+    <value>When you set a JPEG image as the desktop wallpaper or slideshow, Windows reduces the quality of the original image to 85%. A PNG image is not affected. After you choose the maximum quality, set the wallpaper again: Windows stops compressing the image only when the wallpaper is set anew.</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Title_1" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Title_2" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="UIModel_FirstLogonAnimation_Title" xml:space="preserve">
+    <value>Enable first sign-in animation</value>
+  </data>
+  <data name="UIModel_FirstLogonAnimation_Description" xml:space="preserve">
+    <value>After a clean installation, an upgrade to a new version of Windows (a feature update), or the first sign-in to a new account, Windows shows the first sign-in animation: several messages on the screen while the account is being prepared.</value>
+  </data>
+  <data name="UIModel_SnapAssist_Title" xml:space="preserve">
+    <value>When I snap a window, show what I can snap next to it</value>
+  </data>
+  <data name="UIModel_SnapAssist_Description" xml:space="preserve">
+    <value>When you snap a window to an edge of the screen, Windows shows the other open windows, so you can pick one to fill the free part of the screen right away.</value>
+  </data>
+  <data name="UIModel_AeroShaking_Title" xml:space="preserve">
+    <value>Title bar window shake</value>
+  </data>
+  <data name="UIModel_AeroShaking_Description" xml:space="preserve">
+    <value>When I grab a window's title bar and shake it, minimize all other windows.</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title" xml:space="preserve">
+    <value>Control Panel view</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title_1" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title_2" xml:space="preserve">
+    <value>Large icons</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title_3" xml:space="preserve">
+    <value>Small icons</value>
+  </data>
+  <data name="SettingsGroup_Components" xml:space="preserve">
+    <value>Components</value>
+  </data>
+  <data name="UIModel_OneDrive_Title" xml:space="preserve">
+    <value>OneDrive</value>
+  </data>
+  <data name="UIModel_OneDrive_Description" xml:space="preserve">
+    <value>The OneDrive user folder won't be removed if any files are found there. An Internet connection is required to download the OneDrive installer from the Microsoft server.</value>
+  </data>
+  <data name="UIModel_OneDrive_Folder" xml:space="preserve">
+    <value>Open the OneDrive folder</value>
+  </data>
+  <data name="InstallCard_AllUsers.Content" xml:space="preserve">
+    <value>For all users</value>
+  </data>
+  <data name="InstallState_NotInstalled.Text" xml:space="preserve">
+    <value>Not installed</value>
+  </data>
+  <data name="InstallState_Removed.Text" xml:space="preserve">
+    <value>Removed</value>
+  </data>
+  <data name="InstallState_Installed.Text" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="InstallState_UpdateAvailable.Text" xml:space="preserve">
+    <value>Update available</value>
+  </data>
+  <data name="Button_Install.Content" xml:space="preserve">
+    <value>Install</value>
+  </data>
+  <data name="Button_Uninstall.Content" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="Button_RestoreComponent.Content" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="UIModel_Exception_InternetConnectionRequired" xml:space="preserve">
+    <value>Could not connect to {0}. Check your Internet connection and start the app again.</value>
+  </data>
+  <data name="UIModel_Exception_OneDrive_LogOut" xml:space="preserve">
+    <value>Sign out of your Microsoft account in OneDrive first.</value>
+  </data>
+  <data name="UIModel_InstallWSL_Title" xml:space="preserve">
+    <value>Install Linux on Windows with WSL</value>
+  </data>
+  <data name="UIModel_InstallWSL_Description" xml:space="preserve">
+    <value>Enable Windows Subsystem for Linux (WSL), install the latest WSL Linux kernel version and the selected Linux distribution. The `Receive updates for other Microsoft products` setting will be enabled automatically to receive kernel updates. An Internet connection is required. A restart is required after WSL is turned on for the first time.</value>
+  </data>
+  <data name="UIModel_InstallWSL_NoChoice" xml:space="preserve">
+    <value>Choose distro</value>
+  </data>
+  <data name="UIModel_InstallWSL_Installed" xml:space="preserve">
+    <value>{0} (installed)</value>
+  </data>
+  <data name="UIModel_Exception_WslDistributionNotInstalled" xml:space="preserve">
+    <value>The distribution has not been installed yet. If the WSL components have just been installed, restart your PC and choose the distribution once more.</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x86_Title" xml:space="preserve">
+    <value>Microsoft Visual C++ Redistributable Packages 2017–2026 x86</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x86_Description" xml:space="preserve">
+    <value>The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x64_Title" xml:space="preserve">
+    <value>Microsoft Visual C++ Redistributable Packages 2017–2026 x64</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x64_Description" xml:space="preserve">
+    <value>The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_10_Title" xml:space="preserve">
+    <value>.NET Desktop Runtime 10 x64</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_10_Description" xml:space="preserve">
+    <value>.NET is the successor to .NET Framework. You need to install .NET 10 if an app was built for this version, even if other .NET versions are already installed. .NET 10 is an LTS (Long Term Support) release. The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_11_Title" xml:space="preserve">
+    <value>.NET Desktop Runtime 11 x64</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_11_Description" xml:space="preserve">
+    <value>.NET is the successor to .NET Framework. You need to install .NET 11 if an app was built for this version, even if other .NET versions are already installed. .NET 11 is an STS (Standard Term Support) release. The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+  </data>
+  <data name="UIModel_WindowsSandbox_Title" xml:space="preserve">
+    <value>Enable Windows Sandbox</value>
+  </data>
+  <data name="UIModel_WindowsSandbox_Description" xml:space="preserve">
+    <value>Windows Sandbox provides a lightweight desktop environment to safely run applications in isolation. Software installed inside the Windows Sandbox environment remains sandboxed and runs separately from the host machine. A sandbox is temporary: when it's closed, all software, files, and state are deleted. You get a brand-new instance of the sandbox every time you open the application. Available only in the Pro, Enterprise, and Education editions. Virtualization must be turned on in the UEFI settings. A restart is required.</value>
+  </data>
+  <data name="UIModel_Exception_WindowsSandbox_UndefinedState" xml:space="preserve">
+    <value>The Windows Sandbox state is undefined.</value>
+  </data>
+  <data name="UIModel_Exception_VirtualizationDisabled" xml:space="preserve">
+    <value>Enable virtualization in UEFI.</value>
+  </data>
+  <data name="UIModel_Exception_WindowsSandbox_UnsupportedEdition" xml:space="preserve">
+    <value>Windows Home edition doesn't support the "{0}" function.</value>
+  </data>
+  <data name="UIModel_Recall_Title" xml:space="preserve">
+    <value>Windows Recall</value>
+  </data>
+  <data name="UIModel_Recall_Description" xml:space="preserve">
+    <value>Recall takes snapshots of the screen and lets you search them with AI. It works only on Copilot+ PCs with an AI accelerator (NPU). `Uninstall` removes the Recall component from Windows, `Restore` brings it back; an Internet connection may be needed to restore it.</value>
+  </data>
+  <data name="UIModel_Exception_Recall_Missing" xml:space="preserve">
+    <value>This version of Windows has no Recall component.</value>
+  </data>
+  <data name="UIModel_ClickToDo_Title" xml:space="preserve">
+    <value>Enable Click to Do</value>
+  </data>
+  <data name="UIModel_ClickToDo_Description" xml:space="preserve">
+    <value>Click to Do offers actions on what is on the screen, such as summarizing text or removing the background of an image, when you press Win+Q or Win+click. It needs a built-in AI accelerator (NPU), so it works only on Copilot+ PCs.</value>
+  </data>
+  <data name="UIModel_NotepadAI_Title" xml:space="preserve">
+    <value>Enable Copilot in Notepad</value>
+  </data>
+  <data name="UIModel_NotepadAI_Description" xml:space="preserve">
+    <value>Copilot in Notepad writes, rewrites and summarizes text. When it is turned off, the policy turns off all AI features of Notepad. Notepad 11.2503.16.0 or later reads the policy.</value>
+  </data>
+  <data name="UIModel_PaintAI_Title" xml:space="preserve">
+    <value>Enable AI image generation in Paint</value>
+  </data>
+  <data name="UIModel_PaintAI_Description" xml:space="preserve">
+    <value>Image Creator, Cocreator and generative fill in the Copilot menu of Paint. Paint shows Image Creator only in the regions where Microsoft offers it, and Cocreator and generative fill need a built-in AI accelerator (NPU), so on some PCs nothing changes. Microsoft gives no policy for generative erase and background removal: they and the Copilot button stay. Restart Paint to apply the change.</value>
+  </data>
+  <data name="UIModel_Microsoft365AI_Title" xml:space="preserve">
+    <value>Enable Copilot and the experiences that analyze your content in Microsoft 365 apps</value>
+  </data>
+  <data name="UIModel_Microsoft365AI_Description" xml:space="preserve">
+    <value>Microsoft has no policy for Copilot itself in Microsoft 365 apps. Copilot is one of the experiences that analyze your content, and they are turned on and off together, so Designer, Editor suggestions, Translator and dictation are turned off as well. Applies to the current user.</value>
+  </data>
+  <data name="UIModel_EdgeAI_Title" xml:space="preserve">
+    <value>Enable Copilot and AI features in Microsoft Edge</value>
+  </data>
+  <data name="UIModel_EdgeAI_Description" xml:space="preserve">
+    <value>Copilot on the new tab page and in the address bar, Copilot browsing actions, Remix, Interactive Brief, AI search in the history, AI generated themes, built-in AI APIs for websites and the local AI model. The policies that apply only to work accounts are not set. When the features are turned off, Microsoft Edge shows that it is managed by your organization. Restart Microsoft Edge to apply the change.</value>
+  </data>
+  <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
+    <value>Your PC does not have a built-in AI accelerator (NPU), so Recall does not work on it. The component can still be removed.</value>
+  </data>
+  <data name="UIModel_Exception_NoAIAccelerator" xml:space="preserve">
+    <value>Your PC does not have a built-in AI accelerator (NPU), which Click to Do needs.</value>
+  </data>
+  <data name="SettingsGroup_Updates" xml:space="preserve">
+    <value>Windows Update</value>
+  </data>
+  <data name="UIModel_DeliveryOptimization_Title" xml:space="preserve">
+    <value>Enable Windows Update Delivery Optimization</value>
+  </data>
+  <data name="UIModel_DeliveryOptimization_Description" xml:space="preserve">
+    <value>Delivery Optimization lets your PC get Windows updates and Microsoft Store apps from other PCs on your local network or on the Internet that have already downloaded them, and send them to other PCs in the same way. It reduces the Internet traffic when several devices are updated and makes downloads more reliable on a slow connection.</value>
+  </data>
+  <data name="UIModel_UpdateMicrosoftProducts_Title" xml:space="preserve">
+    <value>Receive updates for other Microsoft products</value>
+  </data>
+  <data name="UIModel_UpdateMicrosoftProducts_Description" xml:space="preserve">
+    <value>Get updates for other Microsoft products, such as Microsoft 365 (formerly Office), together with Windows updates.</value>
+  </data>
+  <data name="UIModel_RestartNotification_Title" xml:space="preserve">
+    <value>Notify me when a restart is required to finish updating</value>
+  </data>
+  <data name="UIModel_RestartNotification_Description" xml:space="preserve">
+    <value>Show a notification when your device requires a restart to finish updating.</value>
+  </data>
+  <data name="UIModel_RestartDeviceAfterUpdate_Title" xml:space="preserve">
+    <value>Restart as soon as possible to finish updating</value>
+  </data>
+  <data name="UIModel_RestartDeviceAfterUpdate_Description" xml:space="preserve">
+    <value>Restart as soon as possible (even during active hours) to finish updating, and notify 15 minutes before restarting.</value>
+  </data>
+  <data name="UIModel_ActiveHours_Title" xml:space="preserve">
+    <value>Adjust active hours for Windows Update</value>
+  </data>
+  <data name="UIModel_ActiveHours_Description" xml:space="preserve">
+    <value>You can set active hours to let Windows know when you usually use your PC to prevent automatic restarts after a Windows update. The default active hours are from 8:00 AM to 5:00 PM.</value>
+  </data>
+  <data name="UIModel_ActiveHours_Title_1" xml:space="preserve">
+    <value>Automatically</value>
+  </data>
+  <data name="UIModel_ActiveHours_Title_2" xml:space="preserve">
+    <value>Manually</value>
+  </data>
+  <data name="ActiveHours_Start.Header" xml:space="preserve">
+    <value>Start time</value>
+  </data>
+  <data name="ActiveHours_End.Header" xml:space="preserve">
+    <value>End time</value>
+  </data>
+  <data name="UIModel_WindowsLatestUpdate_Title" xml:space="preserve">
+    <value>Get the latest Windows updates as soon as they're available</value>
+  </data>
+  <data name="UIModel_WindowsLatestUpdate_Description" xml:space="preserve">
+    <value>Get the latest non-security Windows updates, fixes, and improvements as they roll out. If any are available, Windows will start downloading them immediately after you apply this setting.</value>
+  </data>
+  <data name="SettingsGroup_Power" xml:space="preserve">
+    <value>Power</value>
+  </data>
+  <data name="UIModel_Hibernation_Title" xml:space="preserve">
+    <value>Enable hibernation</value>
+  </data>
+  <data name="UIModel_Hibernation_Description" xml:space="preserve">
+    <value>Hibernation is a power-saving state used primarily on laptops. Unlike sleep, hibernation saves your open documents and programs to the `%SystemDrive%\hiberfil.sys` file on the system drive and turns off your computer. By default, the size of the hidden protected system file `%SystemDrive%\hiberfil.sys` is 40% of the total amount of RAM installed. Disabling hibernation will also disable fast startup, and Hibernate will no longer be shown in the Power menu. It is not recommended to turn hibernation off on laptops.</value>
+  </data>
+  <data name="UIModel_Exception_HibernationNotSupported" xml:space="preserve">
+    <value>The firmware of this device does not support hibernation.</value>
+  </data>
+  <data name="UIModel_Exception_ApplyFailed" xml:space="preserve">
+    <value>The setting could not be applied. See the log file for details.</value>
+  </data>
+  <data name="UIModel_PowerPlan_Title" xml:space="preserve">
+    <value>Choose a power plan</value>
+  </data>
+  <data name="UIModel_PowerPlan_Description" xml:space="preserve">
+    <value>The `High performance` power plan is not recommended for laptops. Also, enabling it doesn't affect your FPS: it only manages how your PC uses power.</value>
+  </data>
+  <data name="UIModel_NetworkAdaptersSavePower_Title" xml:space="preserve">
+    <value>Allow the computer to turn off network adapters to save power</value>
+  </data>
+  <data name="UIModel_NetworkAdaptersSavePower_Description" xml:space="preserve">
+    <value>**A connected adapter whose setting is changed will be restarted, so the connection will be lost for a few seconds.** It is not recommended to turn this off on laptops.</value>
+  </data>
+  <data name="UIModel_NetworkAdaptersSavePower_NotConnected" xml:space="preserve">
+    <value>{0} (not connected)</value>
+  </data>
+  <data name="UIModel_Exception_NetworkAdaptersSavePower" xml:space="preserve">
+    <value>No network adapters found that support the "Allow the computer to turn off this device to save power" function.</value>
+  </data>
+  <data name="SettingsGroup_Input" xml:space="preserve">
+    <value>Input and keyboard</value>
+  </data>
+  <data name="UIModel_InputMethod_Title" xml:space="preserve">
+    <value>Choose the default input method (keyboard layout)</value>
+  </data>
+  <data name="UIModel_InputMethod_Description" xml:space="preserve">
+    <value>By default, Windows starts with the first input method of your language list. Choose an input method to start with it instead, whatever language is first in the list.</value>
+  </data>
+  <data name="UIModel_InputMethod_LanguageList" xml:space="preserve">
+    <value>Use language list</value>
+  </data>
+  <data name="UIModel_AppsLanguageSwitch_Title" xml:space="preserve">
+    <value>Let me use a different input method for each app window</value>
+  </data>
+  <data name="UIModel_PrtScnSnippingTool_Title" xml:space="preserve">
+    <value>Use the Print Screen key to open screen snipping</value>
+  </data>
+  <data name="UIModel_F1HelpPage_Title" xml:space="preserve">
+    <value>Enable help lookup via F1</value>
+  </data>
+  <data name="UIModel_F1HelpPage_Description" xml:space="preserve">
+    <value>By default, pressing F1 in Windows opens a help page in the default web browser, which may result in opening the browser accidentally.</value>
+  </data>
+  <data name="UIModel_NumLock_Title" xml:space="preserve">
+    <value>Enable Num Lock at startup</value>
+  </data>
+  <data name="UIModel_CapsLock_Title" xml:space="preserve">
+    <value>Enable Caps Lock key</value>
+  </data>
+  <data name="UIModel_CapsLock_Description" xml:space="preserve">
+    <value>A restart is required.</value>
+  </data>
+  <data name="UIModel_StickyShift_Title" xml:space="preserve">
+    <value>Press the Shift key 5 times to turn on Sticky keys</value>
+  </data>
+  <data name="UIModel_StickyShift_Description" xml:space="preserve">
+    <value>Pressing the Shift key 5 times in a row brings up a pop-up that may interrupt your work.</value>
+  </data>
+  <data name="SettingsGroup_Storage" xml:space="preserve">
+    <value>Folders and storage</value>
+  </data>
+  <data name="UIModel_StorageSense_Title" xml:space="preserve">
+    <value>Enable Storage Sense</value>
+  </data>
+  <data name="UIModel_StorageSense_Description" xml:space="preserve">
+    <value>Automatically free up space and delete temporary files using the built-in Windows cleanup when disk space is low.</value>
+  </data>
+  <data name="UIModel_ReservedStorage_Title" xml:space="preserve">
+    <value>Enable Reserved Storage</value>
+  </data>
+  <data name="UIModel_ReservedStorage_Description" xml:space="preserve">
+    <value>Windows reserves some storage (~7 GB) to ensure proper performance and successful updates of your device. After disabling, the reserved storage will be released after the next update is installed.</value>
+  </data>
+  <data name="UIModel_Exception_ReservedStorageInUse" xml:space="preserve">
+    <value>Reserved storage is in use.</value>
+  </data>
+  <data name="UIModel_ThumbnailCacheRemoval_Title" xml:space="preserve">
+    <value>Enable thumbnail cache removal</value>
+  </data>
+  <data name="UIModel_ThumbnailCacheRemoval_Description" xml:space="preserve">
+    <value>Windows automatically deletes the thumbnail cache after a restart or shutdown via the `SilentCleanup` scheduled task, and File Explorer has to re-create thumbnails. You can disable thumbnail cache removal to keep the cache from being deleted automatically. The thumbnail cache is stored as .db files in the `%LOCALAPPDATA%\Microsoft\Windows\Explorer` folder.</value>
+  </data>
+  <data name="UIModel_Win32LongPathsSupport_Title" xml:space="preserve">
+    <value>Enable Windows long path support</value>
+  </data>
+  <data name="UIModel_Win32LongPathsSupport_Description" xml:space="preserve">
+    <value>By default, a path in Windows is limited to 260 characters. With long path support, programs that are built for it can create and open files with longer paths. Programs that do not support long paths still have the limit.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_Title" xml:space="preserve">
+    <value>Change the location of user folders</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_Description" xml:space="preserve">
+    <value>Choose a folder on another drive, or type the path to any other folder and press Enter. `Files are not moved to the new location: move them manually`. Screenshots taken with Win+PrtScn or Win+Shift+S are saved to the screenshots folder.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_RootNotAllowed" xml:space="preserve">
+    <value>A user folder cannot be the root of a drive. Choose a folder on the drive.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_DriveNotFound" xml:space="preserve">
+    <value>The drive or network share "{0}" is not available on this PC. Choose a folder on another drive.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_FolderIsTaken" xml:space="preserve">
+    <value>This folder is already the location of the "{0}" folder.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_FilesLeft" xml:space="preserve">
+    <value>Some files are left in the "{0}" folder. Move them to the new location manually.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_FilesLeftInSeveral" xml:space="preserve">
+    <value>Some files are left in these folders: {0}. Move them to the new locations manually.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_ScreenshotsOneDrive" xml:space="preserve">
+    <value>The screenshots folder cannot be changed while you are signed in to OneDrive.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_PathNotValid" xml:space="preserve">
+    <value>Enter the full path to a folder, such as D:\Documents.</value>
+  </data>
+  <data name="UserFolder_Desktop" xml:space="preserve">
+    <value>Desktop</value>
+  </data>
+  <data name="UserFolder_Documents" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="UserFolder_Downloads" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="UserFolder_Music" xml:space="preserve">
+    <value>Music</value>
+  </data>
+  <data name="UserFolder_Pictures" xml:space="preserve">
+    <value>Pictures</value>
+  </data>
+  <data name="UserFolder_Videos" xml:space="preserve">
+    <value>Videos</value>
+  </data>
+  <data name="UserFolder_Screenshots" xml:space="preserve">
+    <value>Screenshots</value>
+  </data>
+  <data name="UserFolder_Change.Content" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="UserFolder_Current" xml:space="preserve">
+    <value>{0} (current location)</value>
+  </data>
+  <data name="UserFolder_Browse.Text" xml:space="preserve">
+    <value>Browse…</value>
+  </data>
+  <data name="UserFolder_Default.Content" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="SettingsGroup_Startup" xml:space="preserve">
+    <value>Startup and sign-in</value>
+  </data>
+  <data name="UIModel_SaveRestartableApps_Title" xml:space="preserve">
+    <value>Automatically save my restartable apps and restart them when I sign back in</value>
+  </data>
+  <data name="UIModel_SaveRestartableApps_Description" xml:space="preserve">
+    <value>If a program was run as administrator in the previous session, it will be restarted without admin rights.</value>
+  </data>
+  <data name="UIModel_RestorePreviousFolders_Title" xml:space="preserve">
+    <value>Restore previous folder windows at logon</value>
+  </data>
+  <data name="UIModel_RestorePreviousFolders_Description" xml:space="preserve">
+    <value>Restore all the extra tabs which you previously had open in each File Explorer window.</value>
+  </data>
+  <data name="SettingsGroup_Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="UIModel_SetAssociation_Title" xml:space="preserve">
+    <value>Set default apps for file types</value>
+  </data>
+  <data name="UIModel_SetAssociation_Description" xml:space="preserve">
+    <value>Windows protects the choice of a default app with a hash. SophiApp for Windows registers the program, calculates the hash, and makes the program the default app for a file extension or a protocol without the `How do you want to open this file?` pop-up. Select **Add**, then specify the program (its path or its ProgId), the extension, and, if you want, an icon for the files of that type. All default apps can be exported to a file and imported from it, for example after Windows is reinstalled: the apps listed in the file have to be installed first.</value>
+  </data>
+  <data name="Association_Program.Header" xml:space="preserve">
+    <value>Path to the program or its ProgId</value>
+  </data>
+  <data name="Association_Program.PlaceholderText" xml:space="preserve">
+    <value>C:\Program Files\App\app.exe</value>
+  </data>
+  <data name="Association_Browse.Content" xml:space="preserve">
+    <value>Browse…</value>
+  </data>
+  <data name="Association_Extension.Header" xml:space="preserve">
+    <value>Extension</value>
+  </data>
+  <data name="Association_Extension.PlaceholderText" xml:space="preserve">
+    <value>.pdf</value>
+  </data>
+  <data name="Association_Current" xml:space="preserve">
+    <value>Now opens with: {0}</value>
+  </data>
+  <data name="Association_Icon.Header" xml:space="preserve">
+    <value>Path to the icon (optional)</value>
+  </data>
+  <data name="Association_Icon.PlaceholderText" xml:space="preserve">
+    <value>%SystemRoot%\System32\shell32.dll,100</value>
+  </data>
+  <data name="Association_Remove.Content" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Association_Add.Text" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Association_Import.Content" xml:space="preserve">
+    <value>Import…</value>
+  </data>
+  <data name="Association_Export.Content" xml:space="preserve">
+    <value>Export…</value>
+  </data>
+  <data name="Association_ExportChosen" xml:space="preserve">
+    <value>Export all default apps to "{0}"</value>
+  </data>
+  <data name="Association_ImportChosen" xml:space="preserve">
+    <value>Import from "{0}": {1} default apps</value>
+  </data>
+  <data name="UIModel_SetAssociation_ProgramNotFound" xml:space="preserve">
+    <value>The file "{0}" does not exist.</value>
+  </data>
+  <data name="UIModel_SetAssociation_ProgIdNotFound" xml:space="preserve">
+    <value>The ProgId "{0}" is not registered in Windows.</value>
+  </data>
+  <data name="UIModel_SetAssociation_ExtensionNotValid" xml:space="preserve">
+    <value>An extension starts with a dot, for example .pdf, and "{0}" is not a protocol registered in Windows.</value>
+  </data>
+  <data name="UIModel_SetAssociation_IconNotFound" xml:space="preserve">
+    <value>The icon file "{0}" does not exist.</value>
+  </data>
+  <data name="UIModel_SetAssociation_FileNotValid" xml:space="preserve">
+    <value>The file "{0}" has no default apps exported by SophiApp for Windows or Sophia Script for Windows. Choose the file made with the "Export…" button, or export the default apps again.</value>
+  </data>
+  <data name="UIModel_SetAssociation_FileNotJson" xml:space="preserve">
+    <value>The file "{0}" has a JSON error near line {1}, so it cannot be read. Correct the error, or export the default apps again.</value>
+  </data>
+  <data name="UIModel_SetAssociation_ExportFailed" xml:space="preserve">
+    <value>Windows could not export the default apps (DISM exit code: {0}).</value>
+  </data>
+  <data name="UIModel_SetAssociation_ImportIncomplete" xml:space="preserve">
+    <value>{0} of {1} default apps were not imported, because their apps are not installed: {2}. Install the apps and import the file again.</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Title" xml:space="preserve">
+    <value>Default terminal app</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Description" xml:space="preserve">
+    <value>The terminal application that launches when a command-line application is run without an existing session, for example from the Start menu or the Run dialog.</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Title_1" xml:space="preserve">
+    <value>Windows Terminal</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Title_2" xml:space="preserve">
+    <value>Console Host</value>
+  </data>
+  <data name="UIModel_Exception_PackageNotInstalled" xml:space="preserve">
+    <value>The "{0}" app is not installed.</value>
+  </data>
+  <data name="UIModel_Autoplay_Title" xml:space="preserve">
+    <value>Use AutoPlay for all media and devices</value>
+  </data>
+  <data name="UIModel_Autoplay_Description" xml:space="preserve">
+    <value>When you insert a removable device such as a USB flash drive or a memory card into your PC, Windows shows the `AutoPlay` pop-up.</value>
+  </data>
+  <data name="UIModel_WindowsManageDefaultPrinter_Title" xml:space="preserve">
+    <value>Let Windows manage my default printer</value>
+  </data>
+  <data name="UIModel_WindowsManageDefaultPrinter_Description" xml:space="preserve">
+    <value>By default, Windows sets the last used printer as the default one.</value>
+  </data>
+  <data name="UIModel_PreventEdgeShortcutCreation_Title" xml:space="preserve">
+    <value>Prevent desktop shortcut creation upon Microsoft Edge update</value>
+  </data>
+  <data name="UIModel_PreventEdgeShortcutCreation_Description" xml:space="preserve">
+    <value>Microsoft Edge puts its shortcut back on the desktop after some updates. The setting applies to every installed channel of Microsoft Edge: Stable, Beta, Dev, and Canary.</value>
+  </data>
+  <data name="UIModel_BSoDStopError_Title" xml:space="preserve">
+    <value>Display the Stop error parameters when a BSoD occurs</value>
+  </data>
+  <data name="UIModel_BSoDStopError_Description" xml:space="preserve">
+    <value>By default, Windows shows only the name of the Stop error when a BSoD occurs. With this setting, the blue screen also shows the parameters of the error, which help to identify the cause of a BSoD. A restart is required.</value>
+  </data>
+  <data name="UIModel_RegistryBackup_Title" xml:space="preserve">
+    <value>Enable automatic backup of the Windows registry</value>
+  </data>
+  <data name="UIModel_RegistryBackup_Description" xml:space="preserve">
+    <value>Starting with Windows 10 version 1803, Windows no longer automatically backs up the Windows registry to the `%SystemRoot%\System32\config\RegBack` folder. Enabling registry backups may help you restore Windows in extreme cases. A restart is required.</value>
+  </data>
+  <data name="UIModel_ScanRegistryPolicies_Title" xml:space="preserve">
+    <value>Display applied registry policies in the Local Group Policy Editor</value>
+  </data>
+  <data name="UIModel_ScanRegistryPolicies_Description" xml:space="preserve">
+    <value>Scan the Windows registry and display all applied policies, even those created manually, in the Local Group Policy Editor snap-in (`gpedit.msc`).</value>
+  </data>
+  <data name="UIModel_ScanRegistryPolicies_Button" xml:space="preserve">
+    <value>Scan</value>
+  </data>
+  <data name="UIModel_Exception_GpeditNotSupported" xml:space="preserve">
+    <value>Windows Home edition doesn't support the Local Group Policy Editor snap-in (gpedit.msc).</value>
+  </data>
+  <data name="UwpPage_UwpAppsNotFound.Message" xml:space="preserve">
+    <value>No UWP apps to uninstall.</value>
+  </data>
+  <data name="PageNote_UwpApps_Title" xml:space="preserve">
+    <value>UWP apps</value>
+  </data>
+  <data name="PageNote_UwpApps" xml:space="preserve">
+    <value>Check the UWP apps to uninstall and select Apply. The list is not prepared in advance: it is built in real time with the apps' native icons and localized names taken from Windows.</value>
+  </data>
+  <data name="UwpPage_ForAllUsers.Header" xml:space="preserve">
+    <value>Show packages for all users</value>
+  </data>
+  <data name="UwpPage_ForAllUsersSwitch.OnContent" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="UwpPage_ForAllUsersSwitch.OffContent" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="UwpPage_ChosenApps" xml:space="preserve">
+    <value>Apps chosen to uninstall: {0}</value>
+  </data>
+  <data name="UwpPage_SelectAll" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="UwpPage_SelectNone" xml:space="preserve">
+    <value>Clear selection</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyPackageName.Text" xml:space="preserve">
+    <value>Copy package name</value>
+  </data>
+  <data name="NavigationItem_Gaming" xml:space="preserve">
+    <value>Gaming</value>
+  </data>
+  <data name="UIModel_XBOXGameBar_Title" xml:space="preserve">
+    <value>Enable XBOX Game Bar</value>
+  </data>
+  <data name="UIModel_XBOXGameBar_Description" xml:space="preserve">
+    <value>Turn it off to prevent the `You'll need a new app to open this ms-gamingoverlay` pop-up message, even if you uninstalled the XBOX Game Bar app before.</value>
+  </data>
+  <data name="UIModel_XBOXGameTips_Title" xml:space="preserve">
+    <value>Show XBOX Game Bar tips</value>
+  </data>
+  <data name="UIModel_GPUScheduling_Title" xml:space="preserve">
+    <value>Enable hardware-accelerated GPU scheduling</value>
+  </data>
+  <data name="UIModel_GPUScheduling_Description" xml:space="preserve">
+    <value>With hardware-accelerated GPU scheduling, the graphics card manages its own video memory and the order of the work it gets, which takes some load off the CPU and may reduce latency. Do not expect a significant impact on performance. It works only with a dedicated GPU and WDDM version 2.7 or higher. A restart is required.</value>
+  </data>
+  <data name="UIModel_Exception_GPUScheduling_VirtualMachine" xml:space="preserve">
+    <value>Windows is running on a virtual machine.</value>
+  </data>
+  <data name="UIModel_Exception_GPUScheduling_DedicatedGPUNotFound" xml:space="preserve">
+    <value>No dedicated graphics card found.</value>
+  </data>
+  <data name="UIModel_Exception_GPUScheduling_WDDMVersion" xml:space="preserve">
+    <value>WDDM version 2.7 or higher is required. The current WDDM version is {0}.</value>
+  </data>
+  <data name="PageNote_Tasks_Title" xml:space="preserve">
+    <value>Windows cleanup tasks</value>
+  </data>
+  <data name="PageNote_Tasks" xml:space="preserve">
+    <value>The scheduled tasks below are sufficient to keep Windows clean. There is no need to constantly clean other system folders, as is often advised on the Internet. The tasks respect the **Do not disturb** mode: their notifications won't pop up while you are playing a game, watching a video in full screen, or when the mode is turned on.</value>
+  </data>
+  <data name="TaskSchedulerPage_OpenTaskScheduler.Content" xml:space="preserve">
+    <value>Open Task Scheduler</value>
+  </data>
+  <data name="UIModel_CleanupTask_Title" xml:space="preserve">
+    <value>Create Windows Cleanup scheduled task</value>
+  </data>
+  <data name="UIModel_CleanupTask_Description" xml:space="preserve">
+    <value>Create the `Windows Cleanup` task and the `Windows Cleanup Notification` task, which shows a pop-up notification, in the Sophia folder of Task Scheduler to clean up unused files and Windows updates. Every 30 days a native notification prompts you to run the cleanup, and another one appears when it completes.</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanup_Description" xml:space="preserve">
+    <value>Cleaning up unused Windows files and updates using the built-in Disk Cleanup app. The scheduled task can run only if the user "{0}" is signed in.</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupNotification_Description" xml:space="preserve">
+    <value>A pop-up notification reminder about cleaning up unused Windows files and updates. The scheduled task can run only if the user "{0}" is signed in.</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupToast_Title" xml:space="preserve">
+    <value>Windows cleanup</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupToast_Description" xml:space="preserve">
+    <value>Run the task to clean up unused Windows files and updates?</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupToast_Run" xml:space="preserve">
+    <value>Run</value>
+  </data>
+  <data name="UIModel_SoftwareDistributionTask_Title" xml:space="preserve">
+    <value>Create SoftwareDistribution scheduled task</value>
+  </data>
+  <data name="UIModel_SoftwareDistributionTask_Description" xml:space="preserve">
+    <value>Create the `SoftwareDistribution` task in the Sophia folder of Task Scheduler to clean up the `%SystemRoot%\SoftwareDistribution\Download` folder, where Windows update installation files are downloaded. The task waits until the Windows Update service has finished running. It runs every 90 days and shows a native Windows notification when it completes.</value>
+  </data>
+  <data name="TaskScheduler_SoftwareDistribution_Description" xml:space="preserve">
+    <value>Cleaning up the Windows update cache folder "{1}". The scheduled task can run only if the user "{0}" is signed in.</value>
+  </data>
+  <data name="TaskScheduler_SoftwareDistributionToast_Title" xml:space="preserve">
+    <value>The Windows update cache was successfully deleted.</value>
+  </data>
+  <data name="UIModel_TempTask_Title" xml:space="preserve">
+    <value>Create Temp scheduled task</value>
+  </data>
+  <data name="UIModel_TempTask_Description" xml:space="preserve">
+    <value>Create the `Temp` task in the Sophia folder of Task Scheduler to clean up the `%TEMP%` folder. Only files older than one day are deleted. The task runs every 60 days and shows a native Windows notification when it completes.</value>
+  </data>
+  <data name="TaskScheduler_TempTask_Description" xml:space="preserve">
+    <value>Cleaning up the temporary folder "{1}" (%TEMP%). The scheduled task can run only if the user "{0}" is signed in.</value>
+  </data>
+  <data name="TaskScheduler_TempTaskToast_Title" xml:space="preserve">
+    <value>The temporary folder was successfully cleaned up.</value>
+  </data>
+  <data name="UIModel_NetworkProtection_Title" xml:space="preserve">
+    <value>Enable Microsoft Defender Exploit Guard network protection</value>
+  </data>
+  <data name="UIModel_NetworkProtection_Description" xml:space="preserve">
+    <value>Network protection helps prevent users from using any application to access dangerous domains that may host phishing scams, exploits, and other malicious content on the Internet.</value>
+  </data>
+  <data name="UIModel_Exception_AntispywareProtectionDisabled" xml:space="preserve">
+    <value>A third-party antivirus is installed.</value>
+  </data>
+  <data name="UIModel_PUAppsDetection_Title" xml:space="preserve">
+    <value>Enable detection of potentially unwanted applications and block them with Microsoft Defender</value>
+  </data>
+  <data name="UIModel_PUAppsDetection_Description" xml:space="preserve">
+    <value>Potentially unwanted applications are not malware, but they can show unexpected ads, install other software, or slow your PC down.</value>
+  </data>
+  <data name="UIModel_DefenderSandbox_Title" xml:space="preserve">
+    <value>Enable sandboxing for Microsoft Defender</value>
+  </data>
+  <data name="UIModel_DefenderSandbox_Description" xml:space="preserve">
+    <value>Running Microsoft Defender in a sandbox ensures that in the unlikely event of a compromise, malicious actions are limited to the isolated environment, protecting the rest of the system from harm. A restart is required.</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_Title" xml:space="preserve">
+    <value>Create the `Process Creation` custom view in Event Viewer</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_Description" xml:space="preserve">
+    <value>Enable logging of running processes, including their arguments, and PowerShell scripts, and create the custom `Process Creation` view in Event Viewer. Event Viewer will be closed if it is open.</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_QueryDescription" xml:space="preserve">
+    <value>Track launched processes and PowerShell activity</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_QueryName" xml:space="preserve">
+    <value>Process Creation</value>
+  </data>
+  <data name="SecurityPage_OpenEventViewer.Content" xml:space="preserve">
+    <value>Open Event Viewer</value>
+  </data>
+  <data name="UIModel_AppsSmartScreen_Title" xml:space="preserve">
+    <value>Check apps and files with Microsoft Defender SmartScreen</value>
+  </data>
+  <data name="UIModel_SaveZoneInformation_Title" xml:space="preserve">
+    <value>Mark files that have been downloaded from the Internet as unsafe</value>
+  </data>
+  <data name="UIModel_SaveZoneInformation_Description" xml:space="preserve">
+    <value>Attachment Manager is included in Windows to protect your PC from unsafe files downloaded from the Internet. If Attachment Manager identifies an attachment that might be unsafe, it prevents (blocks) you from opening the file or warns you before you open it. The metadata is saved as an Alternate Data Stream (ADS). If you wish to unblock a downloaded file manually, right-click it, select Properties, and click `Unblock`.</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title" xml:space="preserve">
+    <value>Configure DNS using DNS-over-HTTPS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Description" xml:space="preserve">
+    <value>DNS-over-HTTPS encrypts DNS queries, so others on the network cannot see which sites you open or replace the answers. The DNS servers of the selected provider are set for the network adapter currently in use. [Learn more about the DNS-over-HTTPS client in Windows](https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support)</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_1" xml:space="preserve">
+    <value>Cloudflare DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_2" xml:space="preserve">
+    <value>Google Public DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_3" xml:space="preserve">
+    <value>Quad9 DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_4" xml:space="preserve">
+    <value>AdGuard DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_5" xml:space="preserve">
+    <value>OpenDNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_ThirdParty" xml:space="preserve">
+    <value>Third-party DoH</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_1" xml:space="preserve">
+    <value>https://developers.cloudflare.com/1.1.1.1/setup/windows/</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_2" xml:space="preserve">
+    <value>https://developers.google.com/speed/public-dns/docs/using</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_3" xml:space="preserve">
+    <value>https://quad9.net/service/service-addresses-and-features/</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_4" xml:space="preserve">
+    <value>https://adguard-dns.io/public-dns.html</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_5" xml:space="preserve">
+    <value>https://www.cisco.com/c/en/us/support/docs/security/umbrella/224705-configure-dns-over-https-doh-with.html</value>
+  </data>
+  <data name="UIModel_LocalSecurityAuthority_Title" xml:space="preserve">
+    <value>Enable protection for the Local Security Authority (LSA) process without UEFI lock to prevent code injection</value>
+  </data>
+  <data name="UIModel_LocalSecurityAuthority_Description" xml:space="preserve">
+    <value>Protection for the Local Security Authority (LSA) prevents non-protected processes from reading its memory and injecting code. This feature provides added security for the credentials that LSA stores and manages. A restart is required.</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Title" xml:space="preserve">
+    <value>Configure UAC behavior</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Description" xml:space="preserve">
+    <value>When User Account Control (UAC) is enabled, Windows prompts for consent or prompts for credentials of a valid local administrator account before starting a program or task that requires a full administrator access token. This prompt ensures that no malicious software can be silently installed or run. With `Never notify`, apps can make changes to your computer without asking you, so this protection is turned off. Not recommended.</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Title_1" xml:space="preserve">
+    <value>Notify me only when apps try to make changes to my computer</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Title_2" xml:space="preserve">
+    <value>Never notify</value>
+  </data>
+  <data name="UIModel_MSIExtractContext_Title" xml:space="preserve">
+    <value>Show the `Extract all` item in the Windows Installer (.msi) context menu</value>
+  </data>
+  <data name="UIModel_MSIExtractContext_Description" xml:space="preserve">
+    <value>The `Extract all` context menu item extracts all contents of the .msi file into the `Extracted` folder next to the file.</value>
+  </data>
+  <data name="UIModel_CABInstallContext_Title" xml:space="preserve">
+    <value>Show the `Install` item in the Cabinet (.cab) file context menu</value>
+  </data>
+  <data name="UIModel_CABInstallContext_Description" xml:space="preserve">
+    <value>The `Install` item installs the update package from the .cab file with DISM.</value>
+  </data>
+  <data name="UIModel_Exception_CABInstallContext_DefaultArchiver" xml:space="preserve">
+    <value>A third-party archiver is installed.</value>
+  </data>
+  <data name="UIModel_UseStoreOpenWith_Title" xml:space="preserve">
+    <value>Show the `Look for an app in the Microsoft Store` item in the `Open with` dialog</value>
+  </data>
+  <data name="UIModel_UseStoreOpenWith_Description" xml:space="preserve">
+    <value>When you open a file with an unknown extension, Windows offers to look for an app in the Microsoft Store.</value>
+  </data>
+  <data name="UIModel_OpenWindowsTerminalAdminContext_Title" xml:space="preserve">
+    <value>Open Windows Terminal from the context menu as administrator by default</value>
+  </data>
+  <data name="UIModel_Exception_OpenWindowsTerminalAdminContext_ConfigurationNotValid" xml:space="preserve">
+    <value>The JSON file "{0}" is not valid.</value>
+  </data>
+  <data name="Control_Slogan.Text" xml:space="preserve">
+    <value>With a passion for tweaking</value>
+  </data>
+  <data name="Control_SloganEnd.Text" xml:space="preserve">
+    <value>Wisely</value>
+  </data>
+  <data name="SettingsPage_ReportBug.Text" xml:space="preserve">
+    <value>Found a bug? Let us know!</value>
+  </data>
+  <data name="App_Website.Text" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="App_GitHub.Text" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="App_Telegram.Text" xml:space="preserve">
+    <value>Telegram</value>
+  </data>
+  <data name="App_Discord.Text" xml:space="preserve">
+    <value>Discord</value>
+  </data>
+  <data name="App_Email.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Write an email</value>
+  </data>
+  <data name="App_CopyEmail.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Copy the mail address</value>
+  </data>
+  <data name="App_CopyEmail.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Copy the mail address</value>
+  </data>
+  <data name="App_CopyEmailItem.Text" xml:space="preserve">
+    <value>Copy the mail address</value>
+  </data>
+  <data name="SettingsPage_SelectedTheme.Header" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Settings_Themes_Default" xml:space="preserve">
+    <value>Follow Windows theme</value>
+  </data>
+  <data name="Settings_Themes_Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Settings_Themes_Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="SettingsPage_RememberTheme.Content" xml:space="preserve">
+    <value>Remember the chosen theme</value>
+  </data>
+  <data name="SettingsPage_Language.Header" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Settings_Languages_Default" xml:space="preserve">
+    <value>Follow Windows language</value>
+  </data>
+  <data name="SettingsPage_LanguageDropsChoices.Message" xml:space="preserve">
+    <value>Changing the language will cancel the settings that are chosen but not applied yet.</value>
+  </data>
+  <data name="SettingsPage_RestorePoint.Header" xml:space="preserve">
+    <value>Restore point</value>
+  </data>
+  <data name="SettingsPage_RestorePoint.Description" xml:space="preserve">
+    <value>Create a system restore point now. A restore point keeps the system files, the registry, the installed programs and the drivers as a whole; your personal files are not a part of it.</value>
+  </data>
+  <data name="Button_CreateRestorePoint.Content" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="SettingsPage_SkipRestorePointQuestion.Content" xml:space="preserve">
+    <value>Do not ask about a restore point before applying settings</value>
+  </data>
+  <data name="SettingsPage_RestorePoints_Title.Text" xml:space="preserve">
+    <value>Restore points created by SophiApp for Windows</value>
+  </data>
+  <data name="SettingsPage_RestorePoints_None.Text" xml:space="preserve">
+    <value>There are no such restore points yet.</value>
+  </data>
+  <data name="Button_RestoreToPoint.Content" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="Dialog_Restore_Title" xml:space="preserve">
+    <value>Restore Windows to the point of {0}?</value>
+  </data>
+  <data name="Dialog_Restore_Text" xml:space="preserve">
+    <value>Windows will restart at once and return the system files, the registry, the installed programs and the drivers to the state they had when the restore point was created. Your personal files are not changed. Save your work in other programs first.</value>
+  </data>
+  <data name="Dialog_Restore_Restart" xml:space="preserve">
+    <value>Restore and restart</value>
+  </data>
+  <data name="SettingsPage_RestorePointCreated.Message" xml:space="preserve">
+    <value>The restore point has been created.</value>
+  </data>
+  <data name="SettingsPage_RestorePointNotCreated.Message" xml:space="preserve">
+    <value>The restore point could not be created. See the log file for details.</value>
+  </data>
+  <data name="SettingsPage_RestoreNotStarted.Message" xml:space="preserve">
+    <value>Windows could not start the restore. See the log file for details.</value>
+  </data>
+  <data name="SettingsPage_Updates.Header" xml:space="preserve">
+    <value>App updates</value>
+  </data>
+  <data name="Settings_Updates_Default" xml:space="preserve">
+    <value>The app looks for a new version each time it starts. You can also check right now.</value>
+  </data>
+  <data name="Settings_Updates_Latest" xml:space="preserve">
+    <value>You have the latest version of SophiApp for Windows.</value>
+  </data>
+  <data name="Settings_Updates_Failed" xml:space="preserve">
+    <value>Could not check for a new version: GitHub did not answer. Check your internet connection and try again.</value>
+  </data>
+  <data name="Button_CheckForUpdates.Content" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="SettingsPage_Changes.Header" xml:space="preserve">
+    <value>What's new</value>
+  </data>
+  <data name="SettingsPage_Changes.Description" xml:space="preserve">
+    <value>The list of changes of this version.</value>
+  </data>
+  <data name="Button_ShowChanges.Content" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="SettingsPage_HideChanges.Content" xml:space="preserve">
+    <value>Do not show the list of changes after an update</value>
+  </data>
+  <data name="SettingsPage_Reset.Header" xml:space="preserve">
+    <value>Windows default settings</value>
+  </data>
+  <data name="SettingsPage_Reset.Description" xml:space="preserve">
+    <value>Return the settings of this app to the values of a clean Windows. Uninstalled UWP apps are not restored.</value>
+  </data>
+  <data name="Button_ResetToDefaults.Content" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="Dialog_Reset_Title" xml:space="preserve">
+    <value>Reset the settings to Windows defaults?</value>
+  </data>
+  <data name="Dialog_Reset_Text" xml:space="preserve">
+    <value>Settings that differ from a clean Windows: {0}. They will get their default values.</value>
+  </data>
+  <data name="Dialog_Reset_Kept" xml:space="preserve">
+    <value>Uninstalled UWP apps, installed components, default apps, the power plan, the input method, and the locations of user folders stay as they are.</value>
+  </data>
+  <data name="Dialog_Reset_Nothing" xml:space="preserve">
+    <value>All settings already have the values of a clean Windows.</value>
+  </data>
+  <data name="Dialog_Reset_Review" xml:space="preserve">
+    <value>Review first</value>
+  </data>
+  <data name="SettingsPage_Team.Header" xml:space="preserve">
+    <value>Team Sophia</value>
+  </data>
+  <data name="AppTeam_ProjectLead.Text" xml:space="preserve">
+    <value>Project Lead: Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_Developer.Text" xml:space="preserve">
+    <value>Development: Dmitry "Inestic" Dyomin, Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_UxDeveloper.Text" xml:space="preserve">
+    <value>UI/UX Design: Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_Tester.Text" xml:space="preserve">
+    <value>QA &amp; QC: Yevhenii "lowlif3" Zabronskyi, Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_Supporter.Text" xml:space="preserve">
+    <value>Financial &amp; Moral Support: David "BenchTweakGaming" Nguyen</value>
+  </data>
+  <data name="AppTeam_Promoter.Text" xml:space="preserve">
+    <value>Product promotion: Pavel "Negative" Shovkun</value>
+  </data>
+  <data name="AppTeam_SpecialThanks.Text" xml:space="preserve">
+    <value>Special thanks to</value>
+  </data>
+  <data name="AppTeam_ThanksDesigner.Text" xml:space="preserve">
+    <value>UI/UX Design: Vladimir Palii</value>
+  </data>
+  <data name="AppTeam_Donater.Text" xml:space="preserve">
+    <value>The anonymous donater</value>
+  </data>
+  <data name="Preset_Notice_Chosen" xml:space="preserve">
+    <value>Preset "{0}": settings chosen: {1}. Look them through and select Apply.</value>
+  </data>
+  <data name="Preset_Notice_NothingToChange" xml:space="preserve">
+    <value>Preset "{0}": Windows already has these values, there is nothing to apply.</value>
+  </data>
+  <data name="Preset_Notice_OnlyApps" xml:space="preserve">
+    <value>Preset "{0}":</value>
+  </data>
+  <data name="Preset_Notice_UwpApps" xml:space="preserve">
+    <value>UWP apps chosen to be uninstalled: {0}. They will be uninstalled when you select Apply.</value>
+  </data>
+  <data name="Preset_Notice_Skipped" xml:space="preserve">
+    <value>Skipped, as it is not available on this PC or its value does not fit: {0}.</value>
+  </data>
+  <data name="Preset_Notice_Unknown" xml:space="preserve">
+    <value>Unknown names: {0}.</value>
+  </data>
+  <data name="Preset_Notice_NotRead" xml:space="preserve">
+    <value>The preset "{0}" could not be read. A preset is a JSON file with the "Settings" section.</value>
+  </data>
+  <data name="Preset_Notice_NotFound" xml:space="preserve">
+    <value>The preset "{0}" was not found: there is no such file and no preset of the app with this name.</value>
+  </data>
+  <data name="Preset_Notice_Saved" xml:space="preserve">
+    <value>Settings saved: {0}. File: {1}</value>
+  </data>
+  <data name="Preset_Notice_NotSaved" xml:space="preserve">
+    <value>The preset could not be saved to {0}.</value>
+  </data>
+  <data name="Preset_Report_Title" xml:space="preserve">
+    <value>Preset "{0}"</value>
+  </data>
+  <data name="Preset_Report_Summary" xml:space="preserve">
+    <value>To apply: {0}. Already set: {1}. Left out: {2}.</value>
+  </data>
+  <data name="Preset_Report_HintApply" xml:space="preserve">
+    <value>The values are chosen in the settings, nothing is changed in Windows yet. Look them through and select Apply.</value>
+  </data>
+  <data name="Preset_Report_HintNothing" xml:space="preserve">
+    <value>There is nothing to apply.</value>
+  </data>
+  <data name="Preset_Report_Chosen" xml:space="preserve">
+    <value>Will be changed when you select Apply</value>
+  </data>
+  <data name="Preset_Report_AlreadySet" xml:space="preserve">
+    <value>Already set in Windows</value>
+  </data>
+  <data name="Preset_Report_Unavailable" xml:space="preserve">
+    <value>Not available on this PC</value>
+  </data>
+  <data name="Preset_Report_OtherEdition" xml:space="preserve">
+    <value>Not available in this edition of Windows</value>
+  </data>
+  <data name="Preset_Report_WrongValue" xml:space="preserve">
+    <value>The value in the preset does not fit</value>
+  </data>
+  <data name="Preset_Report_UnknownName" xml:space="preserve">
+    <value>There is no setting with this name</value>
+  </data>
+  <data name="Preset_Report_MoreNames" xml:space="preserve">
+    <value>More unknown names: {0}</value>
+  </data>
+  <data name="Preset_Report_UwpApps" xml:space="preserve">
+    <value>UWP apps to uninstall</value>
+  </data>
+  <data name="Preset_Report_UwpAppsChosen" xml:space="preserve">
+    <value>Will be uninstalled when you select Apply</value>
+  </data>
+  <data name="Preset_Report_UwpAppsNotInstalled" xml:space="preserve">
+    <value>None of these apps is installed</value>
+  </data>
+  <data name="Panel_ApplyCustomizations_Apply.Text" xml:space="preserve">
+    <value>Apply changes?</value>
+  </data>
+  <data name="Button_Cancel.Content" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Button_Apply.Content" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Panel_RestorePointQuestion.Text" xml:space="preserve">
+    <value>Create a restore point before applying?</value>
+  </data>
+  <data name="Panel_Status_CreatingRestorePoint" xml:space="preserve">
+    <value>Creating a restore point</value>
+  </data>
+  <data name="Panel_Status_RestartingToRestore" xml:space="preserve">
+    <value>Windows is restarting to restore the system</value>
+  </data>
+  <data name="Panel_RestorePointFailure.Message" xml:space="preserve">
+    <value>The restore point could not be created, so the settings were not applied. See the log file for details.</value>
+  </data>
+  <data name="Panel_Status_ApplyingOne" xml:space="preserve">
+    <value>Applying: {0}</value>
+  </data>
+  <data name="Panel_Status_Applying" xml:space="preserve">
+    <value>Applying {0} of {1}: {2}</value>
+  </data>
+  <data name="Panel_Install_Installing" xml:space="preserve">
+    <value>Installing {0}</value>
+  </data>
+  <data name="Panel_Install_Updating" xml:space="preserve">
+    <value>Updating {0}</value>
+  </data>
+  <data name="Panel_Install_Uninstalling" xml:space="preserve">
+    <value>Uninstalling {0}</value>
+  </data>
+  <data name="Panel_Install_Restoring" xml:space="preserve">
+    <value>Restoring {0}</value>
+  </data>
+  <data name="Panel_Status_Uninstalling" xml:space="preserve">
+    <value>Uninstalling {0} of {1}: {2}</value>
+  </data>
+  <data name="Panel_Step_GettingDownloadLink" xml:space="preserve">
+    <value>getting the download link</value>
+  </data>
+  <data name="Panel_Step_Downloading" xml:space="preserve">
+    <value>downloading</value>
+  </data>
+  <data name="Panel_Step_DownloadingPercent" xml:space="preserve">
+    <value>downloading, {0}%</value>
+  </data>
+  <data name="Panel_Step_Installing" xml:space="preserve">
+    <value>running the installer</value>
+  </data>
+  <data name="Panel_Step_Uninstalling" xml:space="preserve">
+    <value>running the uninstaller</value>
+  </data>
+  <data name="Panel_Step_Extracting" xml:space="preserve">
+    <value>extracting the archive</value>
+  </data>
+  <data name="Panel_Step_RestartingExplorer" xml:space="preserve">
+    <value>restarting File Explorer</value>
+  </data>
+  <data name="Panel_Step_RemovingFiles" xml:space="preserve">
+    <value>removing leftover files</value>
+  </data>
+  <data name="Panel_Step_WindowsFeature" xml:space="preserve">
+    <value>changing a Windows feature, this may take a few minutes</value>
+  </data>
+  <data name="Panel_Step_ExportingAssociations" xml:space="preserve">
+    <value>exporting the default apps</value>
+  </data>
+  <data name="Panel_Step_ImportingAssociation" xml:space="preserve">
+    <value>default app {0} of {1}</value>
+  </data>
+  <data name="Button_CancelDownload.Content" xml:space="preserve">
+    <value>Cancel download</value>
+  </data>
+  <data name="Panel_Status_UpdatingPolicies" xml:space="preserve">
+    <value>Updating policies</value>
+  </data>
+  <data name="Panel_Status_RestartingExplorer" xml:space="preserve">
+    <value>Restarting File Explorer</value>
+  </data>
+  <data name="Panel_RestartReminder.Message" xml:space="preserve">
+    <value>Make sure to restart your PC.</value>
+  </data>
+  <data name="Dialog_Applying_Title" xml:space="preserve">
+    <value>Applying settings: {0} of {1}</value>
+  </data>
+  <data name="Setting_TurnedOn" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="Setting_TurnedOff" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="Dialog_Applied_Title" xml:space="preserve">
+    <value>Applied settings: {0} of {1}</value>
+  </data>
+  <data name="Dialog_Applied_NoRestart" xml:space="preserve">
+    <value>No restart is needed.</value>
+  </data>
+  <data name="Dialog_Applied_Close" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Panel_ShadowStorageNotice" xml:space="preserve">
+    <value>Shadow copies (including restore points) for the system drive take up {0} GB.</value>
+  </data>
+  <data name="Button_OpenSystemProtection.Content" xml:space="preserve">
+    <value>Open System Protection</value>
+  </data>
+  <data name="UIModel_Exception_InstallFailed" xml:space="preserve">
+    <value>The operation failed. Check your Internet connection and try again.</value>
+  </data>
+  <data name="UIModel_Exception_LocationServicesDisabled" xml:space="preserve">
+    <value>Network shell commands need location permission to access WLAN information. Turn on Location services on the Location page in Privacy &amp; security settings.</value>
+  </data>
+  <data name="UIModel_Action_OpenLocationSettings" xml:space="preserve">
+    <value>Open Location settings</value>
+  </data>
+  <data name="UIModel_Exception_DownloadCanceled" xml:space="preserve">
+    <value>The download was canceled.</value>
+  </data>
+  <data name="UIModel_Notice_SetByAnotherSetting" xml:space="preserve">
+    <value>The value is set by "{0}", which you have chosen. Take that choice back to change this setting.</value>
+  </data>
+  <data name="UIModel_Exception_ActiveNetworkAdapterNotFound" xml:space="preserve">
+    <value>Couldn't determine the network adapter currently in use: no active network connection was found. Connect to a network.</value>
+  </data>
+  <data name="UIModel_Exception_DnsServerNotResponding" xml:space="preserve">
+    <value>The DNS-over-HTTPS server of "{0}" isn't responding. The default DNS servers were restored.</value>
+  </data>
+  <data name="Panel_ProPage.Title" xml:space="preserve">
+    <value>SophiApp Pro</value>
+  </data>
+  <data name="Panel_ProPage.Message" xml:space="preserve">
+    <value>The settings of this page are part of the Pro edition. You can look through them here, and a license is needed to change them. Any of them can be returned to its Windows default for free.</value>
+  </data>
+  <data name="Button_AboutPro.Content" xml:space="preserve">
+    <value>What Pro has</value>
+  </data>
+  <data name="Button_BuyPro.Content" xml:space="preserve">
+    <value>Buy Pro</value>
+  </data>
+  <data name="Button_EnterLicenseKey.Content" xml:space="preserve">
+    <value>Enter a license key</value>
+  </data>
+  <data name="Button_ReleaseLicense.Content" xml:space="preserve">
+    <value>Remove from this PC</value>
+  </data>
+  <data name="SettingsPage_License.Header" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="SettingsPage_ReleaseLicense.Header" xml:space="preserve">
+    <value>Use the license on another PC</value>
+  </data>
+  <data name="SettingsPage_ReleaseLicense.Description" xml:space="preserve">
+    <value>The license leaves this PC, and its key can be activated on another one.</value>
+  </data>
+  <data name="License_Edition_Free" xml:space="preserve">
+    <value>Free edition</value>
+  </data>
+  <data name="License_Edition_Pro" xml:space="preserve">
+    <value>Pro edition</value>
+  </data>
+  <data name="License_Details_Free" xml:space="preserve">
+    <value>The System, UWP | Gaming and Task Scheduler pages, presets, and the command line are part of the Pro edition.</value>
+  </data>
+  <data name="License_Details_Pro" xml:space="preserve">
+    <value>Updates until {0}. The versions released by that day keep the Pro edition for good.</value>
+  </data>
+  <data name="License_Details_Expired" xml:space="preserve">
+    <value>The license covers the versions released until {0}, and this version is newer, so it works as the free edition. Use a version the license covers, or buy another year of updates.</value>
+  </data>
+  <data name="License_Details_Owner" xml:space="preserve">
+    <value>Licensed to {0}.</value>
+  </data>
+  <data name="License_Details_OtherDevice" xml:space="preserve">
+    <value>The license file on this PC was issued for another PC. Enter the key again or restore the purchase.</value>
+  </data>
+  <data name="License_Details_Damaged" xml:space="preserve">
+    <value>The license file on this PC cannot be read. Enter the key again or restore the purchase.</value>
+  </data>
+  <data name="License_Outcome_Done" xml:space="preserve">
+    <value>Done.</value>
+  </data>
+  <data name="License_Outcome_WrongKey" xml:space="preserve">
+    <value>There is no such key. Check that it is entered as in the letter you got after the purchase.</value>
+  </data>
+  <data name="License_Outcome_DeviceLimit" xml:space="preserve">
+    <value>The key is already in use on as many PCs as the license is bought for. Remove the license from one of them in the app settings, or contact the support.</value>
+  </data>
+  <data name="License_Outcome_Revoked" xml:space="preserve">
+    <value>This license is no longer valid: the purchase was refunded or disputed.</value>
+  </data>
+  <data name="License_Outcome_NotFound" xml:space="preserve">
+    <value>No license was activated on this PC before. Enter the key from the letter you got after the purchase.</value>
+  </data>
+  <data name="License_Outcome_NoConnection" xml:space="preserve">
+    <value>The license server did not answer. Check the Internet connection and try again.</value>
+  </data>
+  <data name="License_Outcome_ServerError" xml:space="preserve">
+    <value>The license server gave an answer the app does not understand. Try again later, or update the app.</value>
+  </data>
+  <data name="License_Outcome_NotSaved" xml:space="preserve">
+    <value>The license file could not be written to the folder of the app. Move the app to a folder you can write to.</value>
+  </data>
+  <data name="License_Outcome_NotAvailable" xml:space="preserve">
+    <value>A license cannot be activated in this build of the app yet.</value>
+  </data>
+  <data name="License_Notice_Activated" xml:space="preserve">
+    <value>The Pro edition is activated. Thank you for the purchase! The license is the License.json file beside the app: put new versions of the app into the same folder.</value>
+  </data>
+  <data name="License_Notice_Released" xml:space="preserve">
+    <value>The license is removed from this PC. Its key can be activated on another one.</value>
+  </data>
+  <data name="License_Notice_Revoked" xml:space="preserve">
+    <value>The license of this PC is no longer valid: the purchase was refunded or disputed. The app works as the free edition.</value>
+  </data>
+  <data name="License_Notice_PlaceFreed" xml:space="preserve">
+    <value>The license is no longer activated on this PC: its place was freed. The app works as the free edition. To get Pro back, enter the license key again.</value>
+  </data>
+  <data name="License_Notice_PresetsNeedPro" xml:space="preserve">
+    <value>Nothing is applied: presets are part of the Pro edition. Only the Default preset, which returns the settings to the Windows defaults, works in the free edition.</value>
+  </data>
+  <data name="License_Upgrade_Title" xml:space="preserve">
+    <value>This is part of SophiApp Pro</value>
+  </data>
+  <data name="License_Upgrade_Settings" xml:space="preserve">
+    <value>This setting belongs to a page of the Pro edition, so the choice is not kept.</value>
+  </data>
+  <data name="License_Upgrade_Presets" xml:space="preserve">
+    <value>Presets belong to the Pro edition: the ready-made ones, your own from a file, and saving the current settings to a file.</value>
+  </data>
+  <data name="License_Upgrade_Has" xml:space="preserve">
+    <value>The Pro edition has the System, UWP | Gaming and Task Scheduler pages, presets, and applying presets from the command line.</value>
+  </data>
+  <data name="License_Upgrade_Terms" xml:space="preserve">
+    <value>One purchase, no subscription. One license is for one PC; for several PCs you buy several licenses and get one key for all of them. The license comes with a year of updates, and every version released in that year keeps the Pro edition for good.</value>
+  </data>
+  <data name="License_Upgrade_Reset" xml:space="preserve">
+    <value>The free edition can always return these settings to the Windows defaults: one by one on their pages, or all at once in the app settings.</value>
+  </data>
+  <data name="License_Upgrade_Later" xml:space="preserve">
+    <value>Not now</value>
+  </data>
+  <data name="License_Key_Title.Text" xml:space="preserve">
+    <value>License key</value>
+  </data>
+  <data name="License_Key_Text.Text" xml:space="preserve">
+    <value>Enter the key from the letter you got after the purchase.</value>
+  </data>
+  <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
+    <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
+  </data>
+  <data name="License_Key_Box.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>License key</value>
+  </data>
+  <data name="License_Key_Sent.Text" xml:space="preserve">
+    <value>To activate the license, the app sends the key, its version, and a code of this PC to the license server. The code is a hash of hardware numbers: they cannot be read back from it. Nothing else is sent.</value>
+  </data>
+  <data name="License_Key_Restore.Content" xml:space="preserve">
+    <value>This PC had a license before: restore it without the key</value>
+  </data>
+  <data name="License_Key_Activate" xml:space="preserve">
+    <value>Activate</value>
+  </data>
+  <data name="Dialog_ReleaseLicense_Title" xml:space="preserve">
+    <value>Remove the license from this PC?</value>
+  </data>
+  <data name="Dialog_ReleaseLicense_Text" xml:space="preserve">
+    <value>The app will work as the free edition here. The key stays yours: you can activate it on another PC, or on this one again.</value>
+  </data>
+  <data name="CommandLine_ProRequired" xml:space="preserve">
+    <value>Presets are part of the Pro edition, and this PC has no license for this version. Nothing is applied. Activate a license in the app settings or with the -LicenseKey argument. The Default preset, which returns the settings to the Windows defaults, works without a license.</value>
+  </data>
+  <data name="CommandLine_PresetPro" xml:space="preserve">
+    <value>Presets need the Pro edition; without a license only the Default preset is applied, and the exit code for any other is {0}.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionFound_Licensed" xml:space="preserve">
+    <value>Your license covers the new version: it has the Pro edition on this PC as well.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionNotCovered_1" xml:space="preserve">
+    <value>It was released on {0}, and the updates of your license ended on {1}: with this license the new version works as the free edition.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionNotCovered_NoDate" xml:space="preserve">
+    <value>The updates of your license ended on {0}. If the new version was released later, it works as the free edition with this license.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionNotCovered_2.Text" xml:space="preserve">
+    <value>The version you have keeps the Pro edition for good. Select "Stay with this version" to go on with it. To have the Pro edition in the new version, buy another year of updates and enter the new key in the app settings: in this version or in the new one.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionKept" xml:space="preserve">
+    <value>SophiApp for Windows {0} is available. Your license does not cover it, so you stay with this version. Another year of updates is bought in the app settings.</value>
+  </data>
+  <data name="OsRequirements_LicenseIsKept" xml:space="preserve">
+    <value>Your Pro license is not affected: it stays with this PC. When the app starts again, the Pro edition works as before. After Windows is installed anew, the license is restored without the key in the app settings.</value>
+  </data>
+  <data name="Button_StayWithVersion.Content" xml:space="preserve">
+    <value>Stay with this version</value>
+  </data>
+  <data name="Button_BuyUpdates.Content" xml:space="preserve">
+    <value>Buy a year of updates</value>
+  </data>
+  <data name="SettingsPage_RenewLicense.Header" xml:space="preserve">
+    <value>Another year of updates</value>
+  </data>
+  <data name="License_Updates_Usual" xml:space="preserve">
+    <value>Another year of updates is bought for this license: the key stays the same, and the price is for all PCs of the license. The versions you already have keep the Pro edition without it.</value>
+  </data>
+  <data name="License_Updates_NewVersion" xml:space="preserve">
+    <value>SophiApp for Windows {0} is available, and it was released after your updates ended. This version keeps the Pro edition; the new one needs another year of updates.</value>
+  </data>
+  <data name="License_Upgrade_Checks" xml:space="preserve">
+    <value>Both editions check Windows at the start in the same way, and a license does not turn the checks off. A key takes a PC only after the app has started on it, so run the free edition first on every PC you buy a license for. If Windows is damaged later, the app does not start until Windows is repaired, and the license stays with that PC.</value>
+  </data>
+  <data name="CommandLine_LicenseKeyPlaceholder" xml:space="preserve">
+    <value>key</value>
+  </data>
+  <data name="CommandLine_LicenseKey" xml:space="preserve">
+    <value>Activates a license on this PC with the key from the e-mail of the purchase. One key works on as many PCs as the license is bought for, and each PC takes one place.</value>
+  </data>
+  <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
+    <value>The key is used after the startup checks are passed: a PC the app cannot start on takes no place. The presets of the same command line are applied after that.</value>
+  </data>
+  <data name="CommandLine_LicenseKeyClose" xml:space="preserve">
+    <value>With {0} and without presets the app closes as soon as the key is dealt with. The exit code is 0 if the license is activated, and {1} if it is not; the log tells why.</value>
+  </data>
+  <data name="License_Upgrade_EnterKey" xml:space="preserve">
+    <value>Enter a key</value>
+  </data>
+  <data name="License_Notice_NotForThisVersion" xml:space="preserve">
+    <value>The license is activated, but this version of the app was released after its updates ended, so the app works as the free edition here. Use a version the license covers, or buy another year of updates.</value>
+  </data>
+  <data name="License_Updates_Expired" xml:space="preserve">
+    <value>Another year of updates is bought for this license, and the key stays the same. The year is counted from the day of the payment: this version and every version released in that year work as the Pro edition.</value>
+  </data>
+  <data name="Welcome_Term_Agreements.Text" xml:space="preserve">
+    <value>I have read and accept the license agreement and the privacy policy.</value>
+  </data>
+  <data name="Welcome_ReadEula.Content" xml:space="preserve">
+    <value>Read the agreement</value>
+  </data>
+  <data name="Button_Close.Content" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="SettingsPage_Legal.Header" xml:space="preserve">
+    <value>Legal</value>
+  </data>
+  <data name="Button_LegalEula.Content" xml:space="preserve">
+    <value>License agreement</value>
+  </data>
+  <data name="Button_LegalPrivacy.Content" xml:space="preserve">
+    <value>Privacy policy</value>
+  </data>
+  <data name="Button_LegalRefund.Content" xml:space="preserve">
+    <value>Refund policy</value>
+  </data>
+  <data name="Button_LegalThirdParty.Content" xml:space="preserve">
+    <value>Third-party licenses</value>
+  </data>
+  <data name="Button_OlderVersions.Content" xml:space="preserve">
+    <value>Earlier versions</value>
+  </data>
+  <data name="Button_ManageDevices.Content" xml:space="preserve">
+    <value>Your account</value>
+  </data>
+  <data name="License_Upgrade_Legal" xml:space="preserve">
+    <value>Terms of the purchase:</value>
+  </data>
+  <data name="License_Upgrade_Price" xml:space="preserve">
+    <value>Price: {0}. The checkout page shows the amount with the tax of your country.</value>
+  </data>
+  <data name="License_Shop_NotAvailable" xml:space="preserve">
+    <value>A license cannot be bought in this build of the app yet.</value>
+  </data>
+  <data name="License_Renewal_Opened" xml:space="preserve">
+    <value>The payment page is opened in the browser. After the payment the app gets the new last day of the updates by itself within a few minutes. If it does not, restart the app.</value>
+  </data>
+  <data name="License_Notice_Renewed" xml:space="preserve">
+    <value>The updates of the license are paid until {0}. Thank you!</value>
+  </data>
+  <data name="DiagnosticTask_MareBackup" xml:space="preserve">
+    <value>Gathers data of Win32 apps for the app backup feature of Windows.</value>
+  </data>
+  <data name="DiagnosticTask_MicrosoftCompatibilityAppraiser" xml:space="preserve">
+    <value>Collects app telemetry if you take part in the Microsoft Customer Experience Improvement Program.</value>
+  </data>
+  <data name="DiagnosticTask_MicrosoftCompatibilityAppraiserExp" xml:space="preserve">
+    <value>Collects app telemetry if you take part in the Microsoft Customer Experience Improvement Program.</value>
+  </data>
+  <data name="DiagnosticTask_StartupAppTask" xml:space="preserve">
+    <value>Scans startup entries and notifies you if there are too many of them.</value>
+  </data>
+  <data name="DiagnosticTask_Proxy" xml:space="preserve">
+    <value>Collects and uploads data of the disk check at startup (autochk) if you take part in the Microsoft Customer Experience Improvement Program.</value>
+  </data>
+  <data name="DiagnosticTask_Consolidator" xml:space="preserve">
+    <value>Collects and sends Windows usage data to Microsoft if you take part in the Windows Customer Experience Improvement Program.</value>
+  </data>
+  <data name="DiagnosticTask_UsbCeip" xml:space="preserve">
+    <value>Collects statistics on the use of USB and information about your PC and sends them to Microsoft if you take part in the Windows Customer Experience Improvement Program.</value>
+  </data>
+  <data name="DiagnosticTask_MicrosoftWindowsDiskDiagnosticDataCollector" xml:space="preserve">
+    <value>Sends general information about the disks and the system to Microsoft if you take part in the Customer Experience Improvement Program.</value>
+  </data>
+  <data name="DiagnosticTask_MapsToastTask" xml:space="preserve">
+    <value>Shows notifications related to maps.</value>
+  </data>
+  <data name="DiagnosticTask_MapsUpdateTask" xml:space="preserve">
+    <value>Checks for updates to the maps downloaded for offline use. If the task is turned off, Windows does not notify you of updated maps.</value>
+  </data>
+  <data name="PowerPlan_Balanced" xml:space="preserve">
+    <value>Balanced</value>
+  </data>
+  <data name="PowerPlan_HighPerformance" xml:space="preserve">
+    <value>High performance</value>
+  </data>
+  <data name="PowerPlan_PowerSaver" xml:space="preserve">
+    <value>Power saver</value>
+  </data>
+  <data name="PowerPlan_UltimatePerformance" xml:space="preserve">
+    <value>Ultimate Performance</value>
+  </data>
+</root>

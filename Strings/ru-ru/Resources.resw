@@ -1,0 +1,2490 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>SophiApp for Windows</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>SophiApp for Windows</value>
+  </data>
+  <data name="CommandLine_Usage" xml:space="preserve">
+    <value>Использование:</value>
+  </data>
+  <data name="CommandLine_Placeholder" xml:space="preserve">
+    <value>имя или файл</value>
+  </data>
+  <data name="CommandLine_Preset" xml:space="preserve">
+    <value>Применяет пресеты сразу после запуска, без вопросов, один поверх другого.</value>
+  </data>
+  <data name="CommandLine_PresetNames" xml:space="preserve">
+    <value>Пресеты самой программы: {0}, {1}, {2} (значения чистой Windows).</value>
+  </data>
+  <data name="CommandLine_PresetFile" xml:space="preserve">
+    <value>Свой пресет — это файл JSON, созданный в программе: Пресеты &gt; Экспортировать текущие параметры как пресет.</value>
+  </data>
+  <data name="CommandLine_RestorePoint" xml:space="preserve">
+    <value>Сначала создается точка восстановления, если вопрос о ней не отключен в параметрах программы.</value>
+  </data>
+  <data name="CommandLine_SecondCopy" xml:space="preserve">
+    <value>Если программа уже открыта, пресеты применяются в ней.</value>
+  </data>
+  <data name="CommandLine_RestorePointKey" xml:space="preserve">
+    <value>Перед применением пресетов создается точка восстановления.</value>
+  </data>
+  <data name="CommandLine_RestorePointSkip" xml:space="preserve">
+    <value>Пресеты применяются без точки восстановления.</value>
+  </data>
+  <data name="CommandLine_Close" xml:space="preserve">
+    <value>Закрывает программу после применения пресетов. Код завершения 0 — применено все, 1 — пресет не удалось прочитать или параметр не удалось применить.</value>
+  </data>
+  <data name="CommandLine_CloseStays" xml:space="preserve">
+    <value>Программа остается открытой, если запуск остановила проверка, которую нельзя пропустить, например ожидание перезагрузки.</value>
+  </data>
+  <data name="CommandLine_Answers" xml:space="preserve">
+    <value>На вопросы, которые программа задает при запуске, можно ответить здесь, и тогда у ПК никто не нужен:</value>
+  </data>
+  <data name="CommandLine_BitLocker" xml:space="preserve">
+    <value>Системный диск зашифрован, хотя BitLocker отключен: диск расшифровывается.</value>
+  </data>
+  <data name="CommandLine_BitLockerSkip" xml:space="preserve">
+    <value>Системный диск зашифрован, хотя BitLocker отключен: диск остается как есть.</value>
+  </data>
+  <data name="CommandLine_SecureBoot" xml:space="preserve">
+    <value>Secure Boot отключен: программа продолжает работу.</value>
+  </data>
+  <data name="CommandLine_UefiCertificates" xml:space="preserve">
+    <value>Сертификаты Secure Boot требуют обновления: программа продолжает работу.</value>
+  </data>
+  <data name="CommandLine_LegacyBoot" xml:space="preserve">
+    <value>Windows загружается в режиме Legacy BIOS вместо UEFI: программа продолжает работу.</value>
+  </data>
+  <data name="CommandLine_Internet" xml:space="preserve">
+    <value>Сайты, с которых программа получает данные, недоступны: программа продолжает работу без этих данных.</value>
+  </data>
+  <data name="CommandLine_Terms" xml:space="preserve">
+    <value>Вы прочитали лицензионное соглашение и политику конфиденциальности программы и принимаете их, страница приветствия не показывается.</value>
+  </data>
+  <data name="CommandLine_Help" xml:space="preserve">
+    <value>Показывает эту справку.</value>
+  </data>
+  <data name="CommandLine_Examples" xml:space="preserve">
+    <value>Примеры:</value>
+  </data>
+  <data name="CommandLine_NoRights" xml:space="preserve">
+    <value>SophiApp for Windows нужны права администратора. Программа не запущена: запрос прав отклонен.</value>
+  </data>
+  <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="Welcome_Title.Text" xml:space="preserve">
+    <value>Добро пожаловать</value>
+  </data>
+  <data name="Welcome_Intro.Text" xml:space="preserve">
+    <value>Что стоит знать перед началом работы.</value>
+  </data>
+  <data name="Welcome_Fact_Games" xml:space="preserve">
+    <value>Программа не изменяет файлы игр и не вмешивается в работу античитов, включая **VAC** и **Easy Anti-Cheat**.</value>
+  </data>
+  <data name="Welcome_Fact_Team" xml:space="preserve">
+    <value>Если столкнетесь с проблемой, напишите **Team Sophia** через GitHub, Telegram, Discord или по почте: мы разберемся.</value>
+  </data>
+  <data name="Welcome_Fact_Methods.Text" xml:space="preserve">
+    <value>Параметры меняются средствами самой Windows: через ее API, политики и реестр. Программа не изменяет системные файлы, ничего не ломает и не предлагает отключить Microsoft Defender или получение обновлений Windows.</value>
+  </data>
+  <data name="Welcome_Fact_Privacy.Text" xml:space="preserve">
+    <value>Бесплатная редакция ничего нам не отправляет. Интернет нужен для проверки новых версий и загрузки компонентов, которые вы выберете сами. Активация лицензии Pro отправляет нам ключ и код ПК: хеш номеров оборудования.</value>
+  </data>
+  <data name="Welcome_Fact_Portable.Text" xml:space="preserve">
+    <value>Программа портативная: установка не нужна, свои параметры, журнал и лицензию Pro она хранит в собственной папке, а временные файлы удаляет при закрытии.</value>
+  </data>
+  <data name="Welcome_ReadPolicy.Content" xml:space="preserve">
+    <value>Прочитать политику</value>
+  </data>
+  <data name="Welcome_Back.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Welcome_Back.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="ChangesDialog_Title.Text" xml:space="preserve">
+    <value>Что нового</value>
+  </data>
+  <data name="ChangesDialog_NewSettings.Text" xml:space="preserve">
+    <value>Новые параметры</value>
+  </data>
+  <data name="ChangesDialog_Changes.Text" xml:space="preserve">
+    <value>Другие изменения</value>
+  </data>
+  <data name="Button_DoNotShowAgain.Content" xml:space="preserve">
+    <value>Больше не показывать</value>
+  </data>
+  <data name="Button_GotIt.Content" xml:space="preserve">
+    <value>Понятно</value>
+  </data>
+  <data name="ChangesDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Понятно</value>
+  </data>
+  <data name="StartupPage_Title.Text" xml:space="preserve">
+    <value>Проверка Windows</value>
+  </data>
+  <data name="StartupCheck_Passed" xml:space="preserve">
+    <value>пройдено</value>
+  </data>
+  <data name="StartupCheck_Failed" xml:space="preserve">
+    <value>не пройдено</value>
+  </data>
+  <data name="OsRequirements_GetWindowsComponentStability" xml:space="preserve">
+    <value>Проверка стабильности компонентов Windows…</value>
+  </data>
+  <data name="OsRequirements_WindowsComponentStabilityDisrupted" xml:space="preserve">
+    <value>Обнаружено нарушение стабильности работы компонента "{0}".</value>
+  </data>
+  <data name="OsRequirements_ReinstallWindows.Text" xml:space="preserve">
+    <value>SophiApp for Windows не работает в поврежденной Windows. Переустановите Windows с оригинального образа Microsoft и запустите программу заново.</value>
+  </data>
+  <data name="Button_DownloadWindows.Content" xml:space="preserve">
+    <value>Скачать Windows 11</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_1.Text" xml:space="preserve">
+    <value>Запуск Windows PowerShell запрещен, поэтому часть параметров нельзя прочитать и применить.</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_Antivirus" xml:space="preserve">
+    <value>Скорее всего, его блокирует антивирус: {0}.</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_Unknown" xml:space="preserve">
+    <value>Скорее всего, его блокирует защитная программа.</value>
+  </data>
+  <data name="OsRequirements_PowerShellBlocked_2.Text" xml:space="preserve">
+    <value>Разрешите SophiApp for Windows запускать Windows PowerShell в этой программе и запустите программу заново.</value>
+  </data>
+  <data name="OsRequirements_GetCpuArchitecture" xml:space="preserve">
+    <value>Проверка архитектуры процессора…</value>
+  </data>
+  <data name="OsRequirements_UnsupportedArchitecture_1" xml:space="preserve">
+    <value>Архитектура вашего процессора — "{0}". SophiApp for Windows работает только на процессорах x64, поэтому на этом компьютере ее использовать нельзя.</value>
+  </data>
+  <data name="OsRequirements_GetAppNewVersion" xml:space="preserve">
+    <value>Проверка последней версии SophiApp for Windows…</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionFound_1" xml:space="preserve">
+    <value>Доступна новая версия: SophiApp for Windows {0}.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionFound_2.Text" xml:space="preserve">
+    <value>Эта версия больше не запускается. Нажмите «Обновить», чтобы открыть страницу новой версии, скачайте ее и запускайте вместо этой.</value>
+  </data>
+  <data name="Button_Update.Content" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="OsRequirements_RunFromLoggedUser" xml:space="preserve">
+    <value>Проверка прав текущего пользователя…</value>
+  </data>
+  <data name="OsRequirements_LoggedUserNotAdmin_1" xml:space="preserve">
+    <value>У вошедшего в систему пользователя "{0}" нет прав администратора.</value>
+  </data>
+  <data name="OsRequirements_LoggedUserNotAdmin_2" xml:space="preserve">
+    <value>SophiApp for Windows запущена от имени "{0}", поэтому параметры применились бы к этой учетной записи, а не к вашей.</value>
+  </data>
+  <data name="OsRequirements_LoggedUserNotAdmin_3.Text" xml:space="preserve">
+    <value>Войдите в Windows под учетной записью с правами администратора и запустите SophiApp for Windows заново.</value>
+  </data>
+  <data name="OsRequirements_GetHarmfulTweaker" xml:space="preserve">
+    <value>Поиск вредоносных твикеров…</value>
+  </data>
+  <data name="OsRequirements_HarmfulTweakerFound" xml:space="preserve">
+    <value>Стабильность Windows могла быть нарушена использованием {0}.</value>
+  </data>
+  <data name="OsRequirements_Malware_GhostToolbox" xml:space="preserve">
+    <value>Ghost Toolbox</value>
+  </data>
+  <data name="OsRequirements_Malware_Win10Tweaker" xml:space="preserve">
+    <value>Win 10 Tweaker</value>
+  </data>
+  <data name="OsRequirements_Malware_BoosterX" xml:space="preserve">
+    <value>BoosterX</value>
+  </data>
+  <data name="OsRequirements_Malware_RevisionTool" xml:space="preserve">
+    <value>Revision Tool</value>
+  </data>
+  <data name="OsRequirements_Malware_WinClean" xml:space="preserve">
+    <value>WinClean</value>
+  </data>
+  <data name="OsRequirements_Malware_AtlasOS" xml:space="preserve">
+    <value>Atlas OS</value>
+  </data>
+  <data name="OsRequirements_Malware_AutoSettingsPS" xml:space="preserve">
+    <value>AutoSettingsPS</value>
+  </data>
+  <data name="OsRequirements_Malware_ModernTweaker" xml:space="preserve">
+    <value>Modern Tweaker</value>
+  </data>
+  <data name="OsRequirements_Malware_PCNP" xml:space="preserve">
+    <value>PCNP</value>
+  </data>
+  <data name="OsRequirements_Malware_Tron" xml:space="preserve">
+    <value>Tron</value>
+  </data>
+  <data name="OsRequirements_Malware_Defendnot" xml:space="preserve">
+    <value>Defendnot</value>
+  </data>
+  <data name="OsRequirements_Malware_CrystalCry" xml:space="preserve">
+    <value>CrystalCry</value>
+  </data>
+  <data name="OsRequirements_Malware_RemoveWindowsAI" xml:space="preserve">
+    <value>RemoveWindowsAI</value>
+  </data>
+  <data name="OsRequirements_GetUWPComponents" xml:space="preserve">
+    <value>Проверка состояния UWP-компонентов…</value>
+  </data>
+  <data name="OsRequirements_UWPComponentsMissing" xml:space="preserve">
+    <value>Отсутствует UWP-компонент "{0}".</value>
+  </data>
+  <data name="OsRequirements_GetDefenderComponents" xml:space="preserve">
+    <value>Проверка состояния компонентов Microsoft Defender…</value>
+  </data>
+  <data name="OsRequirements_DefenderComponentsMissing" xml:space="preserve">
+    <value>Отсутствует компонент "{0}" для Microsoft Defender.</value>
+  </data>
+  <data name="OsRequirements_GetThirdPartyAntiviruses" xml:space="preserve">
+    <value>Поиск сторонних антивирусов…</value>
+  </data>
+  <data name="OsRequirements_AntivirusTurnedOff" xml:space="preserve">
+    <value>{0} (выключен)</value>
+  </data>
+  <data name="OsRequirements_GetControlledFolderAccess" xml:space="preserve">
+    <value>Проверка состояния контролируемого доступа к папкам…</value>
+  </data>
+  <data name="OsRequirements_DisableControlledFolderAccessPanel_1.Text" xml:space="preserve">
+    <value>Включен контролируемый доступ к папкам: он может блокировать изменения, которые вносит SophiApp for Windows.</value>
+  </data>
+  <data name="OsRequirements_DisableControlledFolderAccessPanel_2.Text" xml:space="preserve">
+    <value>Отключите его в «Безопасности Windows» и запустите SophiApp for Windows заново.</value>
+  </data>
+  <data name="Button_OpenControlledFolderSettings.Content" xml:space="preserve">
+    <value>Открыть параметры контролируемого доступа к папкам</value>
+  </data>
+  <data name="OsRequirements_GetRebootPending" xml:space="preserve">
+    <value>Проверка, ожидает ли компьютер перезагрузки…</value>
+  </data>
+  <data name="OsRequirements_RebootPendingUpdates.Text" xml:space="preserve">
+    <value>Центр обновления Windows установил обновления и ждет перезагрузки, чтобы завершить их установку. Перезагрузите компьютер и запустите SophiApp for Windows заново.</value>
+  </data>
+  <data name="OsRequirements_RebootPendingComponents.Text" xml:space="preserve">
+    <value>Windows ждет перезагрузки, чтобы завершить установку или удаление своих компонентов: функций, языковых пакетов или системных пакетов. Перезагрузите компьютер и запустите SophiApp for Windows заново.</value>
+  </data>
+  <data name="OsRequirements_GetWindowsVersion" xml:space="preserve">
+    <value>Проверка версии Windows…</value>
+  </data>
+  <data name="OsRequirements_WrongWindowsVersion_1" xml:space="preserve">
+    <value>SophiApp for Windows поддерживает Windows 11 26H2 и выше.</value>
+  </data>
+  <data name="OsRequirements_WrongWindowsVersion_2" xml:space="preserve">
+    <value>Вы используете {0} {1}.</value>
+  </data>
+  <data name="OsRequirements_WrongWindowsVersion_LTSC" xml:space="preserve">
+    <value>SophiApp for Windows поддерживает только Windows 11 Enterprise LTSC 2024.</value>
+  </data>
+  <data name="OsRequirements_GetWindowsBuild" xml:space="preserve">
+    <value>Проверка сборки Windows…</value>
+  </data>
+  <data name="OsRequirements_UpdateWindowsBuild_1" xml:space="preserve">
+    <value>SophiApp for Windows поддерживает Windows 11 26H2 сборки {0}.{1} и выше.</value>
+  </data>
+  <data name="OsRequirements_UpdateWindowsBuild_2" xml:space="preserve">
+    <value>Вы используете Windows 11 {0} {1}.{2}.</value>
+  </data>
+  <data name="OsRequirements_UpdateWindowsBuild_LTSC" xml:space="preserve">
+    <value>SophiApp for Windows поддерживает Windows 11 Enterprise LTSC 2024 сборки {0}.{1} и выше.</value>
+  </data>
+  <data name="OsRequirements_RunWinUpdate.Text" xml:space="preserve">
+    <value>Центр обновления Windows открыт: установите обновления, перезагрузите компьютер и запустите SophiApp for Windows заново.</value>
+  </data>
+  <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
+    <value>Получение данных из интернета…</value>
+  </data>
+  <data name="OsRequirements_ExternalDataUnavailable_1.Text" xml:space="preserve">
+    <value>Не удалось соединиться с этими сайтами:</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Title" xml:space="preserve">
+    <value>Что может мешать соединению:</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Pac" xml:space="preserve">
+    <value>• в Windows задан сценарий автонастройки прокси (PAC): {0}</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Proxy" xml:space="preserve">
+    <value>• в Windows включен прокси-сервер: {0}</value>
+  </data>
+  <data name="OsRequirements_Obstacle_Hosts" xml:space="preserve">
+    <value>• в файле hosts есть записи для: {0}</value>
+  </data>
+  <data name="OsRequirements_ExternalDataUnavailable_2.Text" xml:space="preserve">
+    <value>Чтобы это исправить, проверьте соединение с интернетом, VPN, прокси, брандмауэр и файл hosts, затем запустите SophiApp for Windows заново.</value>
+  </data>
+  <data name="OsRequirements_Data_AppRelease" xml:space="preserve">
+    <value>последняя версия SophiApp for Windows</value>
+  </data>
+  <data name="OsRequirements_Data_WindowsBuilds" xml:space="preserve">
+    <value>поддерживаемые сборки Windows</value>
+  </data>
+  <data name="OsRequirements_Data_DotNet" xml:space="preserve">
+    <value>последние версии .NET</value>
+  </data>
+  <data name="OsRequirements_Data_VisualC" xml:space="preserve">
+    <value>последняя версия Visual C++</value>
+  </data>
+  <data name="OsRequirements_Data_VisualCInstaller" xml:space="preserve">
+    <value>установщик Visual C++</value>
+  </data>
+  <data name="OsRequirements_Data_OneDrive" xml:space="preserve">
+    <value>установщик OneDrive</value>
+  </data>
+  <data name="OsRequirements_Data_Linux" xml:space="preserve">
+    <value>список дистрибутивов Linux</value>
+  </data>
+  <data name="OsRequirements_DoYouWantToContinue.Text" xml:space="preserve">
+    <value>Или продолжите без этих данных: параметры, которым они нужны, сообщат об этом на своих карточках.</value>
+  </data>
+  <data name="Button_Continue.Content" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="OsRequirements_GetSystemDriveEncryptedBitLocker" xml:space="preserve">
+    <value>Проверка шифрования системного диска BitLocker…</value>
+  </data>
+  <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_1.Text" xml:space="preserve">
+    <value>Системный диск зашифрован, хотя BitLocker отключен.</value>
+  </data>
+  <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_2.Text" xml:space="preserve">
+    <value>Расшифровать диск? «Да» запустит расшифровку в фоне, «Нет» оставит диск как есть. Программа продолжит работу в обоих случаях.</value>
+  </data>
+  <data name="Button_Yes.Content" xml:space="preserve">
+    <value>Да</value>
+  </data>
+  <data name="Button_No.Content" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="Button_OpenBitLockerSettings.Content" xml:space="preserve">
+    <value>Открыть параметры BitLocker</value>
+  </data>
+  <data name="OsRequirements_SystemDriveDecryptionFailed.Message" xml:space="preserve">
+    <value>Windows не удалось начать расшифровку диска. Перезагрузите компьютер и попробуйте еще раз, отключите BitLocker в его параметрах или продолжите без расшифровки.</value>
+  </data>
+  <data name="OsRequirements_GetUEFICertificates" xml:space="preserve">
+    <value>Проверка срока действия сертификатов UEFI…</value>
+  </data>
+  <data name="OsRequirements_UpdateUEFICertificates_1.Text" xml:space="preserve">
+    <value>Срок действия сертификата "Microsoft Windows Production PCA 2011" для Secure Boot истек в октябре 2026 года.</value>
+  </data>
+  <data name="OsRequirements_UpdateUEFICertificates_2.Text" xml:space="preserve">
+    <value>На вашем устройстве еще не установлены обновленные сертификаты "Windows UEFI CA 2023".</value>
+  </data>
+  <data name="OsRequirements_UpdateUEFICertificates_3.Text" xml:space="preserve">
+    <value>Вы можете установить их вручную по руководству или продолжить без них.</value>
+  </data>
+  <data name="Button_UpdateUEFICertificates.Content" xml:space="preserve">
+    <value>Открыть руководство</value>
+  </data>
+  <data name="OsRequirements_EnableSecureBoot.Text" xml:space="preserve">
+    <value>Secure Boot отключен. Включите его в настройках UEFI компьютера по руководству или продолжите без него.</value>
+  </data>
+  <data name="Button_EnableSecureBoot.Content" xml:space="preserve">
+    <value>Открыть руководство</value>
+  </data>
+  <data name="OsRequirements_GetFirmwareType" xml:space="preserve">
+    <value>Проверка режима загрузки Windows…</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_1.Text" xml:space="preserve">
+    <value>Windows загружается в режиме Legacy BIOS, а не UEFI. В этом режиме Secure Boot не работает, а Windows 11 требует UEFI с Secure Boot.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_2.Text" xml:space="preserve">
+    <value>Чтобы Windows загружалась в режиме UEFI, преобразуйте системный диск из MBR в GPT с помощью MBR2GPT по руководству, затем включите режим UEFI и отключите CSM (поддержку Legacy) в настройках компьютера. Или продолжите как есть.</value>
+  </data>
+  <data name="Button_ConvertToGpt.Content" xml:space="preserve">
+    <value>Открыть руководство</value>
+  </data>
+  <data name="OsRequirements_ReadWindowsSettings" xml:space="preserve">
+    <value>Чтение параметров Windows…</value>
+  </data>
+  <data name="OsRequirements_GeneratingUserInterface" xml:space="preserve">
+    <value>Создание интерфейса…</value>
+  </data>
+  <data name="Page_ContextMenu_OpenLogFile.Text" xml:space="preserve">
+    <value>Открыть файл журнала</value>
+  </data>
+  <data name="Page_ContextMenu_OpenLogFolder.Text" xml:space="preserve">
+    <value>Открыть папку журнала</value>
+  </data>
+  <data name="AppFatalError_1.Text" xml:space="preserve">
+    <value>Критическая ошибка:</value>
+  </data>
+  <data name="AppFatalError_2.Text" xml:space="preserve">
+    <value>SophiApp for Windows столкнулась с ошибкой и не может продолжить работу. Возможно, ее вызвала утилита, вмешивающаяся в работу Microsoft Defender, например "Defender Killer". Запустите программу заново; если ошибка повторится, пришлите нам файл журнала по ссылкам ниже.</value>
+  </data>
+  <data name="NavigationItem_Privacy.Content" xml:space="preserve">
+    <value>Конфиденциальность</value>
+  </data>
+  <data name="NavigationItem_Personalization.Content" xml:space="preserve">
+    <value>Персонализация</value>
+  </data>
+  <data name="NavigationItem_System.Content" xml:space="preserve">
+    <value>Система</value>
+  </data>
+  <data name="NavigationItem_AI.Content" xml:space="preserve">
+    <value>Windows AI</value>
+  </data>
+  <data name="NavigationItem_UWP_Gaming.Content" xml:space="preserve">
+    <value>UWP | Игры</value>
+  </data>
+  <data name="NavigationItem_TaskScheduler.Content" xml:space="preserve">
+    <value>Планировщик заданий</value>
+  </data>
+  <data name="NavigationItem_Security.Content" xml:space="preserve">
+    <value>Безопасность</value>
+  </data>
+  <data name="NavigationItem_ContextMenu.Content" xml:space="preserve">
+    <value>Контекстное меню</value>
+  </data>
+  <data name="NavigationItem_Settings.Content" xml:space="preserve">
+    <value>Параметры</value>
+  </data>
+  <data name="PresetButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Пресеты</value>
+  </data>
+  <data name="PresetButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Выбрать готовый набор параметров</value>
+  </data>
+  <data name="PresetButton_Text.Text" xml:space="preserve">
+    <value>Пресеты</value>
+  </data>
+  <data name="PresetsDialog_Title.Text" xml:space="preserve">
+    <value>Пресеты</value>
+  </data>
+  <data name="PresetsDialog_Intro.Text" xml:space="preserve">
+    <value>Пресет выбирает готовый набор параметров на их страницах. Ничего не применяется, пока вы не нажмете «Применить».</value>
+  </data>
+  <data name="PresetsDialog_Ready.Text" xml:space="preserve">
+    <value>Готовые пресеты</value>
+  </data>
+  <data name="Preset_Gaming.Text" xml:space="preserve">
+    <value>Игровой</value>
+  </data>
+  <data name="PresetsDialog_Gaming.Text" xml:space="preserve">
+    <value>Параметры, важные для игр.</value>
+  </data>
+  <data name="Preset_Full.Text" xml:space="preserve">
+    <value>Полный</value>
+  </data>
+  <data name="PresetsDialog_Full.Text" xml:space="preserve">
+    <value>Весь рекомендуемый набор параметров.</value>
+  </data>
+  <data name="PresetsDialog_Own.Text" xml:space="preserve">
+    <value>Свой пресет</value>
+  </data>
+  <data name="Preset_Import.Text" xml:space="preserve">
+    <value>Импортировать свой пресет</value>
+  </data>
+  <data name="PresetsDialog_Import.Text" xml:space="preserve">
+    <value>Выбрать параметры, перечисленные в файле JSON.</value>
+  </data>
+  <data name="Preset_Export.Text" xml:space="preserve">
+    <value>Экспортировать текущие параметры как пресет</value>
+  </data>
+  <data name="PresetsDialog_Export.Text" xml:space="preserve">
+    <value>Сохранить текущие значения параметров в файл JSON.</value>
+  </data>
+  <data name="PresetsDialog.CloseButtonText" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Preset_WindowsDefault.Text" xml:space="preserve">
+    <value>Значения Windows по умолчанию</value>
+  </data>
+  <data name="AutoSuggestBox.PlaceholderText" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="AutoSuggestBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Поиск параметров</value>
+  </data>
+  <data name="SearchButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Поиск параметров</value>
+  </data>
+  <data name="SearchButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="SearchPage_NothingFound.Text" xml:space="preserve">
+    <value>По вашему запросу ничего не найдено.</value>
+  </data>
+  <data name="PageNote_Settings_Title" xml:space="preserve">
+    <value>Как работают параметры</value>
+  </data>
+  <data name="PageNote_CurrentState" xml:space="preserve">
+    <value>Флажки и списки показывают текущее состояние Windows. Изменения вступают в силу после нажатия кнопки **Применить**.</value>
+  </data>
+  <data name="PageNote_Policies" xml:space="preserve">
+    <value>SophiApp for Windows сводит использование политик к минимуму. Параметры, которые все же создают политики, отображают их также в оснастке Редактора локальной групповой политики (`gpedit.msc`), если она доступна в вашей редакции Windows.</value>
+  </data>
+  <data name="Page_DiagTrackMissing.Message" xml:space="preserve">
+    <value>Служба "DiagTrack" (Функциональные возможности для подключенных пользователей и телеметрия) не найдена, поэтому параметр службы телеметрии недоступен. Эта служба входит в состав Windows: скорее всего, эта Windows была изменена.</value>
+  </data>
+  <data name="Setting_New.Text" xml:space="preserve">
+    <value>Новое</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyTitle.Text" xml:space="preserve">
+    <value>Копировать заголовок</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyDescription.Text" xml:space="preserve">
+    <value>Копировать описание</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyLink" xml:space="preserve">
+    <value>Копировать ссылку</value>
+  </data>
+  <data name="ComboBox_NoOption.PlaceholderText" xml:space="preserve">
+    <value>Выберите</value>
+  </data>
+  <data name="SettingOption_OpenWebPage" xml:space="preserve">
+    <value>Открыть веб-страницу</value>
+  </data>
+  <data name="Button_ResetToDefault.Content" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="SettingsGroup_Diagnostics" xml:space="preserve">
+    <value>Диагностика и отзывы</value>
+  </data>
+  <data name="UIModel_DiagTrackService_Title" xml:space="preserve">
+    <value>Включить службу телеметрии (DiagTrack)</value>
+  </data>
+  <data name="UIModel_DiagTrackService_Description" xml:space="preserve">
+    <value>Настроить службу `Функциональные возможности для подключенных пользователей и телеметрия` (DiagTrack) и соединение для исходящего трафика клиента единой телеметрии. Отключение службы может привести к тому, что вы больше не сможете получать достижения XBOX, и повлияет на работу Центра отзывов. Программа предварительной оценки Windows также станет недоступна.</value>
+  </data>
+  <data name="UIModel_Exception_DiagTrackServiceNotFound" xml:space="preserve">
+    <value>Отсутствует служба "DiagTrack".</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Title" xml:space="preserve">
+    <value>Настроить уровень сбора диагностических данных Windows</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Description" xml:space="preserve">
+    <value>Обязательные диагностические данные — это минимум, необходимый Windows для безопасности, актуальности и правильной работы. Необязательные диагностические данные добавляют сведения о том, как вы используете приложения и функции. Если отправляются только обязательные данные, программа предварительной оценки Windows недоступна. В редакциях Enterprise и Education сбор диагностических данных вместо этого отключается.</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Title_1" xml:space="preserve">
+    <value>Необязательные диагностические данные</value>
+  </data>
+  <data name="UIModel_DiagnosticDataLevel_Title_2" xml:space="preserve">
+    <value>Только обязательные диагностические данные</value>
+  </data>
+  <data name="UIModel_ErrorReporting_Title" xml:space="preserve">
+    <value>Включить запись отчетов об ошибках Windows</value>
+  </data>
+  <data name="UIModel_ErrorReporting_Description" xml:space="preserve">
+    <value>Отчеты об ошибках позволяют сообщать в Microsoft о сбоях приложений и ядра, зависших приложениях и других проблемах приложений. Microsoft может использовать отчеты, чтобы предоставлять сведения для устранения неполадок, решения или обновления для конкретных проблем.</value>
+  </data>
+  <data name="UIModel_Exception_ErrorReportingServiceNotFound" xml:space="preserve">
+    <value>Обнаружено нарушение стабильности работы компонента "Служба регистрации ошибок Windows". Переустановите Windows, используя только подлинный ISO-образ.</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Title" xml:space="preserve">
+    <value>Рекомендуемое устранение неполадок</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Description" xml:space="preserve">
+    <value>Microsoft может рекомендовать и запускать средства устранения неполадок. Насколько Microsoft должна помогать, когда на устройстве есть неполадки, которые могут исправить такие средства? Для работы этой функции уровень сбора диагностических данных будет изменен на `Необязательные диагностические данные`, а запись отчетов об ошибках Windows будет включена.</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Title_1" xml:space="preserve">
+    <value>Автоматически запускать средства устранения неполадок, затем уведомлять</value>
+  </data>
+  <data name="UIModel_RecommendedTroubleshooting_Title_2" xml:space="preserve">
+    <value>Спрашивать перед запуском средств устранения неполадок</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Title" xml:space="preserve">
+    <value>Настроить частоту формирования отзывов</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Description" xml:space="preserve">
+    <value>Выберите, как часто Windows запрашивает ваши отзывы.</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Title_1" xml:space="preserve">
+    <value>Автоматически</value>
+  </data>
+  <data name="UIModel_FeedbackFrequency_Title_2" xml:space="preserve">
+    <value>Никогда</value>
+  </data>
+  <data name="UIModel_ScheduledTasks_Title" xml:space="preserve">
+    <value>Задания диагностического отслеживания</value>
+  </data>
+  <data name="UIModel_ScheduledTasks_Description" xml:space="preserve">
+    <value>Связанные с телеметрией задания Планировщика заданий. Отмеченное задание включено.</value>
+  </data>
+  <data name="UIModel_Exception_ScheduledTasks" xml:space="preserve">
+    <value>Запланированные задания не найдены.</value>
+  </data>
+  <data name="SettingsGroup_Recommendations" xml:space="preserve">
+    <value>Реклама и рекомендации</value>
+  </data>
+  <data name="UIModel_AdvertisingID_Title" xml:space="preserve">
+    <value>Показывать персонализированную рекламу и предложения</value>
+  </data>
+  <data name="UIModel_AdvertisingID_Description" xml:space="preserve">
+    <value>Приложения показывают персонализированную рекламу с помощью вашего идентификатора рекламы, а Майкрософт использует диагностические данные для персонализированных советов, рекламы и рекомендаций.</value>
+  </data>
+  <data name="UIModel_LanguageListAccess_Title" xml:space="preserve">
+    <value>Позволять веб-сайтам предоставлять местную информацию за счет доступа к списку языков</value>
+  </data>
+  <data name="UIModel_SettingsSuggestedContent_Title" xml:space="preserve">
+    <value>Показывать рекомендуемое содержимое в приложении `Параметры`</value>
+  </data>
+  <data name="UIModel_WindowsTips_Title" xml:space="preserve">
+    <value>Получать советы и предложения при использовании Windows</value>
+  </data>
+  <data name="UIModel_AppsSilentInstalling_Title" xml:space="preserve">
+    <value>Включить автоматическую установку рекомендованных приложений</value>
+  </data>
+  <data name="UIModel_AppsSilentInstalling_Description" xml:space="preserve">
+    <value>Windows может без подтверждения пользователя скачивать и устанавливать некоторые рекомендованные приложения из Microsoft Store.</value>
+  </data>
+  <data name="UIModel_BingSearch_Title" xml:space="preserve">
+    <value>Показывать в поиске результаты из интернета и главное в поиске</value>
+  </data>
+  <data name="UIModel_BingSearch_Description" xml:space="preserve">
+    <value>По умолчанию поиск в меню `Пуск` показывает также результаты из интернета, найденные через Bing, а главное в поиске — примечательные события дня, например праздники и годовщины, в поле поиска и на начальной странице поиска. Главное в поиске берется из поиска в интернете, поэтому они включаются и отключаются вместе.</value>
+  </data>
+  <data name="UIModel_WindowsWelcomeExperience_Title" xml:space="preserve">
+    <value>Показывать экран приветствия Windows после обновлений и иногда при входе, чтобы сообщить о новых функциях и предложениях</value>
+  </data>
+  <data name="UIModel_WindowsWelcomeExperience_Description" xml:space="preserve">
+    <value>Windows может открывать всплывающее окно с информацией о новых возможностях системы.</value>
+  </data>
+  <data name="UIModel_WhatsNewInWindows_Title" xml:space="preserve">
+    <value>Предлагать способы завершения настройки этого устройства для наиболее эффективного использования Windows</value>
+  </data>
+  <data name="UIModel_WhatsNewInWindows_Description" xml:space="preserve">
+    <value>Windows может иногда показывать окно `Давайте завершим настройку вашего устройства` с предложением настроить дополнительные службы.</value>
+  </data>
+  <data name="UIModel_SigninInfo_Title" xml:space="preserve">
+    <value>Использовать данные для входа для автоматического завершения настройки устройства после обновления</value>
+  </data>
+  <data name="UIModel_SigninInfo_Description" xml:space="preserve">
+    <value>Некоторым обновлениям для завершения установки нужны перезагрузка и вход в систему. С этим параметром Windows использует ваши данные для входа, чтобы автоматически войти после перезагрузки, завершить настройку компьютера и снова заблокировать его.</value>
+  </data>
+  <data name="SettingsGroup_FileExplorer" xml:space="preserve">
+    <value>Проводник</value>
+  </data>
+  <data name="UIModel_ThisPC_Title" xml:space="preserve">
+    <value>Отображать значок `Этот компьютер` на рабочем столе</value>
+  </data>
+  <data name="UIModel_CheckBoxes_Title" xml:space="preserve">
+    <value>Использовать флажки для выбора элементов в проводнике</value>
+  </data>
+  <data name="UIModel_HiddenItems_Title" xml:space="preserve">
+    <value>Отображать скрытые файлы, папки и диски</value>
+  </data>
+  <data name="UIModel_FileExtensions_Title" xml:space="preserve">
+    <value>Отображать расширения имен файлов</value>
+  </data>
+  <data name="UIModel_MergeConflicts_Title" xml:space="preserve">
+    <value>Показывать конфликты слияния папок</value>
+  </data>
+  <data name="UIModel_MergeConflicts_Description" xml:space="preserve">
+    <value>Когда вы копируете или перемещаете папку туда, где уже есть папка с таким же именем, проводник спрашивает, объединить ли их.</value>
+  </data>
+  <data name="UIModel_OpenFileExplorerTo_Title" xml:space="preserve">
+    <value>Открывать проводник для</value>
+  </data>
+  <data name="UIModel_OpenFileExplorerTo_Title_1" xml:space="preserve">
+    <value>Этот компьютер</value>
+  </data>
+  <data name="UIModel_OpenFileExplorerTo_Title_2" xml:space="preserve">
+    <value>Главная</value>
+  </data>
+  <data name="UIModel_FileExplorerCompactMode_Title" xml:space="preserve">
+    <value>Использовать компактный вид проводника</value>
+  </data>
+  <data name="UIModel_FileExplorerCompactMode_Description" xml:space="preserve">
+    <value>Проводник уменьшает расстояние между файлами и папками, и в окне их помещается больше. Это тот же параметр, что и «Просмотр» → «Компактный вид» в проводнике. Он удобнее для мыши, чем для сенсорного экрана.</value>
+  </data>
+  <data name="UIModel_OneDriveFileExplorerAd_Title" xml:space="preserve">
+    <value>Показывать уведомления поставщика синхронизации в проводнике</value>
+  </data>
+  <data name="UIModel_OneDriveFileExplorerAd_Description" xml:space="preserve">
+    <value>Проводник может показывать уведомления поставщика синхронизации в верхней части окна, например рекламу OneDrive и Microsoft 365.</value>
+  </data>
+  <data name="UIModel_FileTransferDialog_Title" xml:space="preserve">
+    <value>Вид диалогового окна передачи файлов</value>
+  </data>
+  <data name="UIModel_FileTransferDialog_Title_1" xml:space="preserve">
+    <value>Развернутый</value>
+  </data>
+  <data name="UIModel_FileTransferDialog_Title_2" xml:space="preserve">
+    <value>Свернутый</value>
+  </data>
+  <data name="UIModel_RecycleBinDeleteConfirmation_Title" xml:space="preserve">
+    <value>Запрашивать подтверждение на удаление файлов в корзину</value>
+  </data>
+  <data name="UIModel_QuickAccessRecentFiles_Title" xml:space="preserve">
+    <value>Показывать недавно использовавшиеся файлы в разделе `Главная` проводника</value>
+  </data>
+  <data name="UIModel_QuickAccessFrequentFolders_Title" xml:space="preserve">
+    <value>Показывать часто используемые папки на панели быстрого доступа</value>
+  </data>
+  <data name="UIModel_FolderGroupBy_Title" xml:space="preserve">
+    <value>Группировать файлы и папки в папке `Загрузки`</value>
+  </data>
+  <data name="UIModel_FolderGroupBy_Title_1" xml:space="preserve">
+    <value>Не группировать</value>
+  </data>
+  <data name="UIModel_FolderGroupBy_Title_2" xml:space="preserve">
+    <value>По дате изменения</value>
+  </data>
+  <data name="UIModel_NavigationPaneExpand_Title" xml:space="preserve">
+    <value>Автоматически разворачивать область навигации проводника до открытой папки</value>
+  </data>
+  <data name="UIModel_ShortcutsSuffix_Title" xml:space="preserve">
+    <value>Добавлять `- ярлык` к имени создаваемых ярлыков</value>
+  </data>
+  <data name="SettingsGroup_Taskbar" xml:space="preserve">
+    <value>Панель задач</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title" xml:space="preserve">
+    <value>Расположение панели задач</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_1" xml:space="preserve">
+    <value>Внизу</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_2" xml:space="preserve">
+    <value>Вверху</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_3" xml:space="preserve">
+    <value>Слева</value>
+  </data>
+  <data name="UIModel_TaskbarPosition_Title_4" xml:space="preserve">
+    <value>Справа</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Title" xml:space="preserve">
+    <value>Выравнивание панели задач</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Description" xml:space="preserve">
+    <value>Кнопка `Пуск` перемещается вместе со значками панели задач.</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Title_1" xml:space="preserve">
+    <value>По центру</value>
+  </data>
+  <data name="UIModel_TaskbarAlignment_Title_2" xml:space="preserve">
+    <value>Слева</value>
+  </data>
+  <data name="UIModel_TaskbarWidgets_Title" xml:space="preserve">
+    <value>Показывать кнопку `Мини-приложения` на панели задач</value>
+  </data>
+  <data name="UIModel_TaskbarWidgets_Description" xml:space="preserve">
+    <value>Параметр изменяется без отключения и удаления драйвера UCPD.</value>
+  </data>
+  <data name="UIModel_Exception_WidgetsNotInstalled" xml:space="preserve">
+    <value>Мини-приложения (виджеты) не установлены.</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title" xml:space="preserve">
+    <value>Поиск на панели задач</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_1" xml:space="preserve">
+    <value>Скрыть</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_2" xml:space="preserve">
+    <value>Только значок поиска</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_3" xml:space="preserve">
+    <value>Значок и метка поиска</value>
+  </data>
+  <data name="UIModel_TaskbarSearch_Title_4" xml:space="preserve">
+    <value>Поле поиска</value>
+  </data>
+  <data name="UIModel_TaskViewButton_Title" xml:space="preserve">
+    <value>Показывать кнопку `Представление задач` на панели задач</value>
+  </data>
+  <data name="UIModel_SecondsInSystemClock_Title" xml:space="preserve">
+    <value>Показывать секунды на часах на панели задач</value>
+  </data>
+  <data name="UIModel_ShowClockInNotificationCenter_Title" xml:space="preserve">
+    <value>Показывать время в центре уведомлений</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title" xml:space="preserve">
+    <value>Объединять кнопки панели задач и скрывать метки</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title_1" xml:space="preserve">
+    <value>Всегда</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title_2" xml:space="preserve">
+    <value>При переполнении панели задач</value>
+  </data>
+  <data name="UIModel_TaskbarCombine_Title_3" xml:space="preserve">
+    <value>Никогда</value>
+  </data>
+  <data name="UIModel_TaskbarEndTask_Title" xml:space="preserve">
+    <value>Включить завершение задачи на панели задач правой кнопкой мыши</value>
+  </data>
+  <data name="SettingsGroup_Start" xml:space="preserve">
+    <value>Пуск</value>
+  </data>
+  <data name="UIModel_RecentlyAddedStartApps_Title" xml:space="preserve">
+    <value>Показывать недавно добавленные приложения на начальном экране</value>
+  </data>
+  <data name="UIModel_Exception_StartMenuInstalled" xml:space="preserve">
+    <value>Установлено стороннее меню "Пуск".</value>
+  </data>
+  <data name="UIModel_UnpinAllStartTiles_Title" xml:space="preserve">
+    <value>Открепить все приложения от начального экрана</value>
+  </data>
+  <data name="UIModel_UnpinAllStartTiles_Description" xml:space="preserve">
+    <value>Все ярлыки, закрепленные в меню `Пуск`, открепляются разом. Действие выполняется один раз, и отменить его нельзя: нужные приложения придется закрепить заново вручную.</value>
+  </data>
+  <data name="UIModel_UnpinAllStartTiles_Button" xml:space="preserve">
+    <value>Открепить</value>
+  </data>
+  <data name="UIModel_StartLayout_Title" xml:space="preserve">
+    <value>Макет начального экрана</value>
+  </data>
+  <data name="UIModel_StartLayout_Title_1" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="UIModel_StartLayout_Title_2" xml:space="preserve">
+    <value>Больше закреплений</value>
+  </data>
+  <data name="UIModel_StartLayout_Title_3" xml:space="preserve">
+    <value>Больше рекомендаций</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title" xml:space="preserve">
+    <value>Вид раздела `Все приложения` на начальном экране</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title_1" xml:space="preserve">
+    <value>Категория</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title_2" xml:space="preserve">
+    <value>Сетка</value>
+  </data>
+  <data name="UIModel_StartAppsView_Title_3" xml:space="preserve">
+    <value>Список</value>
+  </data>
+  <data name="UIModel_MostUsedStartApps_Title" xml:space="preserve">
+    <value>Показывать наиболее часто используемые приложения на начальном экране</value>
+  </data>
+  <data name="UIModel_StartRecommendedSection_Title" xml:space="preserve">
+    <value>Показывать раздел `Рекомендуем` на начальном экране</value>
+  </data>
+  <data name="UIModel_StartRecommendationsTips_Title" xml:space="preserve">
+    <value>Показывать рекомендации с советами, сочетаниями клавиш, новыми приложениями и т. д. на начальном экране</value>
+  </data>
+  <data name="UIModel_StartAccountNotifications_Title" xml:space="preserve">
+    <value>Отображать на начальном экране уведомления, касающиеся учетной записи Microsoft</value>
+  </data>
+  <data name="SettingsGroup_Appearance" xml:space="preserve">
+    <value>Оформление и окна</value>
+  </data>
+  <data name="UIModel_WindowsColorMode_Title" xml:space="preserve">
+    <value>Режим Windows по умолчанию</value>
+  </data>
+  <data name="UIModel_WindowsColorMode_Title_1" xml:space="preserve">
+    <value>Темный</value>
+  </data>
+  <data name="UIModel_WindowsColorMode_Title_2" xml:space="preserve">
+    <value>Светлый</value>
+  </data>
+  <data name="UIModel_AppColorMode_Title" xml:space="preserve">
+    <value>Режим приложения по умолчанию</value>
+  </data>
+  <data name="UIModel_AppColorMode_Title_1" xml:space="preserve">
+    <value>Темный</value>
+  </data>
+  <data name="UIModel_AppColorMode_Title_2" xml:space="preserve">
+    <value>Светлый</value>
+  </data>
+  <data name="UIModel_Cursors_Title" xml:space="preserve">
+    <value>Установить курсоры Sophia</value>
+  </data>
+  <data name="UIModel_Cursors_Description" xml:space="preserve">
+    <value>Установить собственные курсоры программы в стиле Windows 11, темные или светлые. В наборе 17 указателей, каждый нарисован в пяти размерах от 32 до 128 пикселей, поэтому они остаются четкими при любом масштабе экрана. Курсоры встроены в программу: соединение с интернетом не требуется.</value>
+  </data>
+  <data name="UIModel_Cursors_Title_1" xml:space="preserve">
+    <value>Темные</value>
+  </data>
+  <data name="UIModel_Cursors_Title_2" xml:space="preserve">
+    <value>Светлые</value>
+  </data>
+  <data name="UIModel_Cursors_Title_3" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="UIModel_Cursors_ThirdParty" xml:space="preserve">
+    <value>Сторонний курсор</value>
+  </data>
+  <data name="UIModel_MouseAcceleration_Title" xml:space="preserve">
+    <value>Включить ускорение мыши</value>
+  </data>
+  <data name="UIModel_MouseAcceleration_Description" xml:space="preserve">
+    <value>Это параметр Windows `Повышенная точность установки указателя`: чем быстрее движется мышь, тем дальше перемещается указатель. Без него одно и то же движение руки всегда перемещает указатель на одно и то же расстояние.</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Title" xml:space="preserve">
+    <value>Качество обоев рабочего стола в формате JPEG</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Description" xml:space="preserve">
+    <value>Когда вы выбираете изображение JPEG как обои рабочего стола или слайд-шоу, Windows снижает качество исходного изображения до 85 %. На изображения PNG это не влияет. После выбора максимального качества назначьте обои заново: Windows перестанет сжимать изображение только при новой установке обоев.</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Title_1" xml:space="preserve">
+    <value>Максимальное</value>
+  </data>
+  <data name="UIModel_JPEGWallpapersQuality_Title_2" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="UIModel_FirstLogonAnimation_Title" xml:space="preserve">
+    <value>Показывать анимацию при первом входе в систему</value>
+  </data>
+  <data name="UIModel_FirstLogonAnimation_Description" xml:space="preserve">
+    <value>После чистой установки, перехода на новую версию Windows (обновления компонентов) или первого входа в новую учетную запись Windows показывает анимацию первого входа: несколько сообщений на экране, пока готовится учетная запись.</value>
+  </data>
+  <data name="UIModel_SnapAssist_Title" xml:space="preserve">
+    <value>При прикреплении окна показывать, что можно прикрепить рядом с ним</value>
+  </data>
+  <data name="UIModel_SnapAssist_Description" xml:space="preserve">
+    <value>Когда вы прикрепляете окно к краю экрана, Windows показывает остальные открытые окна, чтобы одно из них можно было сразу разместить на свободной части экрана.</value>
+  </data>
+  <data name="UIModel_AeroShaking_Title" xml:space="preserve">
+    <value>Встряхивание заголовка окна</value>
+  </data>
+  <data name="UIModel_AeroShaking_Description" xml:space="preserve">
+    <value>При захвате заголовка окна и встряхивании сворачиваются все остальные окна.</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title" xml:space="preserve">
+    <value>Вид Панели управления</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title_1" xml:space="preserve">
+    <value>Категория</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title_2" xml:space="preserve">
+    <value>Крупные значки</value>
+  </data>
+  <data name="UIModel_ControlPanelView_Title_3" xml:space="preserve">
+    <value>Мелкие значки</value>
+  </data>
+  <data name="SettingsGroup_Components" xml:space="preserve">
+    <value>Установка компонентов</value>
+  </data>
+  <data name="UIModel_OneDrive_Title" xml:space="preserve">
+    <value>OneDrive</value>
+  </data>
+  <data name="UIModel_OneDrive_Description" xml:space="preserve">
+    <value>Пользовательская папка OneDrive не будет удалена, если в ней есть файлы. Для скачивания установщика OneDrive с сервера Microsoft требуется соединение с интернетом.</value>
+  </data>
+  <data name="UIModel_OneDrive_Folder" xml:space="preserve">
+    <value>Открыть папку OneDrive</value>
+  </data>
+  <data name="InstallCard_AllUsers.Content" xml:space="preserve">
+    <value>Для всех пользователей</value>
+  </data>
+  <data name="InstallState_NotInstalled.Text" xml:space="preserve">
+    <value>Не установлено</value>
+  </data>
+  <data name="InstallState_Removed.Text" xml:space="preserve">
+    <value>Удалено</value>
+  </data>
+  <data name="InstallState_Installed.Text" xml:space="preserve">
+    <value>Установлено</value>
+  </data>
+  <data name="InstallState_UpdateAvailable.Text" xml:space="preserve">
+    <value>Доступно обновление</value>
+  </data>
+  <data name="Button_Install.Content" xml:space="preserve">
+    <value>Установить</value>
+  </data>
+  <data name="Button_Uninstall.Content" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Button_RestoreComponent.Content" xml:space="preserve">
+    <value>Восстановить</value>
+  </data>
+  <data name="UIModel_Exception_InternetConnectionRequired" xml:space="preserve">
+    <value>Не удалось соединиться с {0}. Проверьте соединение с интернетом и запустите программу заново.</value>
+  </data>
+  <data name="UIModel_Exception_OneDrive_LogOut" xml:space="preserve">
+    <value>Сначала выйдите из учетной записи Microsoft в OneDrive.</value>
+  </data>
+  <data name="UIModel_InstallWSL_Title" xml:space="preserve">
+    <value>Установить Linux в Windows с помощью WSL</value>
+  </data>
+  <data name="UIModel_InstallWSL_Description" xml:space="preserve">
+    <value>Включить подсистему Windows для Linux (WSL), установить последнюю версию ядра Linux для WSL и выбранный дистрибутив Linux. Чтобы получать обновления ядра, параметр `Получать обновления для других продуктов Майкрософт` будет включен автоматически. Требуется соединение с интернетом. После первого включения WSL необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_InstallWSL_NoChoice" xml:space="preserve">
+    <value>Выберите дистрибутив</value>
+  </data>
+  <data name="UIModel_InstallWSL_Installed" xml:space="preserve">
+    <value>{0} (установлен)</value>
+  </data>
+  <data name="UIModel_Exception_WslDistributionNotInstalled" xml:space="preserve">
+    <value>Дистрибутив пока не установлен. Если компоненты WSL были установлены только что, перезагрузите компьютер и выберите дистрибутив еще раз.</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x86_Title" xml:space="preserve">
+    <value>Распространяемые пакеты Microsoft Visual C++ 2017–2026 x86</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x86_Description" xml:space="preserve">
+    <value>Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x64_Title" xml:space="preserve">
+    <value>Распространяемые пакеты Microsoft Visual C++ 2017–2026 x64</value>
+  </data>
+  <data name="UIModel_InstallVisualC_x64_Description" xml:space="preserve">
+    <value>Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_10_Title" xml:space="preserve">
+    <value>.NET Desktop Runtime 10 x64</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_10_Description" xml:space="preserve">
+    <value>.NET — преемник .NET Framework. Установить .NET 10 нужно, если приложение создано для этой версии, даже если уже установлены другие версии .NET. .NET 10 — выпуск LTS (Long Term Support, долгосрочная поддержка). Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_11_Title" xml:space="preserve">
+    <value>.NET Desktop Runtime 11 x64</value>
+  </data>
+  <data name="UIModel_InstallDotNetRuntime_11_Description" xml:space="preserve">
+    <value>.NET — преемник .NET Framework. Установить .NET 11 нужно, если приложение создано для этой версии, даже если уже установлены другие версии .NET. .NET 11 — выпуск STS (Standard Term Support, стандартный срок поддержки). Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+  </data>
+  <data name="UIModel_WindowsSandbox_Title" xml:space="preserve">
+    <value>Включить Песочницу Windows</value>
+  </data>
+  <data name="UIModel_WindowsSandbox_Description" xml:space="preserve">
+    <value>Песочница Windows — это облегченная среда рабочего стола для безопасного запуска приложений в изоляции. Программы, установленные в Песочнице Windows, остаются в ней и работают отдельно от основной системы. Песочница временная: при ее закрытии все программы, файлы и состояние удаляются. При каждом запуске вы получаете новый чистый экземпляр. Доступна только в редакциях Pro, Enterprise и Education. В параметрах UEFI должна быть включена виртуализация. Необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_Exception_WindowsSandbox_UndefinedState" xml:space="preserve">
+    <value>Состояние Песочницы Windows не определено.</value>
+  </data>
+  <data name="UIModel_Exception_VirtualizationDisabled" xml:space="preserve">
+    <value>Включите виртуализацию в UEFI.</value>
+  </data>
+  <data name="UIModel_Exception_WindowsSandbox_UnsupportedEdition" xml:space="preserve">
+    <value>Домашняя редакция Windows не поддерживает функцию "{0}".</value>
+  </data>
+  <data name="UIModel_Recall_Title" xml:space="preserve">
+    <value>Windows Recall</value>
+  </data>
+  <data name="UIModel_Recall_Description" xml:space="preserve">
+    <value>Recall делает снимки экрана и позволяет искать по ним с помощью ИИ. Работает только на компьютерах Copilot+ с ИИ-ускорителем (NPU). Кнопка `Удалить` убирает компонент Recall из Windows, `Восстановить` возвращает его; для восстановления может понадобиться соединение с интернетом.</value>
+  </data>
+  <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
+    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), поэтому Recall на нем не работает. Удалить компонент при этом можно.</value>
+  </data>
+  <data name="UIModel_Exception_Recall_Missing" xml:space="preserve">
+    <value>В этой версии Windows нет компонента Recall.</value>
+  </data>
+  <data name="UIModel_ClickToDo_Title" xml:space="preserve">
+    <value>Включить Click to Do</value>
+  </data>
+  <data name="UIModel_ClickToDo_Description" xml:space="preserve">
+    <value>Click to Do предлагает действия с тем, что на экране, например кратко пересказать текст или удалить фон изображения, по нажатию Win+Q или Win+щелчок. Нужен встроенный ИИ-ускоритель (NPU), поэтому функция работает только на компьютерах Copilot+.</value>
+  </data>
+  <data name="UIModel_NotepadAI_Title" xml:space="preserve">
+    <value>Включить Copilot в Блокноте</value>
+  </data>
+  <data name="UIModel_NotepadAI_Description" xml:space="preserve">
+    <value>Copilot в Блокноте пишет, переписывает и кратко пересказывает текст. Если его отключить, политика отключит все ИИ-функции Блокнота. Политику учитывает Блокнот версии 11.2503.16.0 и новее.</value>
+  </data>
+  <data name="UIModel_PaintAI_Title" xml:space="preserve">
+    <value>Включить создание изображений с помощью ИИ в Paint</value>
+  </data>
+  <data name="UIModel_PaintAI_Description" xml:space="preserve">
+    <value>«Создатель изображений» (Image Creator), Cocreator и генеративная заливка в меню Copilot в Paint. Paint показывает «Создатель изображений» только в тех регионах, где Microsoft его предлагает, а для Cocreator и генеративной заливки нужен встроенный ИИ-ускоритель (NPU), поэтому на части компьютеров ничего не изменится. Для генеративного удаления и удаления фона политик нет: они и кнопка Copilot остаются. Чтобы изменения вступили в силу, перезапустите Paint.</value>
+  </data>
+  <data name="UIModel_Microsoft365AI_Title" xml:space="preserve">
+    <value>Включить Copilot и функции анализа содержимого в приложениях Microsoft 365</value>
+  </data>
+  <data name="UIModel_Microsoft365AI_Description" xml:space="preserve">
+    <value>У Microsoft нет политики для самого Copilot в приложениях Microsoft 365. Copilot входит в число функций, которые анализируют ваше содержимое, а они включаются и отключаются вместе, поэтому отключатся и Designer, предложения Редактора, Переводчик и диктовка. Применяется к текущему пользователю.</value>
+  </data>
+  <data name="UIModel_EdgeAI_Title" xml:space="preserve">
+    <value>Включить Copilot и ИИ-функции в Microsoft Edge</value>
+  </data>
+  <data name="UIModel_EdgeAI_Description" xml:space="preserve">
+    <value>Copilot на новой вкладке и в адресной строке, действия Copilot в браузере, Remix, Interactive Brief, ИИ-поиск по журналу, темы, созданные ИИ, встроенные ИИ-API для сайтов и локальная ИИ-модель. Политики, которые действуют только для рабочих учетных записей, не задаются. Когда функции отключены, Microsoft Edge показывает, что им управляет организация. Чтобы изменения вступили в силу, перезапустите Microsoft Edge.</value>
+  </data>
+  <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
+    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), поэтому функция "Недавнее" (Recall) на нем не работает. Удалить компонент при этом можно.</value>
+  </data>
+  <data name="UIModel_Exception_NoAIAccelerator" xml:space="preserve">
+    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), который нужен для функции "Действие щелчком" (Click to Do).</value>
+  </data>
+  <data name="SettingsGroup_Updates" xml:space="preserve">
+    <value>Обновления Windows</value>
+  </data>
+  <data name="UIModel_DeliveryOptimization_Title" xml:space="preserve">
+    <value>Включить оптимизацию доставки обновлений Windows</value>
+  </data>
+  <data name="UIModel_DeliveryOptimization_Description" xml:space="preserve">
+    <value>Оптимизация доставки позволяет компьютеру получать обновления Windows и приложения Microsoft Store с других компьютеров в локальной сети или в интернете, которые уже скачали их, и таким же образом отправлять их другим компьютерам. Это сокращает интернет-трафик при обновлении нескольких устройств и делает скачивание надежнее при медленном соединении.</value>
+  </data>
+  <data name="UIModel_UpdateMicrosoftProducts_Title" xml:space="preserve">
+    <value>Получать обновления для других продуктов Майкрософт</value>
+  </data>
+  <data name="UIModel_UpdateMicrosoftProducts_Description" xml:space="preserve">
+    <value>Получать обновления для других продуктов Майкрософт, например Microsoft 365 (ранее Office), вместе с обновлениями Windows.</value>
+  </data>
+  <data name="UIModel_RestartNotification_Title" xml:space="preserve">
+    <value>Уведомлять меня о необходимости перезагрузки для завершения обновления</value>
+  </data>
+  <data name="UIModel_RestartNotification_Description" xml:space="preserve">
+    <value>Показывать уведомление, когда устройству требуется перезагрузка для завершения обновления.</value>
+  </data>
+  <data name="UIModel_RestartDeviceAfterUpdate_Title" xml:space="preserve">
+    <value>Перезапускать устройство как можно быстрее, чтобы завершить обновление</value>
+  </data>
+  <data name="UIModel_RestartDeviceAfterUpdate_Description" xml:space="preserve">
+    <value>Перезапускать устройство как можно быстрее (даже в период активности), чтобы завершить обновление, и уведомлять за 15 минут до перезапуска.</value>
+  </data>
+  <data name="UIModel_ActiveHours_Title" xml:space="preserve">
+    <value>Настроить период активности для Центра обновления Windows</value>
+  </data>
+  <data name="UIModel_ActiveHours_Description" xml:space="preserve">
+    <value>Период активности сообщает Windows, когда вы обычно пользуетесь компьютером, чтобы он не перезагружался автоматически после обновления в это время. Период активности по умолчанию — с 8:00 до 17:00.</value>
+  </data>
+  <data name="UIModel_ActiveHours_Title_1" xml:space="preserve">
+    <value>Автоматически</value>
+  </data>
+  <data name="UIModel_ActiveHours_Title_2" xml:space="preserve">
+    <value>Вручную</value>
+  </data>
+  <data name="ActiveHours_Start.Header" xml:space="preserve">
+    <value>Время начала</value>
+  </data>
+  <data name="ActiveHours_End.Header" xml:space="preserve">
+    <value>Время окончания</value>
+  </data>
+  <data name="UIModel_WindowsLatestUpdate_Title" xml:space="preserve">
+    <value>Получать последние обновления Windows, как только они будут доступны</value>
+  </data>
+  <data name="UIModel_WindowsLatestUpdate_Description" xml:space="preserve">
+    <value>Получать последние обновления Windows, не связанные с безопасностью, исправления и улучшения по мере их выпуска. Если такие обновления есть, Windows начнет скачивать их сразу после применения этого параметра.</value>
+  </data>
+  <data name="SettingsGroup_Power" xml:space="preserve">
+    <value>Питание</value>
+  </data>
+  <data name="UIModel_Hibernation_Title" xml:space="preserve">
+    <value>Включить режим гибернации</value>
+  </data>
+  <data name="UIModel_Hibernation_Description" xml:space="preserve">
+    <value>Гибернация — это энергосберегающий режим, который используется в основном на ноутбуках. В отличие от сна, при гибернации открытые документы и программы сохраняются в файл `%SystemDrive%\hiberfil.sys` на системном диске, после чего компьютер выключается. По умолчанию размер скрытого защищенного системного файла `%SystemDrive%\hiberfil.sys` составляет 40% от объема установленной оперативной памяти. Отключение гибернации отключит также быстрый запуск, а пункт `Гибернация` пропадет из меню завершения работы. Не рекомендуется отключать гибернацию на ноутбуках.</value>
+  </data>
+  <data name="UIModel_Exception_HibernationNotSupported" xml:space="preserve">
+    <value>Прошивка этого устройства не поддерживает гибернацию.</value>
+  </data>
+  <data name="UIModel_Exception_ApplyFailed" xml:space="preserve">
+    <value>Не удалось применить параметр. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="UIModel_PowerPlan_Title" xml:space="preserve">
+    <value>Выбрать схему управления питанием</value>
+  </data>
+  <data name="UIModel_PowerPlan_Description" xml:space="preserve">
+    <value>Схема `Высокая производительность` не рекомендуется для ноутбуков. Кроме того, она не влияет на FPS: схема только управляет тем, как компьютер расходует энергию.</value>
+  </data>
+  <data name="UIModel_NetworkAdaptersSavePower_Title" xml:space="preserve">
+    <value>Разрешить отключение сетевых адаптеров для экономии энергии</value>
+  </data>
+  <data name="UIModel_NetworkAdaptersSavePower_Description" xml:space="preserve">
+    <value>**Подключенный адаптер, настройка которого изменена, будет перезапущен, поэтому соединение пропадет на несколько секунд.** Не рекомендуется отключать на ноутбуках.</value>
+  </data>
+  <data name="UIModel_NetworkAdaptersSavePower_NotConnected" xml:space="preserve">
+    <value>{0} (не подключен)</value>
+  </data>
+  <data name="UIModel_Exception_NetworkAdaptersSavePower" xml:space="preserve">
+    <value>Не найдены сетевые адаптеры, поддерживающие функцию "Разрешить отключение этого устройства для экономии энергии".</value>
+  </data>
+  <data name="SettingsGroup_Input" xml:space="preserve">
+    <value>Ввод и клавиатура</value>
+  </data>
+  <data name="UIModel_InputMethod_Title" xml:space="preserve">
+    <value>Выбрать метод ввода по умолчанию (раскладку клавиатуры)</value>
+  </data>
+  <data name="UIModel_InputMethod_Description" xml:space="preserve">
+    <value>По умолчанию Windows запускается с первым методом ввода из списка языков. Выберите метод ввода, чтобы начинать работу с ним, какой бы язык ни стоял первым в списке.</value>
+  </data>
+  <data name="UIModel_InputMethod_LanguageList" xml:space="preserve">
+    <value>Использовать список языков</value>
+  </data>
+  <data name="UIModel_AppsLanguageSwitch_Title" xml:space="preserve">
+    <value>Позволить выбирать метод ввода для каждого окна приложения</value>
+  </data>
+  <data name="UIModel_PrtScnSnippingTool_Title" xml:space="preserve">
+    <value>Использовать клавишу Print Screen, чтобы запустить создание фрагмента экрана</value>
+  </data>
+  <data name="UIModel_F1HelpPage_Title" xml:space="preserve">
+    <value>Включить открытие справки по нажатию F1</value>
+  </data>
+  <data name="UIModel_F1HelpPage_Description" xml:space="preserve">
+    <value>По умолчанию нажатие F1 в Windows открывает страницу справки в браузере по умолчанию, из-за чего браузер можно открыть случайно.</value>
+  </data>
+  <data name="UIModel_NumLock_Title" xml:space="preserve">
+    <value>Включить Num Lock при загрузке</value>
+  </data>
+  <data name="UIModel_CapsLock_Title" xml:space="preserve">
+    <value>Включить клавишу Caps Lock</value>
+  </data>
+  <data name="UIModel_CapsLock_Description" xml:space="preserve">
+    <value>Необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_StickyShift_Title" xml:space="preserve">
+    <value>Включать залипание клавиш пятикратным нажатием Shift</value>
+  </data>
+  <data name="UIModel_StickyShift_Description" xml:space="preserve">
+    <value>Пять нажатий клавиши Shift подряд вызывают всплывающее окно, которое может прервать вашу работу.</value>
+  </data>
+  <data name="SettingsGroup_Storage" xml:space="preserve">
+    <value>Папки и хранилище</value>
+  </data>
+  <data name="UIModel_StorageSense_Title" xml:space="preserve">
+    <value>Включить Контроль памяти</value>
+  </data>
+  <data name="UIModel_StorageSense_Description" xml:space="preserve">
+    <value>Автоматически освобождать место и удалять временные файлы встроенными средствами очистки Windows, когда на диске остается мало места.</value>
+  </data>
+  <data name="UIModel_ReservedStorage_Title" xml:space="preserve">
+    <value>Включить зарезервированное хранилище</value>
+  </data>
+  <data name="UIModel_ReservedStorage_Description" xml:space="preserve">
+    <value>Windows резервирует часть места на диске (около 7 ГБ), чтобы обеспечить нормальную работу и успешное обновление устройства. После отключения зарезервированное хранилище будет освобождено после следующей установки обновлений.</value>
+  </data>
+  <data name="UIModel_Exception_ReservedStorageInUse" xml:space="preserve">
+    <value>Используется зарезервированное хранилище.</value>
+  </data>
+  <data name="UIModel_ThumbnailCacheRemoval_Title" xml:space="preserve">
+    <value>Включить удаление кэша миниатюр</value>
+  </data>
+  <data name="UIModel_ThumbnailCacheRemoval_Description" xml:space="preserve">
+    <value>Windows автоматически удаляет кэш миниатюр после перезагрузки или завершения работы с помощью запланированного задания `SilentCleanup`, и проводнику приходится создавать миниатюры заново. Удаление можно отключить, чтобы кэш не удалялся автоматически. Кэш миниатюр хранится в виде файлов .db в папке `%LOCALAPPDATA%\Microsoft\Windows\Explorer`.</value>
+  </data>
+  <data name="UIModel_Win32LongPathsSupport_Title" xml:space="preserve">
+    <value>Включить поддержку длинных путей Windows</value>
+  </data>
+  <data name="UIModel_Win32LongPathsSupport_Description" xml:space="preserve">
+    <value>По умолчанию путь в Windows ограничен 260 символами. С поддержкой длинных путей программы, которые на нее рассчитаны, могут создавать и открывать файлы с более длинными путями. Для программ без такой поддержки ограничение сохраняется.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_Title" xml:space="preserve">
+    <value>Изменить расположение пользовательских папок</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_Description" xml:space="preserve">
+    <value>Выберите папку на другом диске или введите путь к любой другой папке и нажмите Enter. `Файлы не будут перенесены в новое расположение: переместите их вручную`. В папку снимков экрана сохраняются скриншоты, сделанные по нажатию Win+PrtScn или Win+Shift+S.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_RootNotAllowed" xml:space="preserve">
+    <value>Пользовательская папка не может быть корнем диска. Выберите папку на диске.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_DriveNotFound" xml:space="preserve">
+    <value>Диск или сетевая папка "{0}" недоступны на этом компьютере. Выберите папку на другом диске.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_FolderIsTaken" xml:space="preserve">
+    <value>Эта папка уже выбрана для папки "{0}".</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_FilesLeft" xml:space="preserve">
+    <value>В папке "{0}" остались файлы. Переместите их вручную в новое расположение.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_FilesLeftInSeveral" xml:space="preserve">
+    <value>В этих папках остались файлы: {0}. Переместите их вручную в новые расположения.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_ScreenshotsOneDrive" xml:space="preserve">
+    <value>Папку снимков экрана нельзя изменить, пока выполнен вход в OneDrive.</value>
+  </data>
+  <data name="UIModel_UserShellFolderLocation_PathNotValid" xml:space="preserve">
+    <value>Введите полный путь к папке, например D:\Documents.</value>
+  </data>
+  <data name="UserFolder_Desktop" xml:space="preserve">
+    <value>Рабочий стол</value>
+  </data>
+  <data name="UserFolder_Documents" xml:space="preserve">
+    <value>Документы</value>
+  </data>
+  <data name="UserFolder_Downloads" xml:space="preserve">
+    <value>Загрузки</value>
+  </data>
+  <data name="UserFolder_Music" xml:space="preserve">
+    <value>Музыка</value>
+  </data>
+  <data name="UserFolder_Pictures" xml:space="preserve">
+    <value>Изображения</value>
+  </data>
+  <data name="UserFolder_Videos" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="UserFolder_Screenshots" xml:space="preserve">
+    <value>Снимки экрана</value>
+  </data>
+  <data name="UserFolder_Change.Content" xml:space="preserve">
+    <value>Изменить</value>
+  </data>
+  <data name="UserFolder_Current" xml:space="preserve">
+    <value>{0} (текущее расположение)</value>
+  </data>
+  <data name="UserFolder_Browse.Text" xml:space="preserve">
+    <value>Обзор…</value>
+  </data>
+  <data name="UserFolder_Default.Content" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="SettingsGroup_Startup" xml:space="preserve">
+    <value>Запуск и вход</value>
+  </data>
+  <data name="UIModel_SaveRestartableApps_Title" xml:space="preserve">
+    <value>Автоматически сохранять мои перезапускаемые приложения и перезапускать их при повторном входе</value>
+  </data>
+  <data name="UIModel_SaveRestartableApps_Description" xml:space="preserve">
+    <value>Если программа была запущена в прошлом сеансе от имени администратора, она будет перезапущена без прав администратора.</value>
+  </data>
+  <data name="UIModel_RestorePreviousFolders_Title" xml:space="preserve">
+    <value>Восстанавливать прежние окна папок при входе в систему</value>
+  </data>
+  <data name="UIModel_RestorePreviousFolders_Description" xml:space="preserve">
+    <value>Восстанавливать все дополнительные вкладки, которые были открыты в каждом окне проводника.</value>
+  </data>
+  <data name="SettingsGroup_Other" xml:space="preserve">
+    <value>Прочее</value>
+  </data>
+  <data name="UIModel_SetAssociation_Title" xml:space="preserve">
+    <value>Назначить приложения по умолчанию для типов файлов</value>
+  </data>
+  <data name="UIModel_SetAssociation_Description" xml:space="preserve">
+    <value>Windows защищает выбор приложения по умолчанию хэшем. SophiApp for Windows регистрирует программу, вычисляет хэш и делает ее приложением по умолчанию для расширения файла или протокола без всплывающего окна `Каким образом вы хотите открыть этот файл?`. Нажмите **Добавить**, затем укажите программу (путь к ней или ее ProgId), расширение и при желании значок, который получат файлы этого типа. Все приложения по умолчанию можно экспортировать в файл и импортировать из него, например после переустановки Windows: сначала нужно установить приложения, перечисленные в файле.</value>
+  </data>
+  <data name="Association_Program.Header" xml:space="preserve">
+    <value>Путь к программе или ее ProgId</value>
+  </data>
+  <data name="Association_Program.PlaceholderText" xml:space="preserve">
+    <value>C:\Program Files\App\app.exe</value>
+  </data>
+  <data name="Association_Browse.Content" xml:space="preserve">
+    <value>Обзор…</value>
+  </data>
+  <data name="Association_Extension.Header" xml:space="preserve">
+    <value>Расширение</value>
+  </data>
+  <data name="Association_Extension.PlaceholderText" xml:space="preserve">
+    <value>.pdf</value>
+  </data>
+  <data name="Association_Current" xml:space="preserve">
+    <value>Сейчас открывается в: {0}</value>
+  </data>
+  <data name="Association_Icon.Header" xml:space="preserve">
+    <value>Путь к значку (необязательно)</value>
+  </data>
+  <data name="Association_Icon.PlaceholderText" xml:space="preserve">
+    <value>%SystemRoot%\System32\shell32.dll,100</value>
+  </data>
+  <data name="Association_Remove.Content" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Association_Add.Text" xml:space="preserve">
+    <value>Добавить</value>
+  </data>
+  <data name="Association_Import.Content" xml:space="preserve">
+    <value>Импорт…</value>
+  </data>
+  <data name="Association_Export.Content" xml:space="preserve">
+    <value>Экспорт…</value>
+  </data>
+  <data name="Association_ExportChosen" xml:space="preserve">
+    <value>Экспорт всех приложений по умолчанию в "{0}"</value>
+  </data>
+  <data name="Association_ImportChosen" xml:space="preserve">
+    <value>Импорт из "{0}": приложений по умолчанию — {1}</value>
+  </data>
+  <data name="UIModel_SetAssociation_ProgramNotFound" xml:space="preserve">
+    <value>Файл "{0}" не существует.</value>
+  </data>
+  <data name="UIModel_SetAssociation_ProgIdNotFound" xml:space="preserve">
+    <value>ProgId "{0}" не зарегистрирован в Windows.</value>
+  </data>
+  <data name="UIModel_SetAssociation_ExtensionNotValid" xml:space="preserve">
+    <value>Расширение начинается с точки, например .pdf, а "{0}" не является зарегистрированным в Windows протоколом.</value>
+  </data>
+  <data name="UIModel_SetAssociation_IconNotFound" xml:space="preserve">
+    <value>Файл значка "{0}" не существует.</value>
+  </data>
+  <data name="UIModel_SetAssociation_FileNotValid" xml:space="preserve">
+    <value>В файле "{0}" нет приложений по умолчанию, экспортированных SophiApp for Windows или Sophia Script for Windows. Выберите файл, созданный кнопкой "Экспорт…", или экспортируйте приложения по умолчанию заново.</value>
+  </data>
+  <data name="UIModel_SetAssociation_FileNotJson" xml:space="preserve">
+    <value>В файле "{0}" ошибка JSON рядом со строкой {1}, поэтому его нельзя прочитать. Исправьте ошибку или экспортируйте приложения по умолчанию заново.</value>
+  </data>
+  <data name="UIModel_SetAssociation_ExportFailed" xml:space="preserve">
+    <value>Windows не удалось экспортировать приложения по умолчанию (код завершения DISM: {0}).</value>
+  </data>
+  <data name="UIModel_SetAssociation_ImportIncomplete" xml:space="preserve">
+    <value>Не импортировано приложений по умолчанию: {0} из {1}, так как их приложения не установлены: {2}. Установите приложения и импортируйте файл еще раз.</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Title" xml:space="preserve">
+    <value>Приложение терминала по умолчанию</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Description" xml:space="preserve">
+    <value>Приложение терминала, которое открывается, когда приложение командной строки запускается без существующего сеанса, например из меню `Пуск` или из диалогового окна `Выполнить`.</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Title_1" xml:space="preserve">
+    <value>Windows Терминал</value>
+  </data>
+  <data name="UIModel_DefaultTerminalApp_Title_2" xml:space="preserve">
+    <value>Узел консоли Windows</value>
+  </data>
+  <data name="UIModel_Exception_PackageNotInstalled" xml:space="preserve">
+    <value>Приложение "{0}" не установлено.</value>
+  </data>
+  <data name="UIModel_Autoplay_Title" xml:space="preserve">
+    <value>Использовать автозапуск для всех носителей и устройств</value>
+  </data>
+  <data name="UIModel_Autoplay_Description" xml:space="preserve">
+    <value>Когда вы подключаете к компьютеру съемное устройство, например USB-накопитель или карту памяти, Windows показывает всплывающее окно `Автозапуск`.</value>
+  </data>
+  <data name="UIModel_WindowsManageDefaultPrinter_Title" xml:space="preserve">
+    <value>Разрешить Windows управлять принтером, используемым по умолчанию</value>
+  </data>
+  <data name="UIModel_WindowsManageDefaultPrinter_Description" xml:space="preserve">
+    <value>По умолчанию Windows назначает принтером по умолчанию тот, который использовался последним.</value>
+  </data>
+  <data name="UIModel_PreventEdgeShortcutCreation_Title" xml:space="preserve">
+    <value>Не создавать ярлык на рабочем столе при обновлении Microsoft Edge</value>
+  </data>
+  <data name="UIModel_PreventEdgeShortcutCreation_Description" xml:space="preserve">
+    <value>После некоторых обновлений Microsoft Edge возвращает свой ярлык на рабочий стол. Параметр действует для всех установленных каналов Microsoft Edge: Stable, Beta, Dev и Canary.</value>
+  </data>
+  <data name="UIModel_BSoDStopError_Title" xml:space="preserve">
+    <value>Отображать параметры Stop-ошибки при появлении BSoD</value>
+  </data>
+  <data name="UIModel_BSoDStopError_Description" xml:space="preserve">
+    <value>По умолчанию при появлении BSoD Windows показывает только название Stop-ошибки. С этим параметром на синем экране показываются также параметры ошибки, которые помогают определить причину BSoD. Необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_RegistryBackup_Title" xml:space="preserve">
+    <value>Включить автоматическое резервное копирование реестра Windows</value>
+  </data>
+  <data name="UIModel_RegistryBackup_Description" xml:space="preserve">
+    <value>Начиная с Windows 10 версии 1803, Windows больше не создает автоматически резервные копии реестра в папке `%SystemRoot%\System32\config\RegBack`. Резервные копии реестра могут помочь восстановить Windows в крайнем случае. Необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_ScanRegistryPolicies_Title" xml:space="preserve">
+    <value>Отобразить примененные политики реестра в Редакторе локальной групповой политики</value>
+  </data>
+  <data name="UIModel_ScanRegistryPolicies_Description" xml:space="preserve">
+    <value>Просканировать реестр Windows и отобразить все примененные политики, даже созданные вручную, в оснастке Редактора локальной групповой политики (`gpedit.msc`).</value>
+  </data>
+  <data name="UIModel_ScanRegistryPolicies_Button" xml:space="preserve">
+    <value>Сканировать</value>
+  </data>
+  <data name="UIModel_Exception_GpeditNotSupported" xml:space="preserve">
+    <value>Домашняя редакция Windows не поддерживает оснастку Редактора локальной групповой политики (gpedit.msc).</value>
+  </data>
+  <data name="UwpPage_UwpAppsNotFound.Message" xml:space="preserve">
+    <value>Нет UWP-приложений, которые можно удалить.</value>
+  </data>
+  <data name="PageNote_UwpApps_Title" xml:space="preserve">
+    <value>UWP-приложения</value>
+  </data>
+  <data name="PageNote_UwpApps" xml:space="preserve">
+    <value>Отметьте UWP-приложения, которые нужно удалить, и нажмите «Применить». Список не подготовлен заранее: он строится в реальном времени с собственными значками приложений и локализованными названиями, взятыми из Windows.</value>
+  </data>
+  <data name="UwpPage_ForAllUsers.Header" xml:space="preserve">
+    <value>Показывать пакеты для всех пользователей</value>
+  </data>
+  <data name="UwpPage_ForAllUsersSwitch.OnContent" xml:space="preserve">
+    <value>Вкл.</value>
+  </data>
+  <data name="UwpPage_ForAllUsersSwitch.OffContent" xml:space="preserve">
+    <value>Откл.</value>
+  </data>
+  <data name="UwpPage_ChosenApps" xml:space="preserve">
+    <value>Выбрано приложений для удаления: {0}</value>
+  </data>
+  <data name="UwpPage_SelectAll" xml:space="preserve">
+    <value>Выделить все</value>
+  </data>
+  <data name="UwpPage_SelectNone" xml:space="preserve">
+    <value>Снять выделение</value>
+  </data>
+  <data name="UIModel_ContextMenu_CopyPackageName.Text" xml:space="preserve">
+    <value>Копировать имя пакета</value>
+  </data>
+  <data name="NavigationItem_Gaming" xml:space="preserve">
+    <value>Игры</value>
+  </data>
+  <data name="UIModel_XBOXGameBar_Title" xml:space="preserve">
+    <value>Включить XBOX Game Bar</value>
+  </data>
+  <data name="UIModel_XBOXGameBar_Description" xml:space="preserve">
+    <value>Отключите, чтобы не появлялось сообщение `Вам понадобится новое приложение, чтобы открыть этот ms-gamingoverlay`, даже если приложение XBOX Game Bar было удалено ранее.</value>
+  </data>
+  <data name="UIModel_XBOXGameTips_Title" xml:space="preserve">
+    <value>Показывать советы XBOX Game Bar</value>
+  </data>
+  <data name="UIModel_GPUScheduling_Title" xml:space="preserve">
+    <value>Включить планирование графического процессора с аппаратным ускорением</value>
+  </data>
+  <data name="UIModel_GPUScheduling_Description" xml:space="preserve">
+    <value>При планировании графического процессора с аппаратным ускорением видеокарта сама управляет своей видеопамятью и очередностью получаемых задач, что снимает часть нагрузки с процессора и может уменьшить задержки. Не стоит ожидать заметного влияния на производительность. Работает только с дискретной видеокартой и WDDM версии 2.7 и выше. Необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_Exception_GPUScheduling_VirtualMachine" xml:space="preserve">
+    <value>Windows запущена на виртуальной машине.</value>
+  </data>
+  <data name="UIModel_Exception_GPUScheduling_DedicatedGPUNotFound" xml:space="preserve">
+    <value>Не найдена дискретная видеокарта.</value>
+  </data>
+  <data name="UIModel_Exception_GPUScheduling_WDDMVersion" xml:space="preserve">
+    <value>Требуется WDDM версии 2.7 и выше. Текущая версия WDDM — {0}.</value>
+  </data>
+  <data name="PageNote_Tasks_Title" xml:space="preserve">
+    <value>Задания очистки Windows</value>
+  </data>
+  <data name="PageNote_Tasks" xml:space="preserve">
+    <value>Запланированных заданий, приведенных ниже, вполне достаточно для поддержания чистоты Windows. Нет необходимости постоянно очищать другие системные папки, как часто советуют в интернете. Задания учитывают режим **Не беспокоить**: их уведомления не появятся, пока вы играете, смотрите видео во весь экран или когда этот режим включен.</value>
+  </data>
+  <data name="TaskSchedulerPage_OpenTaskScheduler.Content" xml:space="preserve">
+    <value>Открыть Планировщик заданий</value>
+  </data>
+  <data name="UIModel_CleanupTask_Title" xml:space="preserve">
+    <value>Создать запланированное задание `Windows Cleanup`</value>
+  </data>
+  <data name="UIModel_CleanupTask_Description" xml:space="preserve">
+    <value>Создать в папке Sophia Планировщика заданий задание `Windows Cleanup` и задание `Windows Cleanup Notification`, показывающее всплывающее уведомление, для очистки неиспользуемых файлов и обновлений Windows. Каждые 30 дней стандартное уведомление предлагает запустить очистку, а по ее завершении появляется еще одно.</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanup_Description" xml:space="preserve">
+    <value>Очистка неиспользуемых файлов и обновлений Windows с помощью встроенной программы "Очистка диска". Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupNotification_Description" xml:space="preserve">
+    <value>Всплывающее уведомление с напоминанием об очистке неиспользуемых файлов и обновлений Windows. Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupToast_Title" xml:space="preserve">
+    <value>Очистка Windows</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupToast_Description" xml:space="preserve">
+    <value>Запустить задание по очистке неиспользуемых файлов и обновлений Windows?</value>
+  </data>
+  <data name="TaskScheduler_WindowsCleanupToast_Run" xml:space="preserve">
+    <value>Запустить</value>
+  </data>
+  <data name="UIModel_SoftwareDistributionTask_Title" xml:space="preserve">
+    <value>Создать запланированное задание `SoftwareDistribution`</value>
+  </data>
+  <data name="UIModel_SoftwareDistributionTask_Description" xml:space="preserve">
+    <value>Создать в папке Sophia Планировщика заданий задание `SoftwareDistribution` для очистки папки `%SystemRoot%\SoftwareDistribution\Download`, куда скачиваются файлы установки обновлений Windows. Задание ждет завершения работы службы Центра обновления Windows. Оно выполняется каждые 90 дней и по завершении показывает стандартное уведомление Windows.</value>
+  </data>
+  <data name="TaskScheduler_SoftwareDistribution_Description" xml:space="preserve">
+    <value>Очистка папки кэша обновлений Windows "{1}". Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
+  </data>
+  <data name="TaskScheduler_SoftwareDistributionToast_Title" xml:space="preserve">
+    <value>Кэш обновлений Windows успешно удален.</value>
+  </data>
+  <data name="UIModel_TempTask_Title" xml:space="preserve">
+    <value>Создать запланированное задание `Temp`</value>
+  </data>
+  <data name="UIModel_TempTask_Description" xml:space="preserve">
+    <value>Создать в папке Sophia Планировщика заданий задание `Temp` для очистки папки `%TEMP%`. Удаляются только файлы старше одного дня. Задание выполняется каждые 60 дней и по завершении показывает стандартное уведомление Windows.</value>
+  </data>
+  <data name="TaskScheduler_TempTask_Description" xml:space="preserve">
+    <value>Очистка временной папки "{1}" (%TEMP%). Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
+  </data>
+  <data name="TaskScheduler_TempTaskToast_Title" xml:space="preserve">
+    <value>Временная папка успешно очищена.</value>
+  </data>
+  <data name="UIModel_NetworkProtection_Title" xml:space="preserve">
+    <value>Включить защиту сети в Microsoft Defender Exploit Guard</value>
+  </data>
+  <data name="UIModel_NetworkProtection_Description" xml:space="preserve">
+    <value>Защита сети не дает приложениям обращаться к опасным доменам, на которых могут размещаться фишинговые страницы, эксплойты и другое вредоносное содержимое.</value>
+  </data>
+  <data name="UIModel_Exception_AntispywareProtectionDisabled" xml:space="preserve">
+    <value>Установлен сторонний антивирус.</value>
+  </data>
+  <data name="UIModel_PUAppsDetection_Title" xml:space="preserve">
+    <value>Включить обнаружение потенциально нежелательных приложений и блокировать их с помощью Microsoft Defender</value>
+  </data>
+  <data name="UIModel_PUAppsDetection_Description" xml:space="preserve">
+    <value>Потенциально нежелательные приложения — это не вредоносные программы, но они могут показывать неожиданную рекламу, устанавливать другие программы или замедлять компьютер.</value>
+  </data>
+  <data name="UIModel_DefenderSandbox_Title" xml:space="preserve">
+    <value>Включить песочницу для Microsoft Defender</value>
+  </data>
+  <data name="UIModel_DefenderSandbox_Description" xml:space="preserve">
+    <value>Запуск Microsoft Defender в песочнице гарантирует, что в маловероятном случае взлома вредоносные действия останутся в изолированной среде и не затронут остальную систему. Необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_Title" xml:space="preserve">
+    <value>Создать настраиваемое представление `Создание процесса` в Просмотре событий</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_Description" xml:space="preserve">
+    <value>Включить журналирование запущенных процессов, включая их аргументы, и скриптов PowerShell, а также создать настраиваемое представление `Создание процесса` в Просмотре событий. Просмотр событий будет закрыт, если он открыт.</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_QueryDescription" xml:space="preserve">
+    <value>Отслеживание запускаемых процессов и активности PowerShell</value>
+  </data>
+  <data name="UIModel_EventViewerCustomView_QueryName" xml:space="preserve">
+    <value>Создание процесса</value>
+  </data>
+  <data name="SecurityPage_OpenEventViewer.Content" xml:space="preserve">
+    <value>Открыть Просмотр событий</value>
+  </data>
+  <data name="UIModel_AppsSmartScreen_Title" xml:space="preserve">
+    <value>Проверять приложения и файлы фильтром SmartScreen в Microsoft Defender</value>
+  </data>
+  <data name="UIModel_SaveZoneInformation_Title" xml:space="preserve">
+    <value>Отмечать файлы, скачанные из интернета, как небезопасные</value>
+  </data>
+  <data name="UIModel_SaveZoneInformation_Description" xml:space="preserve">
+    <value>Диспетчер вложений входит в состав Windows и защищает компьютер от небезопасных файлов, скачанных из интернета. Если Диспетчер вложений считает вложение небезопасным, он не дает открыть файл (блокирует его) или предупреждает перед открытием. Метаданные сохраняются в альтернативном потоке данных (ADS). Чтобы разблокировать скачанный файл вручную, щелкните его правой кнопкой мыши, выберите `Свойства` и нажмите `Разблокировать`.</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title" xml:space="preserve">
+    <value>Настроить DNS с использованием DNS-over-HTTPS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Description" xml:space="preserve">
+    <value>DNS-over-HTTPS шифрует DNS-запросы, поэтому другие участники сети не могут увидеть, какие сайты вы открываете, или подменить ответы. DNS-серверы выбранного поставщика назначаются используемому сейчас сетевому адаптеру. [Подробнее о клиенте DNS-over-HTTPS в Windows](https://learn.microsoft.com/ru-ru/windows-server/networking/dns/doh-client-support)</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_1" xml:space="preserve">
+    <value>Cloudflare DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_2" xml:space="preserve">
+    <value>Google Public DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_3" xml:space="preserve">
+    <value>Quad9 DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_4" xml:space="preserve">
+    <value>AdGuard DNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Title_5" xml:space="preserve">
+    <value>OpenDNS</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_ThirdParty" xml:space="preserve">
+    <value>Сторонний DoH</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_1" xml:space="preserve">
+    <value>https://developers.cloudflare.com/1.1.1.1/setup/windows/</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_2" xml:space="preserve">
+    <value>https://developers.google.com/speed/public-dns/docs/using</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_3" xml:space="preserve">
+    <value>https://quad9.net/service/service-addresses-and-features/</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_4" xml:space="preserve">
+    <value>https://adguard-dns.io/public-dns.html</value>
+  </data>
+  <data name="UIModel_DNSoverHTTPS_Link_5" xml:space="preserve">
+    <value>https://www.cisco.com/c/en/us/support/docs/security/umbrella/224705-configure-dns-over-https-doh-with.html</value>
+  </data>
+  <data name="UIModel_LocalSecurityAuthority_Title" xml:space="preserve">
+    <value>Включить защиту процесса локальной системы безопасности (LSA) без блокировки UEFI, чтобы предотвратить внедрение кода</value>
+  </data>
+  <data name="UIModel_LocalSecurityAuthority_Description" xml:space="preserve">
+    <value>Защита локальной системы безопасности (LSA) не дает незащищенным процессам читать ее память и внедрять код. Это дополнительно защищает учетные данные, которые хранит и которыми управляет LSA. Необходима перезагрузка.</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Title" xml:space="preserve">
+    <value>Настроить поведение контроля учетных записей (UAC)</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Description" xml:space="preserve">
+    <value>Когда контроль учетных записей (UAC) включен, Windows запрашивает согласие или учетные данные локального администратора перед запуском программы или задачи, которой нужен полный маркер доступа администратора. Этот запрос не дает вредоносным программам незаметно установиться или запуститься. С параметром `Никогда не уведомлять` приложения могут вносить изменения в компьютер, не спрашивая вас, поэтому такая защита отключается. Не рекомендуется.</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Title_1" xml:space="preserve">
+    <value>Уведомлять только при попытках приложений внести изменения в компьютер</value>
+  </data>
+  <data name="UIModel_AdminApprovalMode_Title_2" xml:space="preserve">
+    <value>Никогда не уведомлять</value>
+  </data>
+  <data name="UIModel_MSIExtractContext_Title" xml:space="preserve">
+    <value>Отображать пункт `Извлечь все` в контекстном меню Windows Installer (.msi)</value>
+  </data>
+  <data name="UIModel_MSIExtractContext_Description" xml:space="preserve">
+    <value>Пункт `Извлечь все` извлекает все содержимое файла .msi в папку `Extracted` рядом с файлом.</value>
+  </data>
+  <data name="UIModel_CABInstallContext_Title" xml:space="preserve">
+    <value>Отображать пункт `Установить` в контекстном меню .cab архивов</value>
+  </data>
+  <data name="UIModel_CABInstallContext_Description" xml:space="preserve">
+    <value>Пункт `Установить` устанавливает пакет обновления из файла .cab с помощью DISM.</value>
+  </data>
+  <data name="UIModel_Exception_CABInstallContext_DefaultArchiver" xml:space="preserve">
+    <value>Установлен сторонний архиватор.</value>
+  </data>
+  <data name="UIModel_UseStoreOpenWith_Title" xml:space="preserve">
+    <value>Отображать пункт `Поиск приложения в Microsoft Store` в диалоге `Открыть с помощью`</value>
+  </data>
+  <data name="UIModel_UseStoreOpenWith_Description" xml:space="preserve">
+    <value>Когда вы открываете файл с неизвестным расширением, Windows предлагает найти приложение в Microsoft Store.</value>
+  </data>
+  <data name="UIModel_OpenWindowsTerminalAdminContext_Title" xml:space="preserve">
+    <value>Открывать Windows Терминал из контекстного меню от имени администратора по умолчанию</value>
+  </data>
+  <data name="UIModel_Exception_OpenWindowsTerminalAdminContext_ConfigurationNotValid" xml:space="preserve">
+    <value>Файл JSON "{0}" некорректен.</value>
+  </data>
+  <data name="Control_Slogan.Text" xml:space="preserve">
+    <value>With a passion for tweaking</value>
+  </data>
+  <data name="Control_SloganEnd.Text" xml:space="preserve">
+    <value>Wisely</value>
+  </data>
+  <data name="SettingsPage_ReportBug.Text" xml:space="preserve">
+    <value>Нашли ошибку? Сообщите нам!</value>
+  </data>
+  <data name="App_Website.Text" xml:space="preserve">
+    <value>Сайт</value>
+  </data>
+  <data name="App_GitHub.Text" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="App_Telegram.Text" xml:space="preserve">
+    <value>Telegram</value>
+  </data>
+  <data name="App_Discord.Text" xml:space="preserve">
+    <value>Discord</value>
+  </data>
+  <data name="App_Email.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Написать на почту</value>
+  </data>
+  <data name="App_CopyEmail.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Копировать адрес почты</value>
+  </data>
+  <data name="App_CopyEmail.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Копировать адрес почты</value>
+  </data>
+  <data name="App_CopyEmailItem.Text" xml:space="preserve">
+    <value>Копировать адрес почты</value>
+  </data>
+  <data name="SettingsPage_SelectedTheme.Header" xml:space="preserve">
+    <value>Цвет темы</value>
+  </data>
+  <data name="Settings_Themes_Default" xml:space="preserve">
+    <value>Как в Windows</value>
+  </data>
+  <data name="Settings_Themes_Light" xml:space="preserve">
+    <value>Светлая</value>
+  </data>
+  <data name="Settings_Themes_Dark" xml:space="preserve">
+    <value>Темная</value>
+  </data>
+  <data name="SettingsPage_RememberTheme.Content" xml:space="preserve">
+    <value>Запоминать выбранную тему</value>
+  </data>
+  <data name="SettingsPage_Language.Header" xml:space="preserve">
+    <value>Язык интерфейса</value>
+  </data>
+  <data name="Settings_Languages_Default" xml:space="preserve">
+    <value>Как в Windows</value>
+  </data>
+  <data name="SettingsPage_LanguageDropsChoices.Message" xml:space="preserve">
+    <value>Смена языка отменит выбранные, но еще не примененные параметры.</value>
+  </data>
+  <data name="SettingsPage_RestorePoint.Header" xml:space="preserve">
+    <value>Точка восстановления</value>
+  </data>
+  <data name="SettingsPage_RestorePoint.Description" xml:space="preserve">
+    <value>Создать точку восстановления системы сейчас. Точка хранит системные файлы, реестр, установленные программы и драйверы целиком; личные файлы в нее не входят.</value>
+  </data>
+  <data name="Button_CreateRestorePoint.Content" xml:space="preserve">
+    <value>Создать</value>
+  </data>
+  <data name="SettingsPage_SkipRestorePointQuestion.Content" xml:space="preserve">
+    <value>Не спрашивать о точке восстановления перед применением параметров</value>
+  </data>
+  <data name="SettingsPage_RestorePoints_Title.Text" xml:space="preserve">
+    <value>Точки восстановления, созданные SophiApp for Windows</value>
+  </data>
+  <data name="SettingsPage_RestorePoints_None.Text" xml:space="preserve">
+    <value>Таких точек восстановления пока нет.</value>
+  </data>
+  <data name="Button_RestoreToPoint.Content" xml:space="preserve">
+    <value>Восстановить</value>
+  </data>
+  <data name="Dialog_Restore_Title" xml:space="preserve">
+    <value>Восстановить Windows до точки от {0}?</value>
+  </data>
+  <data name="Dialog_Restore_Text" xml:space="preserve">
+    <value>Windows сразу перезагрузится и вернет системные файлы, реестр, установленные программы и драйверы в состояние на момент создания точки. Личные файлы не изменяются. Сначала сохраните работу в других программах.</value>
+  </data>
+  <data name="Dialog_Restore_Restart" xml:space="preserve">
+    <value>Восстановить и перезагрузить</value>
+  </data>
+  <data name="SettingsPage_RestorePointCreated.Message" xml:space="preserve">
+    <value>Точка восстановления создана.</value>
+  </data>
+  <data name="SettingsPage_RestorePointNotCreated.Message" xml:space="preserve">
+    <value>Не удалось создать точку восстановления. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="SettingsPage_RestoreNotStarted.Message" xml:space="preserve">
+    <value>Windows не удалось начать восстановление. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="SettingsPage_Updates.Header" xml:space="preserve">
+    <value>Обновления программы</value>
+  </data>
+  <data name="Settings_Updates_Default" xml:space="preserve">
+    <value>Программа ищет новую версию при каждом запуске. Проверить можно и прямо сейчас.</value>
+  </data>
+  <data name="Settings_Updates_Latest" xml:space="preserve">
+    <value>У вас последняя версия SophiApp for Windows.</value>
+  </data>
+  <data name="Settings_Updates_Failed" xml:space="preserve">
+    <value>Не удалось проверить наличие новой версии: GitHub не ответил. Проверьте подключение к интернету и повторите попытку.</value>
+  </data>
+  <data name="Button_CheckForUpdates.Content" xml:space="preserve">
+    <value>Проверить</value>
+  </data>
+  <data name="SettingsPage_Changes.Header" xml:space="preserve">
+    <value>Что нового</value>
+  </data>
+  <data name="SettingsPage_Changes.Description" xml:space="preserve">
+    <value>Список изменений этой версии.</value>
+  </data>
+  <data name="Button_ShowChanges.Content" xml:space="preserve">
+    <value>Показать</value>
+  </data>
+  <data name="SettingsPage_HideChanges.Content" xml:space="preserve">
+    <value>Не показывать список изменений после обновления</value>
+  </data>
+  <data name="SettingsPage_Reset.Header" xml:space="preserve">
+    <value>Параметры Windows по умолчанию</value>
+  </data>
+  <data name="SettingsPage_Reset.Description" xml:space="preserve">
+    <value>Вернуть параметрам из этой программы значения чистой Windows. Удаленные UWP-приложения не восстанавливаются.</value>
+  </data>
+  <data name="Button_ResetToDefaults.Content" xml:space="preserve">
+    <value>Сбросить</value>
+  </data>
+  <data name="Dialog_Reset_Title" xml:space="preserve">
+    <value>Сбросить параметры к значениям Windows по умолчанию?</value>
+  </data>
+  <data name="Dialog_Reset_Text" xml:space="preserve">
+    <value>Параметров, отличающихся от чистой Windows: {0}. Им будут возвращены значения по умолчанию.</value>
+  </data>
+  <data name="Dialog_Reset_Kept" xml:space="preserve">
+    <value>Удаленные UWP-приложения, установленные компоненты, приложения по умолчанию, схема электропитания, метод ввода и расположение пользовательских папок останутся как есть.</value>
+  </data>
+  <data name="Dialog_Reset_Nothing" xml:space="preserve">
+    <value>У всех параметров уже значения чистой Windows.</value>
+  </data>
+  <data name="Dialog_Reset_Review" xml:space="preserve">
+    <value>Сначала посмотреть</value>
+  </data>
+  <data name="SettingsPage_Team.Header" xml:space="preserve">
+    <value>Team Sophia</value>
+  </data>
+  <data name="AppTeam_ProjectLead.Text" xml:space="preserve">
+    <value>Project Lead: Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_Developer.Text" xml:space="preserve">
+    <value>Development: Dmitry "Inestic" Dyomin, Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_UxDeveloper.Text" xml:space="preserve">
+    <value>UI/UX Design: Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_Tester.Text" xml:space="preserve">
+    <value>QA &amp; QC: Yevhenii "lowlif3" Zabronskyi, Dmitry Nefedov</value>
+  </data>
+  <data name="AppTeam_Supporter.Text" xml:space="preserve">
+    <value>Financial &amp; Moral Support: David "BenchTweakGaming" Nguyen</value>
+  </data>
+  <data name="AppTeam_Promoter.Text" xml:space="preserve">
+    <value>Product promotion: Pavel "Negative" Shovkun</value>
+  </data>
+  <data name="AppTeam_SpecialThanks.Text" xml:space="preserve">
+    <value>Special thanks to</value>
+  </data>
+  <data name="AppTeam_ThanksDesigner.Text" xml:space="preserve">
+    <value>UI/UX Design: Vladimir Palii</value>
+  </data>
+  <data name="AppTeam_Donater.Text" xml:space="preserve">
+    <value>The anonymous donater</value>
+  </data>
+  <data name="Preset_Notice_Chosen" xml:space="preserve">
+    <value>Пресет «{0}»: выбрано параметров: {1}. Просмотрите их и нажмите «Применить».</value>
+  </data>
+  <data name="Preset_Notice_NothingToChange" xml:space="preserve">
+    <value>Пресет «{0}»: в Windows уже заданы эти значения, применять нечего.</value>
+  </data>
+  <data name="Preset_Notice_OnlyApps" xml:space="preserve">
+    <value>Пресет «{0}»:</value>
+  </data>
+  <data name="Preset_Notice_UwpApps" xml:space="preserve">
+    <value>Выбрано UWP-приложений для удаления: {0}. Они будут удалены после нажатия «Применить».</value>
+  </data>
+  <data name="Preset_Notice_Skipped" xml:space="preserve">
+    <value>Пропущено, так как недоступно на этом ПК или значение не подходит: {0}.</value>
+  </data>
+  <data name="Preset_Notice_Unknown" xml:space="preserve">
+    <value>Неизвестные имена: {0}.</value>
+  </data>
+  <data name="Preset_Notice_NotRead" xml:space="preserve">
+    <value>Не удалось прочитать пресет «{0}». Пресет — это файл JSON с разделом «Settings».</value>
+  </data>
+  <data name="Preset_Notice_NotFound" xml:space="preserve">
+    <value>Пресет «{0}» не найден: нет ни такого файла, ни пресета программы с таким именем.</value>
+  </data>
+  <data name="Preset_Notice_Saved" xml:space="preserve">
+    <value>Сохранено параметров: {0}. Файл: {1}</value>
+  </data>
+  <data name="Preset_Notice_NotSaved" xml:space="preserve">
+    <value>Не удалось сохранить пресет в {0}.</value>
+  </data>
+  <data name="Preset_Report_Title" xml:space="preserve">
+    <value>Пресет «{0}»</value>
+  </data>
+  <data name="Preset_Report_Summary" xml:space="preserve">
+    <value>К применению: {0}. Уже задано: {1}. Пропущено: {2}.</value>
+  </data>
+  <data name="Preset_Report_HintApply" xml:space="preserve">
+    <value>Значения выбраны в параметрах, в Windows пока ничего не изменено. Просмотрите их и нажмите «Применить».</value>
+  </data>
+  <data name="Preset_Report_HintNothing" xml:space="preserve">
+    <value>Применять нечего.</value>
+  </data>
+  <data name="Preset_Report_Chosen" xml:space="preserve">
+    <value>Изменится после нажатия «Применить»</value>
+  </data>
+  <data name="Preset_Report_AlreadySet" xml:space="preserve">
+    <value>Уже задано в Windows</value>
+  </data>
+  <data name="Preset_Report_Unavailable" xml:space="preserve">
+    <value>Недоступно на этом ПК</value>
+  </data>
+  <data name="Preset_Report_OtherEdition" xml:space="preserve">
+    <value>Недоступно в этой редакции Windows</value>
+  </data>
+  <data name="Preset_Report_WrongValue" xml:space="preserve">
+    <value>Значение в пресете не подходит</value>
+  </data>
+  <data name="Preset_Report_UnknownName" xml:space="preserve">
+    <value>Параметра с таким именем нет</value>
+  </data>
+  <data name="Preset_Report_MoreNames" xml:space="preserve">
+    <value>Еще неизвестных имен: {0}</value>
+  </data>
+  <data name="Preset_Report_UwpApps" xml:space="preserve">
+    <value>UWP-приложения для удаления</value>
+  </data>
+  <data name="Preset_Report_UwpAppsChosen" xml:space="preserve">
+    <value>Будут удалены после нажатия «Применить»</value>
+  </data>
+  <data name="Preset_Report_UwpAppsNotInstalled" xml:space="preserve">
+    <value>Ни одно из этих приложений не установлено</value>
+  </data>
+  <data name="Panel_ApplyCustomizations_Apply.Text" xml:space="preserve">
+    <value>Применить изменения?</value>
+  </data>
+  <data name="Button_Cancel.Content" xml:space="preserve">
+    <value>Отменить</value>
+  </data>
+  <data name="Button_Apply.Content" xml:space="preserve">
+    <value>Применить</value>
+  </data>
+  <data name="Panel_RestorePointQuestion.Text" xml:space="preserve">
+    <value>Создать точку восстановления перед применением?</value>
+  </data>
+  <data name="Panel_Status_CreatingRestorePoint" xml:space="preserve">
+    <value>Создание точки восстановления</value>
+  </data>
+  <data name="Panel_Status_RestartingToRestore" xml:space="preserve">
+    <value>Windows перезагружается для восстановления системы</value>
+  </data>
+  <data name="Panel_RestorePointFailure.Message" xml:space="preserve">
+    <value>Не удалось создать точку восстановления, поэтому параметры не применены. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="Panel_Status_ApplyingOne" xml:space="preserve">
+    <value>Применение: {0}</value>
+  </data>
+  <data name="Panel_Status_Applying" xml:space="preserve">
+    <value>Применение {0} из {1}: {2}</value>
+  </data>
+  <data name="Panel_Install_Installing" xml:space="preserve">
+    <value>Установка {0}</value>
+  </data>
+  <data name="Panel_Install_Updating" xml:space="preserve">
+    <value>Обновление {0}</value>
+  </data>
+  <data name="Panel_Install_Uninstalling" xml:space="preserve">
+    <value>Удаление {0}</value>
+  </data>
+  <data name="Panel_Install_Restoring" xml:space="preserve">
+    <value>Восстановление {0}</value>
+  </data>
+  <data name="Panel_Status_Uninstalling" xml:space="preserve">
+    <value>Удаление {0} из {1}: {2}</value>
+  </data>
+  <data name="Panel_Step_GettingDownloadLink" xml:space="preserve">
+    <value>получение ссылки для скачивания</value>
+  </data>
+  <data name="Panel_Step_Downloading" xml:space="preserve">
+    <value>скачивание</value>
+  </data>
+  <data name="Panel_Step_DownloadingPercent" xml:space="preserve">
+    <value>скачивание, {0}%</value>
+  </data>
+  <data name="Panel_Step_Installing" xml:space="preserve">
+    <value>запуск установщика</value>
+  </data>
+  <data name="Panel_Step_Uninstalling" xml:space="preserve">
+    <value>запуск программы удаления</value>
+  </data>
+  <data name="Panel_Step_Extracting" xml:space="preserve">
+    <value>распаковка архива</value>
+  </data>
+  <data name="Panel_Step_RestartingExplorer" xml:space="preserve">
+    <value>перезапуск проводника</value>
+  </data>
+  <data name="Panel_Step_RemovingFiles" xml:space="preserve">
+    <value>удаление оставшихся файлов</value>
+  </data>
+  <data name="Panel_Step_WindowsFeature" xml:space="preserve">
+    <value>изменение компонента Windows, это может занять несколько минут</value>
+  </data>
+  <data name="Panel_Step_ExportingAssociations" xml:space="preserve">
+    <value>экспорт приложений по умолчанию</value>
+  </data>
+  <data name="Panel_Step_ImportingAssociation" xml:space="preserve">
+    <value>приложение по умолчанию {0} из {1}</value>
+  </data>
+  <data name="Button_CancelDownload.Content" xml:space="preserve">
+    <value>Отменить скачивание</value>
+  </data>
+  <data name="Panel_Status_UpdatingPolicies" xml:space="preserve">
+    <value>Обновление политик</value>
+  </data>
+  <data name="Panel_Status_RestartingExplorer" xml:space="preserve">
+    <value>Перезапуск проводника</value>
+  </data>
+  <data name="Panel_RestartReminder.Message" xml:space="preserve">
+    <value>Обязательно перезагрузите ваш ПК.</value>
+  </data>
+  <data name="Dialog_Applying_Title" xml:space="preserve">
+    <value>Применение параметров: {0} из {1}</value>
+  </data>
+  <data name="Setting_TurnedOn" xml:space="preserve">
+    <value>Вкл.</value>
+  </data>
+  <data name="Setting_TurnedOff" xml:space="preserve">
+    <value>Откл.</value>
+  </data>
+  <data name="Dialog_Applied_Title" xml:space="preserve">
+    <value>Применено параметров: {0} из {1}</value>
+  </data>
+  <data name="Dialog_Applied_NoRestart" xml:space="preserve">
+    <value>Перезагрузка не требуется.</value>
+  </data>
+  <data name="Dialog_Applied_Close" xml:space="preserve">
+    <value>ОК</value>
+  </data>
+  <data name="Panel_ShadowStorageNotice" xml:space="preserve">
+    <value>Теневые копии (включая точки восстановления) на системном диске занимают {0} ГБ.</value>
+  </data>
+  <data name="Button_OpenSystemProtection.Content" xml:space="preserve">
+    <value>Открыть защиту системы</value>
+  </data>
+  <data name="UIModel_Exception_InstallFailed" xml:space="preserve">
+    <value>Не удалось выполнить операцию. Проверьте соединение с интернетом и повторите попытку.</value>
+  </data>
+  <data name="UIModel_Exception_LocationServicesDisabled" xml:space="preserve">
+    <value>Командам сетевой оболочки требуется разрешение на определение местоположения для доступа к сведениям о беспроводной сети. Включите службы определения местоположения на странице "Расположение" в параметрах конфиденциальности и защиты.</value>
+  </data>
+  <data name="UIModel_Action_OpenLocationSettings" xml:space="preserve">
+    <value>Открыть параметры расположения</value>
+  </data>
+  <data name="UIModel_Exception_DownloadCanceled" xml:space="preserve">
+    <value>Скачивание отменено.</value>
+  </data>
+  <data name="UIModel_Notice_SetByAnotherSetting" xml:space="preserve">
+    <value>Значение задает выбранный вами параметр "{0}". Отмените его выбор, чтобы изменить этот параметр.</value>
+  </data>
+  <data name="UIModel_Exception_ActiveNetworkAdapterNotFound" xml:space="preserve">
+    <value>Не удалось определить используемый сетевой адаптер: активное сетевое подключение не найдено. Подключитесь к сети.</value>
+  </data>
+  <data name="UIModel_Exception_DnsServerNotResponding" xml:space="preserve">
+    <value>Сервер DNS-over-HTTPS "{0}" не отвечает. Восстановлены DNS-серверы по умолчанию.</value>
+  </data>
+  <data name="Panel_ProPage.Title" xml:space="preserve">
+    <value>SophiApp Pro</value>
+  </data>
+  <data name="Panel_ProPage.Message" xml:space="preserve">
+    <value>Параметры этой страницы входят в редакцию Pro. Здесь их можно посмотреть, а чтобы изменить, нужна лицензия. Любой из них можно бесплатно вернуть к значению Windows по умолчанию.</value>
+  </data>
+  <data name="Button_AboutPro.Content" xml:space="preserve">
+    <value>Что дает Pro</value>
+  </data>
+  <data name="Button_BuyPro.Content" xml:space="preserve">
+    <value>Купить Pro</value>
+  </data>
+  <data name="Button_EnterLicenseKey.Content" xml:space="preserve">
+    <value>Ввести ключ лицензии</value>
+  </data>
+  <data name="Button_ReleaseLicense.Content" xml:space="preserve">
+    <value>Убрать с этого ПК</value>
+  </data>
+  <data name="SettingsPage_License.Header" xml:space="preserve">
+    <value>Лицензия</value>
+  </data>
+  <data name="SettingsPage_ReleaseLicense.Header" xml:space="preserve">
+    <value>Использовать лицензию на другом ПК</value>
+  </data>
+  <data name="SettingsPage_ReleaseLicense.Description" xml:space="preserve">
+    <value>Лицензия уходит с этого ПК, и ее ключ можно активировать на другом.</value>
+  </data>
+  <data name="License_Edition_Free" xml:space="preserve">
+    <value>Бесплатная редакция</value>
+  </data>
+  <data name="License_Edition_Pro" xml:space="preserve">
+    <value>Редакция Pro</value>
+  </data>
+  <data name="License_Details_Free" xml:space="preserve">
+    <value>Страницы «Система», «UWP | Игры» и «Планировщик заданий», пресеты и запуск из командной строки входят в редакцию Pro.</value>
+  </data>
+  <data name="License_Details_Pro" xml:space="preserve">
+    <value>Обновления до {0}. Версии, выпущенные до этого дня, остаются в редакции Pro навсегда.</value>
+  </data>
+  <data name="License_Details_Expired" xml:space="preserve">
+    <value>Лицензия действует для версий, выпущенных до {0}, а эта версия новее, поэтому она работает как бесплатная. Используйте версию, на которую действует лицензия, или купите еще год обновлений.</value>
+  </data>
+  <data name="License_Details_Owner" xml:space="preserve">
+    <value>Владелец: {0}.</value>
+  </data>
+  <data name="License_Details_OtherDevice" xml:space="preserve">
+    <value>Файл лицензии на этом ПК выдан для другого ПК. Введите ключ заново или восстановите покупку.</value>
+  </data>
+  <data name="License_Details_Damaged" xml:space="preserve">
+    <value>Файл лицензии на этом ПК не читается. Введите ключ заново или восстановите покупку.</value>
+  </data>
+  <data name="License_Outcome_Done" xml:space="preserve">
+    <value>Готово.</value>
+  </data>
+  <data name="License_Outcome_WrongKey" xml:space="preserve">
+    <value>Такого ключа нет. Проверьте, что он введен так же, как в письме после покупки.</value>
+  </data>
+  <data name="License_Outcome_DeviceLimit" xml:space="preserve">
+    <value>Ключ уже используется на стольких ПК, на сколько куплена лицензия. Уберите лицензию с одного из них в настройках программы или напишите в поддержку.</value>
+  </data>
+  <data name="License_Outcome_Revoked" xml:space="preserve">
+    <value>Эта лицензия больше не действует: покупка была возвращена или оспорена.</value>
+  </data>
+  <data name="License_Outcome_NotFound" xml:space="preserve">
+    <value>На этом ПК лицензия раньше не активировалась. Введите ключ из письма, полученного после покупки.</value>
+  </data>
+  <data name="License_Outcome_NoConnection" xml:space="preserve">
+    <value>Сервер лицензий не ответил. Проверьте подключение к Интернету и повторите попытку.</value>
+  </data>
+  <data name="License_Outcome_ServerError" xml:space="preserve">
+    <value>Сервер лицензий дал ответ, который программа не понимает. Повторите попытку позже или обновите программу.</value>
+  </data>
+  <data name="License_Outcome_NotSaved" xml:space="preserve">
+    <value>Не удалось записать файл лицензии в папку программы. Перенесите программу в папку, куда разрешена запись.</value>
+  </data>
+  <data name="License_Outcome_NotAvailable" xml:space="preserve">
+    <value>В этой сборке программы активировать лицензию пока нельзя.</value>
+  </data>
+  <data name="License_Notice_Activated" xml:space="preserve">
+    <value>Редакция Pro активирована. Спасибо за покупку! Лицензия лежит в файле License.json рядом с программой: новые версии программы кладите в эту же папку.</value>
+  </data>
+  <data name="License_Notice_Released" xml:space="preserve">
+    <value>Лицензия убрана с этого ПК. Ее ключ можно активировать на другом.</value>
+  </data>
+  <data name="License_Notice_Revoked" xml:space="preserve">
+    <value>Лицензия этого ПК больше не действует: покупка была возвращена или оспорена. Программа работает как бесплатная.</value>
+  </data>
+  <data name="License_Notice_PlaceFreed" xml:space="preserve">
+    <value>Лицензия на этом ПК больше не активирована: ее место освобождено. Программа работает как бесплатная. Чтобы вернуть Pro, введите ключ лицензии снова.</value>
+  </data>
+  <data name="License_Notice_PresetsNeedPro" xml:space="preserve">
+    <value>Ничего не применено: пресеты входят в редакцию Pro. В бесплатной редакции работает только пресет Default, который возвращает параметры к значениям Windows по умолчанию.</value>
+  </data>
+  <data name="License_Upgrade_Title" xml:space="preserve">
+    <value>Это входит в SophiApp Pro</value>
+  </data>
+  <data name="License_Upgrade_Settings" xml:space="preserve">
+    <value>Этот параметр находится на странице редакции Pro, поэтому выбор не сохранен.</value>
+  </data>
+  <data name="License_Upgrade_Presets" xml:space="preserve">
+    <value>Пресеты входят в редакцию Pro: готовые, свои из файла и сохранение текущих параметров в файл.</value>
+  </data>
+  <data name="License_Upgrade_Has" xml:space="preserve">
+    <value>В редакции Pro есть страницы «Система», «UWP | Игры» и «Планировщик заданий», пресеты и применение пресетов из командной строки.</value>
+  </data>
+  <data name="License_Upgrade_Terms" xml:space="preserve">
+    <value>Одна покупка, без подписки. Одна лицензия — один ПК; для нескольких ПК покупают несколько лицензий и получают один ключ на все. В лицензию входит год обновлений, и каждая версия, выпущенная за этот год, остается в редакции Pro навсегда.</value>
+  </data>
+  <data name="License_Upgrade_Reset" xml:space="preserve">
+    <value>В бесплатной редакции эти параметры всегда можно вернуть к значениям Windows по умолчанию: по одному на их страницах или все сразу в настройках программы.</value>
+  </data>
+  <data name="License_Upgrade_Later" xml:space="preserve">
+    <value>Не сейчас</value>
+  </data>
+  <data name="License_Key_Title.Text" xml:space="preserve">
+    <value>Ключ лицензии</value>
+  </data>
+  <data name="License_Key_Text.Text" xml:space="preserve">
+    <value>Введите ключ из письма, полученного после покупки.</value>
+  </data>
+  <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
+    <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
+  </data>
+  <data name="License_Key_Box.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ключ лицензии</value>
+  </data>
+  <data name="License_Key_Sent.Text" xml:space="preserve">
+    <value>Чтобы активировать лицензию, программа отправляет на сервер лицензий ключ, свою версию и код этого ПК. Код — это хеш номеров оборудования: восстановить их по нему нельзя. Больше ничего не отправляется.</value>
+  </data>
+  <data name="License_Key_Restore.Content" xml:space="preserve">
+    <value>На этом ПК уже была лицензия: восстановить без ключа</value>
+  </data>
+  <data name="License_Key_Activate" xml:space="preserve">
+    <value>Активировать</value>
+  </data>
+  <data name="Dialog_ReleaseLicense_Title" xml:space="preserve">
+    <value>Убрать лицензию с этого ПК?</value>
+  </data>
+  <data name="Dialog_ReleaseLicense_Text" xml:space="preserve">
+    <value>Здесь программа будет работать как бесплатная. Ключ остается вашим: его можно активировать на другом ПК или снова на этом.</value>
+  </data>
+  <data name="CommandLine_ProRequired" xml:space="preserve">
+    <value>Пресеты входят в редакцию Pro, а на этом ПК нет лицензии для этой версии. Ничего не применено. Активируйте лицензию в настройках программы или аргументом -LicenseKey. Пресет Default, который возвращает параметры к значениям Windows по умолчанию, работает без лицензии.</value>
+  </data>
+  <data name="CommandLine_PresetPro" xml:space="preserve">
+    <value>Для пресетов нужна редакция Pro; без лицензии применяется только пресет Default, а для любого другого код выхода равен {0}.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionFound_Licensed" xml:space="preserve">
+    <value>Ваша лицензия действует и для новой версии: на этом ПК она тоже будет работать в редакции Pro.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionNotCovered_1" xml:space="preserve">
+    <value>Она выпущена {0}, а обновления по вашей лицензии закончились {1}: с этой лицензией новая версия работает как бесплатная.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionNotCovered_NoDate" xml:space="preserve">
+    <value>Обновления по вашей лицензии закончились {0}. Если новая версия выпущена позже, с этой лицензией она работает как бесплатная.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionNotCovered_2.Text" xml:space="preserve">
+    <value>Версия, которая у вас сейчас, остается в редакции Pro навсегда. Нажмите «Остаться на этой версии», чтобы продолжить работу в ней. Чтобы новая версия тоже работала в редакции Pro, купите еще год обновлений и введите новый ключ в настройках программы: в этой версии или в новой.</value>
+  </data>
+  <data name="OsRequirements_NewAppVersionKept" xml:space="preserve">
+    <value>Доступна SophiApp for Windows {0}. Ваша лицензия на нее не действует, поэтому вы остаетесь на этой версии. Еще год обновлений можно купить в настройках программы.</value>
+  </data>
+  <data name="OsRequirements_LicenseIsKept" xml:space="preserve">
+    <value>С вашей лицензией Pro ничего не случилось: она остается за этим ПК. Когда программа снова запустится, редакция Pro заработает как прежде. После переустановки Windows лицензия восстанавливается без ключа в настройках программы.</value>
+  </data>
+  <data name="Button_StayWithVersion.Content" xml:space="preserve">
+    <value>Остаться на этой версии</value>
+  </data>
+  <data name="Button_BuyUpdates.Content" xml:space="preserve">
+    <value>Купить год обновлений</value>
+  </data>
+  <data name="SettingsPage_RenewLicense.Header" xml:space="preserve">
+    <value>Еще год обновлений</value>
+  </data>
+  <data name="License_Updates_Usual" xml:space="preserve">
+    <value>Еще год обновлений покупается для этой лицензии: ключ остается прежним, цена указана за все ПК лицензии. Версии, которые у вас уже есть, остаются в редакции Pro и без него.</value>
+  </data>
+  <data name="License_Updates_NewVersion" xml:space="preserve">
+    <value>Доступна SophiApp for Windows {0}, но она выпущена после окончания ваших обновлений. Эта версия остается в редакции Pro; для новой нужен еще год обновлений.</value>
+  </data>
+  <data name="License_Upgrade_Checks" xml:space="preserve">
+    <value>Обе редакции при запуске проверяют Windows одинаково, и лицензия эти проверки не отключает. Ключ занимает ПК только после того, как программа на нем запустилась, поэтому сначала запустите бесплатную редакцию на каждом ПК, для которого покупаете лицензию. Если Windows позже будет повреждена, программа не запустится, пока Windows не исправят, а лицензия останется за этим ПК.</value>
+  </data>
+  <data name="CommandLine_LicenseKeyPlaceholder" xml:space="preserve">
+    <value>ключ</value>
+  </data>
+  <data name="CommandLine_LicenseKey" xml:space="preserve">
+    <value>Активирует лицензию на этом ПК ключом из письма о покупке. Один ключ работает на стольких ПК, на сколько куплена лицензия, и каждый ПК занимает одно место.</value>
+  </data>
+  <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
+    <value>Ключ используется после того, как пройдены проверки при запуске: ПК, на котором программа не запускается, места не занимает. Пресеты той же командной строки применяются после этого.</value>
+  </data>
+  <data name="CommandLine_LicenseKeyClose" xml:space="preserve">
+    <value>С {0} и без пресетов программа закрывается, как только ключ обработан. Код завершения 0 — лицензия активирована, {1} — нет; причина записана в журнале.</value>
+  </data>
+  <data name="License_Upgrade_EnterKey" xml:space="preserve">
+    <value>Ввести ключ</value>
+  </data>
+  <data name="License_Notice_NotForThisVersion" xml:space="preserve">
+    <value>Лицензия активирована, но эта версия программы вышла после окончания ее обновлений, поэтому здесь программа работает как бесплатная. Используйте версию, на которую действует лицензия, или купите еще год обновлений.</value>
+  </data>
+  <data name="License_Updates_Expired" xml:space="preserve">
+    <value>Еще год обновлений покупается для этой лицензии, ключ остается прежним. Год считается со дня оплаты: эта версия и все, что выйдут за этот год, будут работать в редакции Pro.</value>
+  </data>
+  <data name="Welcome_Term_Agreements.Text" xml:space="preserve">
+    <value>Я прочитал и принимаю лицензионное соглашение и политику конфиденциальности.</value>
+  </data>
+  <data name="Welcome_ReadEula.Content" xml:space="preserve">
+    <value>Прочитать соглашение</value>
+  </data>
+  <data name="Button_Close.Content" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="SettingsPage_Legal.Header" xml:space="preserve">
+    <value>Правовая информация</value>
+  </data>
+  <data name="Button_LegalEula.Content" xml:space="preserve">
+    <value>Лицензионное соглашение</value>
+  </data>
+  <data name="Button_LegalPrivacy.Content" xml:space="preserve">
+    <value>Политика конфиденциальности</value>
+  </data>
+  <data name="Button_LegalRefund.Content" xml:space="preserve">
+    <value>Условия возврата</value>
+  </data>
+  <data name="Button_LegalThirdParty.Content" xml:space="preserve">
+    <value>Лицензии сторонних компонентов</value>
+  </data>
+  <data name="Button_OlderVersions.Content" xml:space="preserve">
+    <value>Прошлые версии</value>
+  </data>
+  <data name="Button_ManageDevices.Content" xml:space="preserve">
+    <value>Личный кабинет</value>
+  </data>
+  <data name="License_Upgrade_Legal" xml:space="preserve">
+    <value>Условия покупки:</value>
+  </data>
+  <data name="License_Upgrade_Price" xml:space="preserve">
+    <value>Цена: {0}. Сумму с налогом для вашей страны показывает страница оплаты.</value>
+  </data>
+  <data name="License_Shop_NotAvailable" xml:space="preserve">
+    <value>В этой сборке программы купить лицензию пока нельзя.</value>
+  </data>
+  <data name="License_Renewal_Opened" xml:space="preserve">
+    <value>Страница оплаты открыта в браузере. После оплаты программа сама получит новый срок обновлений в течение нескольких минут. Если этого не произошло, перезапустите программу.</value>
+  </data>
+  <data name="License_Notice_Renewed" xml:space="preserve">
+    <value>Обновления лицензии оплачены до {0}. Спасибо!</value>
+  </data>
+  <data name="DiagnosticTask_MareBackup" xml:space="preserve">
+    <value>Собирает данные приложений Win32 для резервного копирования приложений.</value>
+  </data>
+  <data name="DiagnosticTask_MicrosoftCompatibilityAppraiser" xml:space="preserve">
+    <value>Собирает телеметрию программ, если вы участвуете в программе улучшения качества ПО Майкрософт.</value>
+  </data>
+  <data name="DiagnosticTask_MicrosoftCompatibilityAppraiserExp" xml:space="preserve">
+    <value>Собирает телеметрию программ, если вы участвуете в программе улучшения качества ПО Майкрософт.</value>
+  </data>
+  <data name="DiagnosticTask_StartupAppTask" xml:space="preserve">
+    <value>Проверяет автозагрузку и уведомляет, если записей в ней слишком много.</value>
+  </data>
+  <data name="DiagnosticTask_Proxy" xml:space="preserve">
+    <value>Собирает и отправляет данные проверки диска при загрузке (autochk), если вы участвуете в программе улучшения качества ПО Майкрософт.</value>
+  </data>
+  <data name="DiagnosticTask_Consolidator" xml:space="preserve">
+    <value>Собирает и отправляет в Майкрософт данные об использовании Windows, если вы участвуете в программе улучшения качества ПО Windows.</value>
+  </data>
+  <data name="DiagnosticTask_UsbCeip" xml:space="preserve">
+    <value>Собирает статистику использования USB и сведения о компьютере и отправляет их в Майкрософт, если вы участвуете в программе улучшения качества ПО Windows.</value>
+  </data>
+  <data name="DiagnosticTask_MicrosoftWindowsDiskDiagnosticDataCollector" xml:space="preserve">
+    <value>Отправляет в Майкрософт общие сведения о дисках и системе, если вы участвуете в программе улучшения качества ПО.</value>
+  </data>
+  <data name="DiagnosticTask_MapsToastTask" xml:space="preserve">
+    <value>Показывает уведомления, связанные с картами.</value>
+  </data>
+  <data name="DiagnosticTask_MapsUpdateTask" xml:space="preserve">
+    <value>Проверяет обновления карт, загруженных для автономного использования. Если отключить задание, Windows не будет сообщать об обновленных картах.</value>
+  </data>
+  <data name="PowerPlan_Balanced" xml:space="preserve">
+    <value>Сбалансированная</value>
+  </data>
+  <data name="PowerPlan_HighPerformance" xml:space="preserve">
+    <value>Высокая производительность</value>
+  </data>
+  <data name="PowerPlan_PowerSaver" xml:space="preserve">
+    <value>Экономия энергии</value>
+  </data>
+  <data name="PowerPlan_UltimatePerformance" xml:space="preserve">
+    <value>Максимальная производительность</value>
+  </data>
+</root>

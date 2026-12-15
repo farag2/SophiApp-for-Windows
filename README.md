@@ -19,14 +19,6 @@ Made with <img src="./img/heart.svg" height="17px"/> of Windows
 <kbd>
 	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
 		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Windows%2011.svg?logo=windows11&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/badge/Windows%2011.svg?logo=windows11&amp;variant=outline&amp;size=sm&amp;mode=light">
-		</picture>
-	</a>
-</kbd>
-<kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
-		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
@@ -132,7 +124,7 @@ Made with <img src="./img/heart.svg" height="17px"/> of Windows
   * [AdGuard DNS](https://adguard-dns.io/public-dns.html)
   * [OpenDNS](https://www.cisco.com/c/en/us/support/docs/security/umbrella/224705-configure-dns-over-https-doh-with.html)
 * Change the location of user folders: Desktop, Documents, Downloads, Music, Pictures, Videos
-* Install the free `Windows 11 Cursors Concept` cursors (light and dark) from [Jepri Creations](https://www.deviantart.com/jepricreations/art/Windows-11-Cursors-Concept-886489356)
+* Install the app's own cursors in the Windows 11 style (light and dark): 17 pointers, sharp at any display scale, kept inside the app
 * Set a default app for a file type without the `How do you want to open this file?` pop-up
 * Install a WSL Linux distribution
 * Create scheduled tasks with a [native toast notification](#screenshots)
@@ -186,20 +178,6 @@ Stay tuned: the price and the start of sales will be announced in [Sophia News](
 
 Download the app from the [release page](https://github.com/Sophia-Community/SophiApp/releases/latest). It is one portable file: no installation is needed.
 
-> [!NOTE]
-> `SophiApp` 1.x is deprecated and is no longer updated.
-
-## How to use
-
-* Run the app and confirm the User Account Control prompt
-* The app checks Windows first. If it detects a problem, it tells you what is wrong and how to fix it
-* On the first run, read and accept the license agreement and the privacy policy
-* Go through the pages and choose the settings. The app shows the current state of every setting, and nothing is changed yet
-* Select `Apply`. The app lists what will be changed and offers to create a restore point
-
-> [!WARNING]
-> The app does not start on Windows whose components are removed or broken, for example Microsoft Defender or the UWP components, and after the tweakers that are known to damage Windows. This is common for homebrew Windows images.
-
 ### Presets
 
 A preset chooses a ready-made list of settings on their pages. Nothing is applied until you select `Apply`.
@@ -252,10 +230,10 @@ Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be 
 [Windows-11]: https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
 [Windows-11-LTSC-2024]: https://support.microsoft.com/servicing/os/windows-11/2024/09/windows-11-version-24h2-update-history
 
-|               Version               |             Build             |       Edition       |
-|:------------------------------------|:-----------------------------:|:-------------------:|
-| Windows 11 x64                      | [Latest stable][Windows-11]   | Home/Pro/Enterprise |
-| Windows 11 Enterprise LTSC 2024 x64 | [Latest stable][Windows-11-LTSC-2024] | Enterprise  |
+|               Version           |             Build                     |       Edition       |
+|:--------------------------------|:-------------------------------------:|:-------------------:|
+| Windows 11                      | [Latest stable][Windows-11]           | Home/Pro/Enterprise |
+| Windows 11 Enterprise LTSC 2024 | [Latest stable][Windows-11-LTSC-2024] | Enterprise          |
 
 * The minimal supported builds are listed in [Windows_Builds.json](Windows_Builds.json): the app asks you to update Windows if your build is older
 * An administrator account
@@ -301,7 +279,7 @@ Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be 
 * When you activate a Pro license, the app sends the license key and the device identifier to our license server. The identifier is a hash of hardware numbers; the numbers themselves cannot be restored from it
 * The app keeps its settings, its log, and a Pro license (the `License.json` file) in its own folder, and nothing outside it
 * The app needs the Internet to check for a new version and to download the components you choose yourself. The sites it connects to:
-  * <https://raw.githubusercontent.com> and <https://github.com>: the latest version of the app, the supported Windows builds, the list of WSL distributions, the cursors
+  * <https://raw.githubusercontent.com> and <https://github.com>: the latest version of the app, the supported Windows builds, the list of WSL distributions
   * <https://aka.ms> and <https://builds.dotnet.microsoft.com>: Microsoft Visual C++ Redistributable Packages and .NET Desktop Runtime
   * <https://g.live.com>: the OneDrive installer
   * the license server of Team Sophia: only when you activate, restore, or have a Pro license
@@ -341,5 +319,3 @@ If you have found a mistake in a translation, [tell us](https://github.com/Sophi
 ## Acknowledgements
 
 * UI/UX: [Vladimir Nameless](https://www.linkedin.com/in/vladimir-nameless-132745a1)
-* Logo: [Natalia](https://www.linkedin.com/in/наталия-гуменюк-ba4a04161)
-* Cursors: [Jepri Creations](https://www.deviantart.com/jepricreations/art/Windows-11-Cursors-Concept-886489356)

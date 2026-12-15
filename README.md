@@ -6,8 +6,6 @@
 
 # SophiApp for Windows
 
-The next chapter of [Sophia Script for Windows](https://github.com/farag2/Sophia-Script-for-Windows): an app for fine-tuning Windows 11
-
 Made with <img src="./img/heart.svg" height="17px"/> of Windows
 
 <kbd>

@@ -11,12 +11,12 @@ body:
     attributes:
       label: SophiApp for Windows Version
       description: Which version of SophiApp for Windows are you using? The version number can be found in the Settings
-      placeholder: e.g. 1.0.0.45
+      placeholder: e.g. 2.0.0.0
   - type: input
     attributes:
       label: Windows Version
       description: Which version of Windows are you using? Press <kbd>Win</kbd> + <kbd>Pause/Break</kbd> to open the page to copy from.
-      placeholder: e.g. Windows 11 21H2 22000.527
+      placeholder: e.g. Windows 11 25H2 26200.7462
     validations:
       required: true
   - type: textarea

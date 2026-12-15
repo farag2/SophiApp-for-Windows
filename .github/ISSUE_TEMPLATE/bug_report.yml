@@ -12,13 +12,13 @@ body:
       options:
       - label: Verify that this is not a Windows issue;
         required: true
-      - label: Refer to the [System requirements](https://github.com/Sophia-Community/SophiApp/blob/master/README.md#system-requirements);
+      - label: Refer to the [System requirements](https://github.com/Sophia-Community/SophiApp/blob/main/README.md#system-requirements);
         required: true
       - label: I do not use a homebrew Windows image;
         required: true
       - label: I did not tweak Windows before that could cause system instability;
         required: true
-      - label: Attach a created log. You may find it in the `Logs` folder.
+      - label: Attach a created log. You may find it in the `Log` folder beside the app.
         required: true
   - type: textarea
     attributes:
@@ -51,7 +51,7 @@ body:
     attributes:
       label: Windows Version
       description: Which version of Windows are you using? Press <kbd>Win</kbd> + <kbd>Pause/Break</kbd> to open the page to copy from.
-      placeholder: e.g. Windows 11 21H2 22000.527
+      placeholder: e.g. Windows 11 25H2 26200.7462
     validations:
       required: true
   - type: input
@@ -59,16 +59,16 @@ body:
     attributes:
       label: SophiApp for Windows version
       description: Which version of SophiApp for Windows are you using?
-      placeholder: e.g. 1.0.0.45
+      placeholder: e.g. 2.0.0.0
     validations:
       required: true
   - type: dropdown
     attributes:
-      label: SophiApp for Windows release type
+      label: SophiApp for Windows edition
       description: You can find this information in Settings
       options:
-        - SophiApp for Windows
-        - SophiApp for Windows Beta
+        - Free
+        - Pro
     validations:
       required: true
   - type: textarea
@@ -93,7 +93,7 @@ body:
            Id      = "1000"
         }
 
-        Get-WinEvent -FilterHashtable $HashTable | Where-Object -FilterScript {($_.Level -eq "2") -and ($_.Message -match "SophiApp.exe")} | Select-Object -First 1 | Format-List -Property *
+        Get-WinEvent -FilterHashtable $HashTable | Where-Object -FilterScript {($_.Level -eq "2") -and ($_.Message -match "SophiApp2.exe")} | Select-Object -First 1 | Format-List -Property *
 
 
         $HashTable = @{
@@ -101,6 +101,6 @@ body:
            Id      = "1026"
         }
 
-        Get-WinEvent -FilterHashtable $HashTable | Where-Object -FilterScript {($_.Level -eq "2") -and ($_.Message -match "SophiApp.exe")} | Select-Object -First 1 | Format-List -Property *
+        Get-WinEvent -FilterHashtable $HashTable | Where-Object -FilterScript {($_.Level -eq "2") -and ($_.Message -match "SophiApp2.exe")} | Select-Object -First 1 | Format-List -Property *
 
         ```

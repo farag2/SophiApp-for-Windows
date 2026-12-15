@@ -53,7 +53,7 @@ All efforts are directed towards the SophiApp 2.0 development. Read more: <https
 ## 1.0.88 — 01.12.2022
 
 * Updated the Scheduled tasks notification toasts UI;
-  * ![Image](https://github.com/Sophia-Community/SophiApp/raw/master/img/Toasts.png)
+  * ![Image](https://github.com/Sophia-Community/SophiApp/raw/main/img/Toasts.png)
   * Remove and re-create SophiApp scheduled tasks to get new toasts UI.
 * Json.NET bumped to 13.0.2;
 * Minor changes.

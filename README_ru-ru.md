@@ -27,8 +27,16 @@
 <kbd>
 	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
 		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Since%202021.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/badge/Since%202021.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+<kbd>
+	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Since%202019.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Since%202019.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
 	</a>
 </kbd>
@@ -40,6 +48,14 @@
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/Sophia-Community/SophiApp.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/github/downloads/Sophia-Community/SophiApp.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
+		</picture>
+	</a>
+</kbd>
+<kbd>
+	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
 	</a>
 </kbd>

@@ -19,14 +19,6 @@
 <kbd>
 	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
 		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Windows%2011.svg?logo=windows11&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/badge/Windows%2011.svg?logo=windows11&amp;variant=outline&amp;size=sm&amp;mode=light">
-		</picture>
-	</a>
-</kbd>
-<kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
-		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
@@ -132,7 +124,7 @@
   * [AdGuard DNS](https://adguard-dns.io/public-dns.html)
   * [OpenDNS](https://www.cisco.com/c/en/us/support/docs/security/umbrella/224705-configure-dns-over-https-doh-with.html)
 * Изменение расположения пользовательских папок: «Рабочий стол», «Документы», «Загрузки», «Музыка», «Изображения», «Видео»
-* Установка бесплатных курсоров `Windows 11 Cursors Concept` (светлых и темных) от [Jepri Creations](https://www.deviantart.com/jepricreations/art/Windows-11-Cursors-Concept-886489356)
+* Установка собственных курсоров программы в стиле Windows 11 (светлых и темных): 17 указателей, четких при любом масштабе экрана, встроены в программу
 * Назначение приложения по умолчанию для типа файлов без окна «Каким образом вы хотите открыть этот файл?»
 * Установка дистрибутива Linux для WSL
 * Создание заданий планировщика с [нативным всплывающим уведомлением](#снимки-экрана)
@@ -186,20 +178,6 @@
 
 Скачайте программу со [страницы выпусков](https://github.com/Sophia-Community/SophiApp/releases/latest). Это один портативный файл: установка не нужна.
 
-> [!NOTE]
-> `SophiApp` 1.x устарела и больше не обновляется.
-
-## Как использовать
-
-* Запустите программу и подтвердите запрос контроля учетных записей
-* Сначала программа проверяет Windows. Если она находит проблему, то сообщает, что не так и как это исправить
-* При первом запуске прочитайте и примите лицензионное соглашение и политику конфиденциальности
-* Пройдите по страницам и выберите параметры. Программа показывает текущее состояние каждого параметра, и пока ничего не меняется
-* Нажмите «Применить». Программа покажет, что будет изменено, и предложит создать точку восстановления
-
-> [!WARNING]
-> Программа не запускается в Windows, компоненты которой удалены или повреждены, например Microsoft Defender или компоненты UWP, а также после твикеров, которые известны тем, что повреждают Windows. Так часто бывает в самодельных сборках Windows.
-
 ### Пресеты
 
 Пресет выбирает готовый набор параметров на их страницах. Ничего не применяется, пока вы не нажмете «Применить».
@@ -252,15 +230,15 @@
 [Windows-11]: https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
 [Windows-11-LTSC-2024]: https://support.microsoft.com/servicing/os/windows-11/2024/09/windows-11-version-24h2-update-history
 
-|               Версия                |            Сборка             |       Редакция      |
-|:------------------------------------|:-----------------------------:|:-------------------:|
-| Windows 11 x64                      | [Последняя стабильная][Windows-11] | Home/Pro/Enterprise |
-| Windows 11 Enterprise LTSC 2024 x64 | [Последняя стабильная][Windows-11-LTSC-2024] | Enterprise |
+|               Версия            |            Сборка                            |       Редакция      |
+|:--------------------------------|:--------------------------------------------:|:-------------------:|
+| Windows 11                      | [Последняя стабильная][Windows-11]           | Home/Pro/Enterprise |
+| Windows 11 Enterprise LTSC 2024 | [Последняя стабильная][Windows-11-LTSC-2024] | Enterprise          |
 
 * Минимальные поддерживаемые сборки перечислены в [Windows_Builds.json](Windows_Builds.json): если ваша сборка старше, программа попросит обновить Windows
 * Учетная запись администратора
 
-## Снимки экрана
+## Скриншоты
 
 <table>
   <tr>
@@ -301,7 +279,7 @@
 * Когда вы активируете лицензию Pro, программа отправляет на наш сервер лицензий лицензионный ключ и идентификатор устройства. Идентификатор — это хеш номеров оборудования; восстановить по нему сами номера нельзя
 * Свои параметры, журнал и лицензию Pro (файл `License.json`) программа хранит в собственной папке и ничего не хранит вне ее
 * Интернет нужен программе, чтобы проверить наличие новой версии и скачать компоненты, которые вы выберете сами. Сайты, к которым она обращается:
-  * <https://raw.githubusercontent.com> и <https://github.com>: последняя версия программы, поддерживаемые сборки Windows, список дистрибутивов WSL, курсоры
+  * <https://raw.githubusercontent.com> и <https://github.com>: последняя версия программы, поддерживаемые сборки Windows, список дистрибутивов WSL
   * <https://aka.ms> и <https://builds.dotnet.microsoft.com>: Microsoft Visual C++ Redistributable Packages и .NET Desktop Runtime
   * <https://g.live.com>: установщик OneDrive
   * сервер лицензий Team Sophia: только когда вы активируете или восстанавливаете лицензию Pro либо она у вас есть
@@ -341,5 +319,3 @@
 ## Благодарности
 
 * UI/UX: [Vladimir Nameless](https://www.linkedin.com/in/vladimir-nameless-132745a1)
-* Логотип: [Наталия](https://www.linkedin.com/in/наталия-гуменюк-ba4a04161)
-* Курсоры: [Jepri Creations](https://www.deviantart.com/jepricreations/art/Windows-11-Cursors-Concept-886489356)

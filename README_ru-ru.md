@@ -9,15 +9,15 @@
 Сделано с <img src="./img/heart.svg" height="17px"/> к Windows
 
 <kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
 		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/Sophia-Community/SophiApp.svg?variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/github/release/Sophia-Community/SophiApp.svg?variant=outline&amp;size=sm&amp;mode=light">
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/farag2/SophiApp-for-Windows.svg?variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/github/release/farag2/SophiApp-for-Windows.svg?variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
 	</a>
 </kbd>
 <kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/badge/Human%20Coded.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
@@ -25,7 +25,7 @@
 	</a>
 </kbd>
 <kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Since%202019.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/badge/Since%202019.svg?logo=false&amp;variant=outline&amp;size=sm&amp;mode=light">
@@ -36,15 +36,15 @@
 <br>
 
 <kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases">
+	<a href="https://github.com/farag2/SophiApp-for-Windows/releases">
 		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/Sophia-Community/SophiApp.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/github/downloads/Sophia-Community/SophiApp.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
+			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/farag2/SophiApp-for-Windows.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
+			<img src="https://shieldcn.dev/github/downloads/farag2/SophiApp-for-Windows.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
 	</a>
 </kbd>
 <kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
@@ -83,7 +83,7 @@
 <br>
 
 <kbd>
-	<a href="https://github.com/Sophia-Community/SophiApp/releases/latest">
+	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Download.svg?logo=download&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/badge/Download.svg?logo=download&amp;variant=outline&amp;size=sm&amp;mode=light">
@@ -95,6 +95,11 @@
 <br>
 
 <img src="./img/Privacy.png" width='800' alt="SophiApp for Windows">
+
+<a href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/api/badge/repositories/7056" width="250" height="55"/></a><a
+href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/api/badge/trendshift/repositories/7056/daily?language=C%23" width="250" height="55"/></a><br><a
+href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/api/badge/trendshift/repositories/7056/weekly?language=C%23" width="250" height="55"/></a><a
+href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/api/badge/trendshift/repositories/7056/monthly?language=C%23" width="250" height="55"/></a>
 
 </div>
 
@@ -176,7 +181,7 @@
 
 ## Как скачать
 
-Скачайте программу со [страницы выпусков](https://github.com/Sophia-Community/SophiApp/releases/latest). Это один портативный файл: установка не нужна.
+Скачайте программу со [страницы выпусков](https://github.com/farag2/SophiApp-for-Windows/releases/latest). Это один портативный файл: установка не нужна.
 
 ### Пресеты
 
@@ -292,11 +297,11 @@
 
 1. Скопируйте [Strings/en-us/Resources.resw](Strings/en-us/Resources.resw) в новую папку с названием языка, например `Strings/pt-br`
 2. Переводите только текст между `<value>` и `</value>`. Имена записей (`name`) не меняйте, сохраняйте подстановки (`{0}`, `{1}`), разметку Markdown (`**жирный**`, `` `код` ``, `[текст](ссылка)`) и ссылки
-3. Пришлите файл запросом на слияние или приложите его к [обращению](https://github.com/Sophia-Community/SophiApp/issues)
+3. Пришлите файл запросом на слияние или приложите его к [обращению](https://github.com/farag2/SophiApp-for-Windows/issues)
 
 Новый язык добавляется со следующей версией программы. Присылая перевод, вы разрешаете Team Sophia использовать его в программе, включая редакцию Pro.
 
-Если вы нашли ошибку в переводе, [сообщите нам](https://github.com/Sophia-Community/SophiApp/issues).
+Если вы нашли ошибку в переводе, [сообщите нам](https://github.com/farag2/SophiApp-for-Windows/issues).
 
 ## Медиа
 
@@ -310,9 +315,9 @@
 * [Softpedia](https://www.softpedia.com/get/Tweak/System-Tweak/SophiApp.shtml)
 * [Deskmodder.de](https://www.deskmodder.de/blog/2022/04/08/sophiapp-1-0-0-50-als-finale-version-jetzt-auch-in-deutsch)
 * [Reddit](https://www.reddit.com/r/Windows11/comments/tzx74s/sophiapp_the_next_chapter_of_the_sophia_script/)
-* [My Digital Life](https://forums.mydigitallife.net/threads/win32-sophiapp-for-windows-10-windows-11-1-0-0-50-x64-2022.85225/)
-* [DTF](https://dtf.ru/flood/1325292-sophiapp-ili-kak-my-delali-opensors-programmu-dlya-nastroyki-windows-10-11)
-* [Habr](https://habr.com/post/683452/)
+* [My Digital Life](https://forums.mydigitallife.net/threads/win32-sophiapp-for-windows-10-windows-11-1-0-93-x64-2023.85225/)
+* [DTF](https://dtf.ru/flood/1325292-sophiapp-ili-kak-my-delali-opensors-programmu-dlya-nastroiki-windows-10-11)
+* [Habr](https://habr.com/ru/articles/683452/)
 
 </details>
 

@@ -736,7 +736,7 @@
     <value>Приложения показывают персонализированную рекламу с помощью вашего идентификатора рекламы, а Майкрософт использует диагностические данные для персонализированных советов, рекламы и рекомендаций.</value>
   </data>
   <data name="UIModel_LanguageListAccess_Title" xml:space="preserve">
-    <value>Позволять веб-сайтам предоставлять местную информацию за счет доступа к списку языков</value>
+    <value>Позволить веб-сайтам отображать локальный контент за счет доступа к моему списку языков</value>
   </data>
   <data name="UIModel_SettingsSuggestedContent_Title" xml:space="preserve">
     <value>Показывать рекомендуемое содержимое в приложении `Параметры`</value>
@@ -757,7 +757,7 @@
     <value>По умолчанию поиск в меню `Пуск` показывает также результаты из интернета, найденные через Bing, а главное в поиске — примечательные события дня, например праздники и годовщины, в поле поиска и на начальной странице поиска. Главное в поиске берется из поиска в интернете, поэтому они включаются и отключаются вместе.</value>
   </data>
   <data name="UIModel_WindowsWelcomeExperience_Title" xml:space="preserve">
-    <value>Показывать экран приветствия Windows после обновлений и иногда при входе, чтобы сообщить о новых функциях и предложениях</value>
+    <value>Показывать интерфейс приветствия Windows после обновлений и при входе в систему, чтобы показать новые и рекомендуемые возможности</value>
   </data>
   <data name="UIModel_WindowsWelcomeExperience_Description" xml:space="preserve">
     <value>Windows может открывать всплывающее окно с информацией о новых возможностях системы.</value>
@@ -784,7 +784,7 @@
     <value>Использовать флажки для выбора элементов в проводнике</value>
   </data>
   <data name="UIModel_HiddenItems_Title" xml:space="preserve">
-    <value>Отображать скрытые файлы, папки и диски</value>
+    <value>Показывать скрытые файлы, папки и диски</value>
   </data>
   <data name="UIModel_FileExtensions_Title" xml:space="preserve">
     <value>Отображать расширения имен файлов</value>
@@ -907,7 +907,7 @@
     <value>Показывать кнопку `Представление задач` на панели задач</value>
   </data>
   <data name="UIModel_SecondsInSystemClock_Title" xml:space="preserve">
-    <value>Показывать секунды на часах на панели задач</value>
+    <value>Показывать секунды на часах в области уведомлений</value>
   </data>
   <data name="UIModel_ShowClockInNotificationCenter_Title" xml:space="preserve">
     <value>Показывать время в центре уведомлений</value>
@@ -980,6 +980,24 @@
   </data>
   <data name="UIModel_StartAccountNotifications_Title" xml:space="preserve">
     <value>Отображать на начальном экране уведомления, касающиеся учетной записи Microsoft</value>
+  </data>
+  <data name="UIModel_StartMobileDevice_Title" xml:space="preserve">
+    <value>Показывать мобильное устройство на начальном экране</value>
+  </data>
+  <data name="UIModel_StartMobileDevice_Description" xml:space="preserve">
+    <value>Приложение «Связь с телефоном» показывает рядом с меню «Пуск» панель с зарядом, сообщениями и недавними фотографиями связанного телефона. Это тот же параметр, что и «Параметры» → «Персонализация» → «Пуск».</value>
+  </data>
+  <data name="AppName_PhoneLink" xml:space="preserve">
+    <value>Связь с телефоном</value>
+  </data>
+  <data name="AppName_Notepad" xml:space="preserve">
+    <value>Блокнот</value>
+  </data>
+  <data name="AppName_WindowsSandbox" xml:space="preserve">
+    <value>Песочница Windows</value>
+  </data>
+  <data name="AppName_WindowsTerminal" xml:space="preserve">
+    <value>Терминал Windows</value>
   </data>
   <data name="SettingsGroup_Appearance" xml:space="preserve">
     <value>Оформление и окна</value>
@@ -1165,13 +1183,13 @@
     <value>Домашняя редакция Windows не поддерживает функцию "{0}".</value>
   </data>
   <data name="UIModel_Recall_Title" xml:space="preserve">
-    <value>Windows Recall</value>
+    <value>Недавнее (Recall)</value>
   </data>
   <data name="UIModel_Recall_Description" xml:space="preserve">
-    <value>Recall делает снимки экрана и позволяет искать по ним с помощью ИИ. Работает только на компьютерах Copilot+ с ИИ-ускорителем (NPU). Кнопка `Удалить` убирает компонент Recall из Windows, `Восстановить` возвращает его; для восстановления может понадобиться соединение с интернетом.</value>
+    <value>Функция `Недавнее` (Recall) делает снимки экрана и позволяет искать по ним с помощью ИИ. Работает только на компьютерах Copilot+ с ИИ-ускорителем (NPU). Кнопка `Удалить` убирает компонент Recall из Windows, `Восстановить` возвращает его; для восстановления может понадобиться соединение с интернетом.</value>
   </data>
   <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
-    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), поэтому Recall на нем не работает. Удалить компонент при этом можно.</value>
+    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), поэтому функция "Недавнее" (Recall) на нем не работает. Удалить компонент при этом можно.</value>
   </data>
   <data name="UIModel_Exception_Recall_Missing" xml:space="preserve">
     <value>В этой версии Windows нет компонента Recall.</value>
@@ -1180,10 +1198,10 @@
     <value>ИИ-функции</value>
   </data>
   <data name="UIModel_ClickToDo_Title" xml:space="preserve">
-    <value>Включить Click to Do</value>
+    <value>Включить функцию `Действие щелчком` (Click to Do)</value>
   </data>
   <data name="UIModel_ClickToDo_Description" xml:space="preserve">
-    <value>Click to Do предлагает действия с тем, что на экране, например кратко пересказать текст или удалить фон изображения, по нажатию Win+Q или Win+щелчок. Нужен встроенный ИИ-ускоритель (NPU), поэтому функция работает только на компьютерах Copilot+.</value>
+    <value>Функция `Действие щелчком` предлагает действия с тем, что на экране, например кратко пересказать текст или удалить фон изображения, по нажатию Win+Q или Win+щелчок. Нужен встроенный ИИ-ускоритель (NPU), поэтому функция работает только на компьютерах Copilot+.</value>
   </data>
   <data name="UIModel_NotepadAI_Title" xml:space="preserve">
     <value>Включить Copilot в Блокноте</value>
@@ -1210,7 +1228,7 @@
     <value>Copilot на новой вкладке и в адресной строке, действия Copilot в браузере, Remix, Interactive Brief, ИИ-поиск по журналу, темы, созданные ИИ, встроенные ИИ-API для сайтов и локальная ИИ-модель. Политики, которые действуют только для рабочих учетных записей, не задаются. Когда функции отключены, Microsoft Edge показывает, что им управляет организация. Чтобы изменения вступили в силу, перезапустите Microsoft Edge.</value>
   </data>
   <data name="UIModel_Exception_NoAIAccelerator" xml:space="preserve">
-    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), который нужен для Click to Do.</value>
+    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), который нужен для функции "Действие щелчком" (Click to Do).</value>
   </data>
   <data name="SettingsGroup_Updates" xml:space="preserve">
     <value>Обновления Windows</value>
@@ -1516,7 +1534,7 @@
     <value>Приложение терминала, которое открывается, когда приложение командной строки запускается без существующего сеанса, например из меню `Пуск` или из диалогового окна `Выполнить`.</value>
   </data>
   <data name="UIModel_DefaultTerminalApp_Title_1" xml:space="preserve">
-    <value>Windows Терминал</value>
+    <value>Терминал Windows</value>
   </data>
   <data name="UIModel_DefaultTerminalApp_Title_2" xml:space="preserve">
     <value>Узел консоли Windows</value>
@@ -1801,7 +1819,7 @@
     <value>Когда вы открываете файл с неизвестным расширением, Windows предлагает найти приложение в Microsoft Store.</value>
   </data>
   <data name="UIModel_OpenWindowsTerminalAdminContext_Title" xml:space="preserve">
-    <value>Открывать Windows Терминал из контекстного меню от имени администратора по умолчанию</value>
+    <value>Открывать Терминал Windows из контекстного меню от имени администратора по умолчанию</value>
   </data>
   <data name="UIModel_Exception_OpenWindowsTerminalAdminContext_ConfigurationNotValid" xml:space="preserve">
     <value>Файл JSON "{0}" некорректен.</value>

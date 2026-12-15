@@ -757,13 +757,13 @@
     <value>By default, search in the Start menu also includes web results from Bing, and search highlights show notable moments of the day, such as holidays and anniversaries, in the search box and on the search home page. Search highlights come from the web search, so both are turned on and off together.</value>
   </data>
   <data name="UIModel_WindowsWelcomeExperience_Title" xml:space="preserve">
-    <value>Show Windows welcome experiences after updates and occasionally when signed in to highlight what's new and suggested</value>
+    <value>Show the Windows welcome experience after updates and when signed in to show what's new and suggested</value>
   </data>
   <data name="UIModel_WindowsWelcomeExperience_Description" xml:space="preserve">
     <value>Windows may open a pop-up window with information about what's new in the operating system.</value>
   </data>
   <data name="UIModel_WhatsNewInWindows_Title" xml:space="preserve">
-    <value>Show ways to get the most out of Windows and finish setting up this device</value>
+    <value>Suggest ways to get the most out of Windows and finish setting up this device</value>
   </data>
   <data name="UIModel_WhatsNewInWindows_Description" xml:space="preserve">
     <value>Windows may occasionally display the `Let's finish setting up your device` prompt that offers additional services you can set up.</value>
@@ -907,7 +907,7 @@
     <value>Show the Task view button on the taskbar</value>
   </data>
   <data name="UIModel_SecondsInSystemClock_Title" xml:space="preserve">
-    <value>Show seconds on the taskbar clock</value>
+    <value>Show seconds in system tray clock</value>
   </data>
   <data name="UIModel_ShowClockInNotificationCenter_Title" xml:space="preserve">
     <value>Show time in Notification Center</value>
@@ -980,6 +980,24 @@
   </data>
   <data name="UIModel_StartAccountNotifications_Title" xml:space="preserve">
     <value>Show Microsoft account-related notifications on Start</value>
+  </data>
+  <data name="UIModel_StartMobileDevice_Title" xml:space="preserve">
+    <value>Show mobile device on Start</value>
+  </data>
+  <data name="UIModel_StartMobileDevice_Description" xml:space="preserve">
+    <value>The Phone Link app shows a pane next to the Start menu with the battery level, messages and recent photos of the linked phone. The same option is "Settings" → "Personalization" → "Start".</value>
+  </data>
+  <data name="AppName_PhoneLink" xml:space="preserve">
+    <value>Phone Link</value>
+  </data>
+  <data name="AppName_Notepad" xml:space="preserve">
+    <value>Notepad</value>
+  </data>
+  <data name="AppName_WindowsSandbox" xml:space="preserve">
+    <value>Windows Sandbox</value>
+  </data>
+  <data name="AppName_WindowsTerminal" xml:space="preserve">
+    <value>Windows Terminal</value>
   </data>
   <data name="SettingsGroup_Appearance" xml:space="preserve">
     <value>Appearance and windows</value>
@@ -1519,7 +1537,7 @@
     <value>Windows Terminal</value>
   </data>
   <data name="UIModel_DefaultTerminalApp_Title_2" xml:space="preserve">
-    <value>Console Host</value>
+    <value>Windows Console Host</value>
   </data>
   <data name="UIModel_Exception_PackageNotInstalled" xml:space="preserve">
     <value>The "{0}" app is not installed.</value>

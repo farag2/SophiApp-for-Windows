@@ -53,7 +53,7 @@ All efforts are directed towards the SophiApp 2.0 development. Read more: <https
 ## 1.0.88 — 01.12.2022
 
 * Updated the Scheduled tasks notification toasts UI;
-  * ![Image](https://github.com/Sophia-Community/SophiApp/raw/main/img/Toasts.png)
+  * ![Image](https://github.com/farag2/SophiApp-for-Windows/raw/main/img/Toasts.png)
   * Remove and re-create SophiApp scheduled tasks to get new toasts UI.
 * Json.NET bumped to 13.0.2;
 * Minor changes.
@@ -80,7 +80,7 @@ All efforts are directed towards the SophiApp 2.0 development. Read more: <https
 
 ## 1.0.84 — 21.09.2022
 
-* Action config was totally [re-written](https://github.com/Sophia-Community/SophiApp/blob/master/.github/workflows/SophiApp.yml);
+* Action config was totally [re-written](https://github.com/farag2/SophiApp-for-Windows/blob/master/.github/workflows/SophiApp.yml);
   * Closes #128.
 * Fixed the HEVC codec function not working on the latest Windows 11 22H2 build;
 * Fixed bug in the function for changing the Start layouts on Windows 22H2 build;
@@ -117,7 +117,7 @@ All efforts are directed towards the SophiApp 2.0 development. Read more: <https
 
 * Minor changes;
 
-SophiApp.zip SHA256 hash ([the Compress Files step](https://github.com/Sophia-Community/SophiApp/runs/7919354110?check_suite_focus=true#step:9:16)): `E0AB6EA3C63DD73E03553A268812CC347B5A3BE09244430B7096D53157E4DDF5`
+SophiApp.zip SHA256 hash ([the Compress Files step](https://github.com/farag2/SophiApp-for-Windows/runs/7919354110?check_suite_focus=true#step:9:16)): `E0AB6EA3C63DD73E03553A268812CC347B5A3BE09244430B7096D53157E4DDF5`
 
 ## 1.0.77 — 04.08.2022
 
@@ -132,12 +132,12 @@ SophiApp.zip SHA256 hash ([the Compress Files step](https://github.com/Sophia-Co
 * Added Telegram link to the Settings page;
 * Removed now unnecessary zero in build, having moved to the `MAJOR.MINOR.PATCH` versioning;
 * Minor changes;
-* The main [page](https://github.com/Sophia-Community/SophiApp/blob/master/README.md) was translated into Italian 🇮🇹 , and русский 🇷🇺. 
+* The main [page](https://github.com/farag2/SophiApp-for-Windows/blob/master/README.md) was translated into Italian 🇮🇹 , and русский 🇷🇺. 
 
 ## 1.0.0.70 — 04.07.2022
 
 Diff from v1.0.0.62
-[1.0.0.62...1.0.0.70](https://github.com/Sophia-Community/SophiApp/compare/1.0.0.62...1.0.0.70)
+[1.0.0.62...1.0.0.70](https://github.com/farag2/SophiApp-for-Windows/compare/1.0.0.62...1.0.0.70)
 
 * Fixed bug when the app didn't launch without the internet connection;
 * Fixed bug when child elements left a blank space in the UI;
@@ -158,7 +158,7 @@ Diff from v1.0.0.62
 * Added startup condition if the "Print Spooler" service was removed from OS. If so, the app will block loading.
 * Feature to enable the `Windows 10 File Explorer` was removed;
 * Added `SearchHighlights` function to hide search highlights for Windows 10;
-* Добавлена страница с описанием на русском: <https://github.com/Sophia-Community/SophiApp/blob/master/README_ru-ru.md>
+* Добавлена страница с описанием на русском: <https://github.com/farag2/SophiApp-for-Windows/blob/master/README_ru-ru.md>
 * Updated translations;
 * Formally added Windows 10 22H2 support;
 * Code refactoring.
@@ -166,7 +166,7 @@ Diff from v1.0.0.62
 ## 1.0.0.60 — 18.05.2022
 
 Diff from v1.0.0.56
-[1.0.0.56...1.0.0.60](https://github.com/Sophia-Community/SophiApp/compare/1.0.0.56...1.0.0.60)
+[1.0.0.56...1.0.0.60](https://github.com/farag2/SophiApp-for-Windows/compare/1.0.0.56...1.0.0.60)
 
 * Fixed bug when app stuck while applying settings.
   * #48 closed. Thanks to Vladimir for providing us remote access to his PC.
@@ -182,7 +182,7 @@ Diff from v1.0.0.56
 ## 1.0.0.56 — 27.04.2022
 
 Diff from v1.0.0.53
-[1.0.0.53...1.0.0.56](https://github.com/Sophia-Community/SophiApp/compare/1.0.0.53...1.0.0.56)
+[1.0.0.53...1.0.0.56](https://github.com/farag2/SophiApp-for-Windows/compare/1.0.0.53...1.0.0.56)
 
 * Added Italian translation <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Italy.svg" height="11px"/> 
   * Thanks to @THEBOSSMAGNUS;
@@ -214,10 +214,10 @@ https://imgur.com/a/wCcs0Xi
 * UI render engine updated;
   * It is now possible to choose where to put the new ID in the JSON config without breaking the sequence of the IDs.
 * Startup checks updated;
-* Added Windows 11 & Windows 11 Insider Preview support (22509+). Closes [#40](https://github.com/Sophia-Community/SophiApp/issues/40);
+* Added Windows 11 & Windows 11 Insider Preview support (22509+). Closes [#40](https://github.com/farag2/SophiApp-for-Windows/issues/40);
 * UI/UX updated;
 * Updated and expanded localizations;
-* Added <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Flag_of_Germany.svg" height="11px"/> German and <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Ukraine.svg" height="11px"/> Ukrainian translations. Closes [#45](https://github.com/Sophia-Community/SophiApp/issues/45);
+* Added <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Flag_of_Germany.svg" height="11px"/> German and <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Ukraine.svg" height="11px"/> Ukrainian translations. Closes [#45](https://github.com/farag2/SophiApp-for-Windows/issues/45);
 * Updated functions' descriptions;
 * Huge code refactoring;
 * Many bugs fixed.
@@ -226,13 +226,13 @@ https://imgur.com/a/wCcs0Xi
 ## 1.0.0.13 beta 2 — 31.01.2022
 
 * Uploaded the most up-to-date screenshots that reflects the current state of development;
-  * [Screenshots](https://github.com/Sophia-Community/SophiApp#screenshots-helen)
+  * [Screenshots](https://github.com/farag2/SophiApp-for-Windows#screenshots-helen)
 * The `Security` category completed;
 * Added description to the `UWP applications` category;
   * Remind you that you may copy any header and description by right-clicking header.
 * Removed the frame from the app window;
 * Added the ability to search by functions headers and descriptions;
-  * [GIF](https://github.com/Sophia-Community/SophiApp#searching-feature)
+  * [GIF](https://github.com/farag2/SophiApp-for-Windows#searching-feature)
 * Fixed button animation on the warning page if SophiApp is running on unsupported Windows;
 * Added a new startup checking: you can't run multiple copies of SophiApp at the same time;
 * Added description in the `SophiApp.exe` file properties;

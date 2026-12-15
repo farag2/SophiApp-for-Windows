@@ -12,7 +12,7 @@ body:
       options:
       - label: Verify that this is not a Windows issue;
         required: true
-      - label: Refer to the [System requirements](https://github.com/Sophia-Community/SophiApp/blob/main/README.md#system-requirements);
+      - label: Refer to the [System requirements](https://github.com/farag2/SophiApp-for-Windows/blob/main/README.md#system-requirements);
         required: true
       - label: I do not use a homebrew Windows image;
         required: true

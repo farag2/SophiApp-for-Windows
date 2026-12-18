@@ -163,7 +163,7 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 
 |                                                              | Free | Pro |
 |:-------------------------------------------------------------|:----:|:---:|
-| `Privacy`, `Personalization`, `Security`, `Context menu` pages | ✔   | ✔   |
+| `Privacy`, `Personalization`, `Windows AI`, `Security`, `Context menu` pages | ✔ | ✔ |
 | Search, restore points                                       | ✔    | ✔   |
 | Returning any setting to the Windows default                 | ✔    | ✔   |
 | `System`, `UWP \| Gaming`, `Task Scheduler` pages             |      | ✔   |

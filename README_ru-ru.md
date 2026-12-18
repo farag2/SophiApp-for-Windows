@@ -2,7 +2,10 @@
 
 <div align="center">
 
-<img src="./img/SophiApp.svg" alt="SophiApp for Windows" width="350">
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="./img/SophiApp-dark.svg">
+	<img src="./img/SophiApp.svg" alt="SophiApp for Windows" width="350">
+</picture>
 
 # SophiApp for Windows
 
@@ -40,14 +43,6 @@
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/farag2/SophiApp-for-Windows.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/github/downloads/farag2/SophiApp-for-Windows.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
-		</picture>
-	</a>
-</kbd>
-<kbd>
-	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
 	</a>
 </kbd>
@@ -145,6 +140,7 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 ## Содержание
 
 * [Ключевые возможности](#ключевые-возможности)
+* [Проверка Windows](#проверка-windows)
 * [Редакции](#редакции)
 * [Как скачать](#как-скачать)
 * [Как использовать](#как-использовать)
@@ -159,11 +155,46 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 * [Благодарности](#благодарности)
 * [Список изменений](CHANGELOG.md)
 
+## Проверка Windows
+
+При каждом запуске `SophiApp for Windows` проверяет Windows, прежде чем что-то менять. Если что-то не так, программа скажет, что именно и как это исправить, а кое-что исправит сама:
+
+* **Legacy BIOS вместо UEFI.** Программа проверит, можно ли преобразовать системный диск из MBR в GPT, преобразует его и подскажет, что дальше сделать в настройках UEFI
+* **Устаревшая сборка Windows.** Если обновления не приходят или не устанавливаются, программа починит Центр обновления Windows
+* **Заблокированные изменения.** Помешать могут контролируемый доступ к папкам или антивирус. Отключите защиту и нажмите «Проверить снова»
+* **Следы вредоносных твикеров и вырезанные компоненты Windows.** Программа назовет, что именно нашла
+* **BitLocker, сертификаты UEFI, фильтр записи и отложенная перезагрузка.** Программа предупредит о них заранее
+
+В Free и Pro проверки одинаковые. Каждое сообщение объясняется на [странице помощи](https://sophia.team/ru/help/).
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./img/Check_Boot_ru.png" width="400" alt="Legacy BIOS вместо UEFI"><br>
+      <sub>Legacy BIOS вместо UEFI</sub>
+    </td>
+    <td align="center">
+      <img src="./img/Check_Build_ru.png" width="400" alt="Устаревшая сборка Windows"><br>
+      <sub>Устаревшая сборка Windows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./img/Check_Repair_ru.png" width="400" alt="Починка обновлений Windows"><br>
+      <sub>Починка обновлений Windows</sub>
+    </td>
+    <td align="center">
+      <img src="./img/Check_Folders_ru.png" width="400" alt="Контролируемый доступ к папкам"><br>
+      <sub>Контролируемый доступ к папкам</sub>
+    </td>
+  </tr>
+</table>
+
 ## Редакции
 
 |                                                                                  | Free | Pro |
 |:---------------------------------------------------------------------------------|:----:|:---:|
-| Страницы «Конфиденциальность», «Персонализация», «Безопасность», «Контекстное меню» | ✔ | ✔   |
+| Страницы «Конфиденциальность», «Персонализация», «Windows AI», «Безопасность», «Контекстное меню» | ✔ | ✔ |
 | Поиск, точки восстановления                                                      | ✔    | ✔   |
 | Возврат любого параметра к значению Windows по умолчанию                         | ✔    | ✔   |
 | Страницы «Система», «UWP \| Игры», «Планировщик заданий»                          |      | ✔   |
@@ -237,7 +268,7 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 
 |               Версия            |            Сборка                            |       Редакция      |
 |:--------------------------------|:--------------------------------------------:|:-------------------:|
-| Windows 11                      | [Последняя стабильная][Windows-11]           | Home/Pro/Enterprise |
+| Windows 11 26H2 и выше          | [Последняя стабильная][Windows-11]           | Home/Pro/Enterprise |
 | Windows 11 Enterprise LTSC 2024 | [Последняя стабильная][Windows-11-LTSC-2024] | Enterprise          |
 
 * Минимальные поддерживаемые сборки перечислены в [Windows_Builds.json](Windows_Builds.json): если ваша сборка старше, программа попросит обновить Windows

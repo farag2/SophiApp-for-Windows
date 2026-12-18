@@ -2,7 +2,10 @@
 
 <div align="center">
 
-<img src="./img/SophiApp.svg" alt="SophiApp for Windows" width="350">
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="./img/SophiApp-dark.svg">
+	<img src="./img/SophiApp.svg" alt="SophiApp for Windows" width="350">
+</picture>
 
 # SophiApp for Windows
 
@@ -40,14 +43,6 @@ Made with <img src="./img/heart.svg" height="17px"/> of Windows
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/farag2/SophiApp-for-Windows.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
 			<img src="https://shieldcn.dev/github/downloads/farag2/SophiApp-for-Windows.svg?label=Downloads&amp;logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
-		</picture>
-	</a>
-</kbd>
-<kbd>
-	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
 		</picture>
 	</a>
 </kbd>
@@ -145,6 +140,7 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 ## Table of Contents
 
 * [Key features](#key-features)
+* [Windows checks](#windows-checks)
 * [Editions](#editions)
 * [How to download](#how-to-download)
 * [How to use](#how-to-use)
@@ -159,11 +155,46 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 * [Acknowledgements](#acknowledgements)
 * [Changelog](CHANGELOG.md)
 
+## Windows checks
+
+Every time it starts, `SophiApp for Windows` checks Windows before it changes anything. If something is wrong, the app says what it is and how to fix it, and some problems it can fix itself:
+
+* **Legacy BIOS instead of UEFI.** The app checks whether the system drive can be converted from MBR to GPT, converts it, and tells you what to do next in the UEFI settings
+* **An outdated build of Windows.** If updates don't arrive or fail to install, the app repairs Windows Update
+* **Blocked changes.** Controlled folder access or an antivirus can get in the way. Turn the protection off and select "Check again"
+* **Traces of harmful tweakers and missing Windows components.** The app names what it has found
+* **BitLocker, UEFI certificates, the write filter, and a pending restart.** The app warns you before they get in the way
+
+The checks are the same in Free and Pro. Every message is explained on the [help page](https://sophia.team/help/).
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./img/Check_Boot.png" width="400" alt="Legacy BIOS instead of UEFI"><br>
+      <sub>Legacy BIOS instead of UEFI</sub>
+    </td>
+    <td align="center">
+      <img src="./img/Check_Build.png" width="400" alt="Outdated build of Windows"><br>
+      <sub>Outdated build of Windows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./img/Check_Repair.png" width="400" alt="Windows Update repair"><br>
+      <sub>Windows Update repair</sub>
+    </td>
+    <td align="center">
+      <img src="./img/Check_Folders.png" width="400" alt="Controlled folder access"><br>
+      <sub>Controlled folder access</sub>
+    </td>
+  </tr>
+</table>
+
 ## Editions
 
 |                                                              | Free | Pro |
 |:-------------------------------------------------------------|:----:|:---:|
-| `Privacy`, `Personalization`, `Security`, `Context menu` pages | ✔   | ✔   |
+| `Privacy`, `Personalization`, `Windows AI`, `Security`, `Context menu` pages | ✔ | ✔ |
 | Search, restore points                                       | ✔    | ✔   |
 | Returning any setting to the Windows default                 | ✔    | ✔   |
 | `System`, `UWP \| Gaming`, `Task Scheduler` pages             |      | ✔   |
@@ -237,7 +268,7 @@ Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be 
 
 |               Version           |             Build                     |       Edition       |
 |:--------------------------------|:-------------------------------------:|:-------------------:|
-| Windows 11                      | [Latest stable][Windows-11]           | Home/Pro/Enterprise |
+| Windows 11 26H2 and higher      | [Latest stable][Windows-11]           | Home/Pro/Enterprise |
 | Windows 11 Enterprise LTSC 2024 | [Latest stable][Windows-11-LTSC-2024] | Enterprise          |
 
 * The minimal supported builds are listed in [Windows_Builds.json](Windows_Builds.json): the app asks you to update Windows if your build is older

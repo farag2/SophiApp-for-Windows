@@ -1833,6 +1833,9 @@
   <data name="SettingsPage_ReportBug.Text" xml:space="preserve">
     <value>Нашли ошибку? Сообщите нам!</value>
   </data>
+  <data name="App_Website.Text" xml:space="preserve">
+    <value>Сайт</value>
+  </data>
   <data name="App_GitHub.Text" xml:space="preserve">
     <value>GitHub</value>
   </data>
@@ -1916,6 +1919,21 @@
   </data>
   <data name="SettingsPage_RestoreNotStarted.Message" xml:space="preserve">
     <value>Windows не удалось начать восстановление. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="SettingsPage_Updates.Header" xml:space="preserve">
+    <value>Обновления программы</value>
+  </data>
+  <data name="Settings_Updates_Default" xml:space="preserve">
+    <value>Программа ищет новую версию при каждом запуске. Проверить можно и прямо сейчас.</value>
+  </data>
+  <data name="Settings_Updates_Latest" xml:space="preserve">
+    <value>У вас последняя версия SophiApp for Windows.</value>
+  </data>
+  <data name="Settings_Updates_Failed" xml:space="preserve">
+    <value>Не удалось проверить наличие новой версии: GitHub не ответил. Проверьте подключение к интернету и повторите попытку.</value>
+  </data>
+  <data name="Button_CheckForUpdates.Content" xml:space="preserve">
+    <value>Проверить</value>
   </data>
   <data name="SettingsPage_Changes.Header" xml:space="preserve">
     <value>Что нового</value>
@@ -2356,7 +2374,7 @@
     <value>Еще год обновлений</value>
   </data>
   <data name="License_Updates_Usual" xml:space="preserve">
-    <value>Ключ новой покупки дает этому ПК еще год обновлений. Версии, которые у вас уже есть, остаются в редакции Pro и без него.</value>
+    <value>Еще год обновлений покупается для этой лицензии: ключ остается прежним, цена указана за все ПК лицензии. Версии, которые у вас уже есть, остаются в редакции Pro и без него.</value>
   </data>
   <data name="License_Updates_NewVersion" xml:space="preserve">
     <value>Доступна SophiApp for Windows {0}, но она выпущена после окончания ваших обновлений. Эта версия остается в редакции Pro; для новой нужен еще год обновлений.</value>
@@ -2383,7 +2401,7 @@
     <value>Лицензия активирована, но эта версия программы вышла после окончания ее обновлений, поэтому здесь программа работает как бесплатная. Используйте версию, на которую действует лицензия, или купите еще год обновлений.</value>
   </data>
   <data name="License_Updates_Expired" xml:space="preserve">
-    <value>Ключ новой покупки дает этому ПК год обновлений со дня покупки: эта версия и все, что выйдут за этот год, будут работать в редакции Pro.</value>
+    <value>Еще год обновлений покупается для этой лицензии, ключ остается прежним. Год считается со дня оплаты: эта версия и все, что выйдут за этот год, будут работать в редакции Pro.</value>
   </data>
   <data name="Welcome_Term_Agreements.Text" xml:space="preserve">
     <value>Вы прочитали и принимаете лицензионное соглашение и политику конфиденциальности.</value>
@@ -2423,5 +2441,11 @@
   </data>
   <data name="License_Shop_NotAvailable" xml:space="preserve">
     <value>В этой сборке программы купить лицензию пока нельзя.</value>
+  </data>
+  <data name="License_Renewal_Opened" xml:space="preserve">
+    <value>Страница оплаты открыта в браузере. После оплаты программа сама получит новый срок обновлений в течение нескольких минут. Если этого не произошло, перезапустите программу.</value>
+  </data>
+  <data name="License_Notice_Renewed" xml:space="preserve">
+    <value>Обновления лицензии оплачены до {0}. Спасибо!</value>
   </data>
 </root>

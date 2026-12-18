@@ -1833,6 +1833,9 @@
   <data name="SettingsPage_ReportBug.Text" xml:space="preserve">
     <value>Found a bug? Let us know!</value>
   </data>
+  <data name="App_Website.Text" xml:space="preserve">
+    <value>Website</value>
+  </data>
   <data name="App_GitHub.Text" xml:space="preserve">
     <value>GitHub</value>
   </data>
@@ -1916,6 +1919,21 @@
   </data>
   <data name="SettingsPage_RestoreNotStarted.Message" xml:space="preserve">
     <value>Windows could not start the restore. See the log file for details.</value>
+  </data>
+  <data name="SettingsPage_Updates.Header" xml:space="preserve">
+    <value>App updates</value>
+  </data>
+  <data name="Settings_Updates_Default" xml:space="preserve">
+    <value>The app looks for a new version each time it starts. You can also check right now.</value>
+  </data>
+  <data name="Settings_Updates_Latest" xml:space="preserve">
+    <value>You have the latest version of SophiApp for Windows.</value>
+  </data>
+  <data name="Settings_Updates_Failed" xml:space="preserve">
+    <value>Could not check for a new version: GitHub did not answer. Check your internet connection and try again.</value>
+  </data>
+  <data name="Button_CheckForUpdates.Content" xml:space="preserve">
+    <value>Check</value>
   </data>
   <data name="SettingsPage_Changes.Header" xml:space="preserve">
     <value>What's new</value>
@@ -2356,7 +2374,7 @@
     <value>Another year of updates</value>
   </data>
   <data name="License_Updates_Usual" xml:space="preserve">
-    <value>The key of a new purchase gives this PC another year of updates. The versions you already have keep the Pro edition without it.</value>
+    <value>Another year of updates is bought for this license: the key stays the same, and the price is for all PCs of the license. The versions you already have keep the Pro edition without it.</value>
   </data>
   <data name="License_Updates_NewVersion" xml:space="preserve">
     <value>SophiApp for Windows {0} is available, and it was released after your updates ended. This version keeps the Pro edition; the new one needs another year of updates.</value>
@@ -2383,7 +2401,7 @@
     <value>The license is activated, but this version of the app was released after its updates ended, so the app works as the free edition here. Use a version the license covers, or buy another year of updates.</value>
   </data>
   <data name="License_Updates_Expired" xml:space="preserve">
-    <value>The key of a new purchase gives this PC a year of updates from the day of the purchase: this version and every version released in that year work as the Pro edition.</value>
+    <value>Another year of updates is bought for this license, and the key stays the same. The year is counted from the day of the payment: this version and every version released in that year work as the Pro edition.</value>
   </data>
   <data name="Welcome_Term_Agreements.Text" xml:space="preserve">
     <value>You have read and accept the license agreement and the privacy policy.</value>
@@ -2423,5 +2441,11 @@
   </data>
   <data name="License_Shop_NotAvailable" xml:space="preserve">
     <value>A license cannot be bought in this build of the app yet.</value>
+  </data>
+  <data name="License_Renewal_Opened" xml:space="preserve">
+    <value>The payment page is opened in the browser. After the payment the app gets the new last day of the updates by itself within a few minutes. If it does not, restart the app.</value>
+  </data>
+  <data name="License_Notice_Renewed" xml:space="preserve">
+    <value>The updates of the license are paid until {0}. Thank you!</value>
   </data>
 </root>

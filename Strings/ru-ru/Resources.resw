@@ -2289,6 +2289,9 @@
   <data name="License_Notice_Revoked" xml:space="preserve">
     <value>Лицензия этого ПК больше не действует: покупка была возвращена или оспорена. Программа работает как бесплатная.</value>
   </data>
+  <data name="License_Notice_PlaceFreed" xml:space="preserve">
+    <value>Лицензия на этом ПК больше не активирована: ее место освобождено. Программа работает как бесплатная. Чтобы вернуть Pro, введите ключ лицензии снова.</value>
+  </data>
   <data name="License_Notice_PresetsNeedPro" xml:space="preserve">
     <value>Ничего не применено: пресеты входят в редакцию Pro. В бесплатной редакции работает только пресет Default, который возвращает параметры к значениям Windows по умолчанию.</value>
   </data>

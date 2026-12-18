@@ -2289,6 +2289,9 @@
   <data name="License_Notice_Revoked" xml:space="preserve">
     <value>The license of this PC is no longer valid: the purchase was refunded or disputed. The app works as the free edition.</value>
   </data>
+  <data name="License_Notice_PlaceFreed" xml:space="preserve">
+    <value>The license is no longer activated on this PC: its place was freed. The app works as the free edition. To get Pro back, enter the license key again.</value>
+  </data>
   <data name="License_Notice_PresetsNeedPro" xml:space="preserve">
     <value>Nothing is applied: presets are part of the Pro edition. Only the Default preset, which returns the settings to the Windows defaults, works in the free edition.</value>
   </data>

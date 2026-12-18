@@ -58,8 +58,8 @@ body:
     id: sophiapp-version
     attributes:
       label: SophiApp for Windows version
-      description: Which version of SophiApp for Windows are you using?
-      placeholder: e.g. 2.0.0.0
+      description: Which version of SophiApp for Windows are you using? The version number is at the top of the app settings, after the name of the app
+      placeholder: e.g. 2026.12.17
     validations:
       required: true
   - type: dropdown

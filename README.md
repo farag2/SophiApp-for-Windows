@@ -43,14 +43,6 @@ Made with <img src="./img/heart.svg" height="17px"/> of Windows
 		</picture>
 	</a>
 </kbd>
-<kbd>
-	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
-		</picture>
-	</a>
-</kbd>
 
 <br>
 
@@ -163,7 +155,7 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 
 |                                                              | Free | Pro |
 |:-------------------------------------------------------------|:----:|:---:|
-| `Privacy`, `Personalization`, `Security`, `Context menu` pages | ✔   | ✔   |
+| `Privacy`, `Personalization`, `Windows AI`, `Security`, `Context menu` pages | ✔ | ✔ |
 | Search, restore points                                       | ✔    | ✔   |
 | Returning any setting to the Windows default                 | ✔    | ✔   |
 | `System`, `UWP \| Gaming`, `Task Scheduler` pages             |      | ✔   |
@@ -237,7 +229,7 @@ Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be 
 
 |               Version           |             Build                     |       Edition       |
 |:--------------------------------|:-------------------------------------:|:-------------------:|
-| Windows 11                      | [Latest stable][Windows-11]           | Home/Pro/Enterprise |
+| Windows 11 26H2 and higher      | [Latest stable][Windows-11]           | Home/Pro/Enterprise |
 | Windows 11 Enterprise LTSC 2024 | [Latest stable][Windows-11-LTSC-2024] | Enterprise          |
 
 * The minimal supported builds are listed in [Windows_Builds.json](Windows_Builds.json): the app asks you to update Windows if your build is older

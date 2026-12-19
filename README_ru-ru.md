@@ -43,14 +43,6 @@
 		</picture>
 	</a>
 </kbd>
-<kbd>
-	<a href="https://github.com/farag2/SophiApp-for-Windows/releases/latest">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=dark">
-			<img src="https://shieldcn.dev/badge/Lines%20of%20Code-46.5k.svg?logo=github&amp;variant=outline&amp;size=sm&amp;mode=light">
-		</picture>
-	</a>
-</kbd>
 
 <br>
 

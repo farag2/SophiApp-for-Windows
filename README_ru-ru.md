@@ -2,7 +2,10 @@
 
 <div align="center">
 
-<img src="./img/SophiApp.svg" alt="SophiApp for Windows" width="350">
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="./img/SophiApp-dark.svg">
+	<img src="./img/SophiApp.svg" alt="SophiApp for Windows" width="350">
+</picture>
 
 # SophiApp for Windows
 

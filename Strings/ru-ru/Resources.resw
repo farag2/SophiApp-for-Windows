@@ -130,55 +130,58 @@
     <value>имя или файл</value>
   </data>
   <data name="CommandLine_Preset" xml:space="preserve">
-    <value>Применяет пресеты сразу после запуска, без вопросов, один поверх другого.</value>
+    <value>Применяет пресеты по очереди сразу после запуска, без вопросов.</value>
   </data>
   <data name="CommandLine_PresetNames" xml:space="preserve">
-    <value>Пресеты самой программы: {0}, {1}, {2} (значения чистой Windows).</value>
+    <value>Готовые пресеты: {0}, {1}, {2} и {3} (значения Windows по умолчанию).</value>
   </data>
   <data name="CommandLine_PresetFile" xml:space="preserve">
-    <value>Свой пресет — это файл JSON, созданный в программе: Пресеты &gt; Экспортировать текущие параметры как пресет.</value>
+    <value>Свой пресет — это файл JSON. Его можно сохранить в программе: Пресеты &gt; Экспортировать текущие параметры как пресет.</value>
   </data>
   <data name="CommandLine_RestorePoint" xml:space="preserve">
-    <value>Сначала создается точка восстановления, если вопрос о ней не отключен в параметрах программы.</value>
+    <value>Сначала создается точка восстановления, если вы не отключили вопрос о ней в параметрах программы.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
-    <value>Если программа уже открыта, пресеты применяются в ней.</value>
+    <value>Если программа уже открыта, пресеты применяются в ней. Если в ней есть выбранные, но не примененные параметры, пресеты только выбираются и ждут нажатия «Применить». Код завершения: 1, если открытая программа их не приняла.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
-    <value>Перед применением пресетов создается точка восстановления.</value>
+    <value>Создает точку восстановления перед применением пресетов.</value>
   </data>
   <data name="CommandLine_RestorePointSkip" xml:space="preserve">
-    <value>Пресеты применяются без точки восстановления.</value>
+    <value>Применяет пресеты без точки восстановления.</value>
   </data>
   <data name="CommandLine_Close" xml:space="preserve">
-    <value>Закрывает программу после применения пресетов. Код завершения 0 — применено все, 1 — пресет не удалось прочитать или параметр не удалось применить.</value>
+    <value>Закрывает программу после применения пресетов. Код завершения: 0 — все применено, 1 — не удалось прочитать пресет или применить параметр.</value>
   </data>
   <data name="CommandLine_CloseStays" xml:space="preserve">
-    <value>Программа остается открытой, если запуск остановила проверка, которую нельзя пропустить, например ожидание перезагрузки.</value>
+    <value>Программа не закроется, если запуск остановила проверка, которую нельзя пропустить. Например, Windows ждет перезагрузки.</value>
   </data>
   <data name="CommandLine_Answers" xml:space="preserve">
-    <value>На вопросы, которые программа задает при запуске, можно ответить здесь, и тогда у ПК никто не нужен:</value>
+    <value>При запуске программа может задать вопросы. Чтобы она не ждала вашего ответа, укажите его заранее:</value>
   </data>
   <data name="CommandLine_BitLocker" xml:space="preserve">
-    <value>Системный диск зашифрован, хотя BitLocker отключен: диск расшифровывается.</value>
+    <value>Расшифровывает системный диск, если он зашифрован, хотя BitLocker отключен.</value>
   </data>
   <data name="CommandLine_BitLockerSkip" xml:space="preserve">
-    <value>Системный диск зашифрован, хотя BitLocker отключен: диск остается как есть.</value>
+    <value>Оставляет системный диск как есть, если он зашифрован, хотя BitLocker отключен.</value>
   </data>
   <data name="CommandLine_SecureBoot" xml:space="preserve">
-    <value>Secure Boot отключен: программа продолжает работу.</value>
+    <value>Продолжает запуск, если Secure Boot отключен.</value>
   </data>
   <data name="CommandLine_UefiCertificates" xml:space="preserve">
-    <value>Сертификаты Secure Boot требуют обновления: программа продолжает работу.</value>
+    <value>Продолжает запуск, если сертификаты Secure Boot нужно обновить.</value>
+  </data>
+  <data name="CommandLine_WriteFilter" xml:space="preserve">
+    <value>Продолжает запуск, если системный диск защищен объединенным фильтром записи (UWF).</value>
   </data>
   <data name="CommandLine_LegacyBoot" xml:space="preserve">
-    <value>Windows загружается в режиме Legacy BIOS вместо UEFI: программа продолжает работу.</value>
+    <value>Продолжает запуск, если Windows загружается в режиме Legacy BIOS, а не UEFI.</value>
   </data>
   <data name="CommandLine_Internet" xml:space="preserve">
-    <value>Сайты, с которых программа получает данные, недоступны: программа продолжает работу без этих данных.</value>
+    <value>Продолжает запуск, если сайты, с которых программа получает данные, недоступны. Программа будет работать без этих данных.</value>
   </data>
   <data name="CommandLine_Terms" xml:space="preserve">
-    <value>Вы прочитали лицензионное соглашение и политику конфиденциальности программы и принимаете их, страница приветствия не показывается.</value>
+    <value>Подтверждает, что вы прочитали и принимаете лицензионное соглашение и политику конфиденциальности. Страница приветствия не показывается.</value>
   </data>
   <data name="CommandLine_Help" xml:space="preserve">
     <value>Показывает эту справку.</value>
@@ -187,7 +190,7 @@
     <value>Примеры:</value>
   </data>
   <data name="CommandLine_NoRights" xml:space="preserve">
-    <value>SophiApp for Windows нужны права администратора. Программа не запущена: запрос прав отклонен.</value>
+    <value>SophiApp for Windows нужны права администратора. Запрос отклонен, поэтому программа не запущена.</value>
   </data>
   <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Язык</value>
@@ -202,10 +205,10 @@
     <value>Что стоит знать перед началом работы.</value>
   </data>
   <data name="Welcome_Fact_Games" xml:space="preserve">
-    <value>Программа не изменяет файлы игр и не вмешивается в работу античитов, включая **VAC** и **Easy Anti-Cheat**.</value>
+    <value>Программа не изменяет файлы игр (только ваш autoexec.cfg для Counter-Strike 2, и только по вашей команде) и не вмешивается в работу античитов, включая **VAC** и **Easy Anti-Cheat**.</value>
   </data>
   <data name="Welcome_Fact_Team" xml:space="preserve">
-    <value>Если столкнетесь с проблемой, напишите **Team Sophia** через GitHub, Telegram, Discord или по почте: мы разберемся.</value>
+    <value>**Team Sophia** несет ответственность за свой продукт. Если вы столкнулись с проблемой, незамедлительно свяжитесь с нами через GitHub, Telegram, Discord или по почте.</value>
   </data>
   <data name="Welcome_Fact_Methods.Text" xml:space="preserve">
     <value>Параметры меняются средствами самой Windows: через ее API, политики и реестр. Программа не изменяет системные файлы, ничего не ломает и не предлагает отключить Microsoft Defender или получение обновлений Windows.</value>
@@ -253,13 +256,31 @@
     <value>не пройдено</value>
   </data>
   <data name="OsRequirements_GetWindowsComponentStability" xml:space="preserve">
-    <value>Проверка стабильности компонентов Windows…</value>
+    <value>Проверка компонентов Windows…</value>
   </data>
   <data name="OsRequirements_WindowsComponentStabilityDisrupted" xml:space="preserve">
-    <value>Обнаружено нарушение стабильности работы компонента "{0}".</value>
+    <value>Компонент "{0}" отсутствует или поврежден.</value>
   </data>
   <data name="OsRequirements_ReinstallWindows.Text" xml:space="preserve">
     <value>SophiApp for Windows не работает в поврежденной Windows. Переустановите Windows с оригинального образа Microsoft и запустите программу заново.</value>
+  </data>
+  <data name="Button_OpenWindowsUpdate.Content" xml:space="preserve">
+    <value>Открыть Центр обновления Windows</value>
+  </data>
+  <data name="Button_RepairWindowsUpdate.Content" xml:space="preserve">
+    <value>Починить обновления Windows</value>
+  </data>
+  <data name="Button_BackToChecks.Content" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Button_OpenNetworkSettings.Content" xml:space="preserve">
+    <value>Открыть параметры сети</value>
+  </data>
+  <data name="Button_OpenHostsFolder.Content" xml:space="preserve">
+    <value>Открыть папку с файлом hosts</value>
+  </data>
+  <data name="HelpLink" xml:space="preserve">
+    <value>Подробнее об этом сообщении</value>
   </data>
   <data name="Button_DownloadWindows.Content" xml:space="preserve">
     <value>Скачать Windows 11</value>
@@ -274,7 +295,7 @@
     <value>Скорее всего, его блокирует защитная программа.</value>
   </data>
   <data name="OsRequirements_PowerShellBlocked_2.Text" xml:space="preserve">
-    <value>Разрешите SophiApp for Windows запускать Windows PowerShell в этой программе и запустите программу заново.</value>
+    <value>В настройках антивируса или защитной программы разрешите SophiApp for Windows запускать Windows PowerShell, затем нажмите «Проверить снова».</value>
   </data>
   <data name="OsRequirements_GetCpuArchitecture" xml:space="preserve">
     <value>Проверка архитектуры процессора…</value>
@@ -289,7 +310,7 @@
     <value>Доступна новая версия: SophiApp for Windows {0}.</value>
   </data>
   <data name="OsRequirements_NewAppVersionFound_2.Text" xml:space="preserve">
-    <value>Эта версия больше не запускается. Нажмите «Обновить», чтобы открыть страницу новой версии, скачайте ее и запускайте вместо этой.</value>
+    <value>Ваша версия больше не запускается. Нажмите «Обновить»: откроется страница новой версии. Скачайте ее и запускайте вместо прежней.</value>
   </data>
   <data name="Button_Update.Content" xml:space="preserve">
     <value>Обновить</value>
@@ -310,7 +331,7 @@
     <value>Поиск вредоносных твикеров…</value>
   </data>
   <data name="OsRequirements_HarmfulTweakerFound" xml:space="preserve">
-    <value>Стабильность Windows могла быть нарушена использованием {0}.</value>
+    <value>Найдены следы {0}. Этот твикер мог повредить Windows.</value>
   </data>
   <data name="OsRequirements_Malware_GhostToolbox" xml:space="preserve">
     <value>Ghost Toolbox</value>
@@ -352,16 +373,16 @@
     <value>RemoveWindowsAI</value>
   </data>
   <data name="OsRequirements_GetUWPComponents" xml:space="preserve">
-    <value>Проверка состояния UWP-компонентов…</value>
+    <value>Проверка UWP-компонентов…</value>
   </data>
   <data name="OsRequirements_UWPComponentsMissing" xml:space="preserve">
     <value>Отсутствует UWP-компонент "{0}".</value>
   </data>
   <data name="OsRequirements_GetDefenderComponents" xml:space="preserve">
-    <value>Проверка состояния компонентов Microsoft Defender…</value>
+    <value>Проверка компонентов Microsoft Defender…</value>
   </data>
   <data name="OsRequirements_DefenderComponentsMissing" xml:space="preserve">
-    <value>Отсутствует компонент "{0}" для Microsoft Defender.</value>
+    <value>Отсутствует компонент Microsoft Defender: "{0}".</value>
   </data>
   <data name="OsRequirements_GetThirdPartyAntiviruses" xml:space="preserve">
     <value>Поиск сторонних антивирусов…</value>
@@ -370,19 +391,19 @@
     <value>{0} (выключен)</value>
   </data>
   <data name="OsRequirements_GetControlledFolderAccess" xml:space="preserve">
-    <value>Проверка состояния контролируемого доступа к папкам…</value>
+    <value>Проверка контролируемого доступа к папкам…</value>
   </data>
   <data name="OsRequirements_DisableControlledFolderAccessPanel_1.Text" xml:space="preserve">
     <value>Включен контролируемый доступ к папкам: он может блокировать изменения, которые вносит SophiApp for Windows.</value>
   </data>
   <data name="OsRequirements_DisableControlledFolderAccessPanel_2.Text" xml:space="preserve">
-    <value>Отключите его в «Безопасности Windows» и запустите SophiApp for Windows заново.</value>
+    <value>Отключите его в «Безопасности Windows» и нажмите «Проверить снова».</value>
   </data>
   <data name="Button_OpenControlledFolderSettings.Content" xml:space="preserve">
     <value>Открыть параметры контролируемого доступа к папкам</value>
   </data>
   <data name="OsRequirements_GetRebootPending" xml:space="preserve">
-    <value>Проверка, ожидает ли компьютер перезагрузки…</value>
+    <value>Проверка, не ждет ли Windows перезагрузки…</value>
   </data>
   <data name="OsRequirements_RebootPendingUpdates.Text" xml:space="preserve">
     <value>Центр обновления Windows установил обновления и ждет перезагрузки, чтобы завершить их установку. Перезагрузите компьютер и запустите SophiApp for Windows заново.</value>
@@ -424,7 +445,8 @@
     <value>Если Windows не находит обновления или не может их установить, нажмите «Починить» (требуется соединение с интернетом). Программа проверит то, что обычно этому мешает, и исправит найденное:</value>
   </data>
   <data name="UpdateRepairPage_Consequences.Message" xml:space="preserve">
-    <value>Журнал обновлений в параметрах Windows очистится, а уже скачанные обновления скачаются заново. Приостановка обновлений будет снята. Политики, заданные вашей организацией, вернутся сами. Восстановление поврежденного хранилища компонентов может занять много времени.</value>
+    <value>Журнал обновлений очистится, скачанные обновления скачаются заново, а приостановка обновлений будет снята. Политики вашей организации вернутся сами.
+Восстановление поврежденного хранилища компонентов может занять много времени.</value>
   </data>
   <data name="UpdateRepair_Step_Policies" xml:space="preserve">
     <value>Политики, которые мешают обновлениям</value>
@@ -469,7 +491,7 @@
     <value>Служба {0} отключена, и Windows не дает ее включить.</value>
   </data>
   <data name="UpdateRepair_ServiceMissing" xml:space="preserve">
-    <value>В Windows нет службы {0}. Вернуть ее может только установка Windows поверх с образа.</value>
+    <value>В Windows нет службы {0}. Вернуть ее может только переустановка Windows с образа. Файлы и программы при ней можно сохранить.</value>
   </data>
   <data name="UpdateRepair_TaskEnabled" xml:space="preserve">
     <value>Включено задание {0}</value>
@@ -496,10 +518,10 @@
     <value>Хранилище компонентов восстановлено</value>
   </data>
   <data name="UpdateRepair_ComponentsNotRestored" xml:space="preserve">
-    <value>Хранилище компонентов повреждено, и DISM не смог его восстановить (код {0}). Его исправит установка Windows поверх с образа.</value>
+    <value>Хранилище компонентов повреждено, и DISM не смог его восстановить (код {0}). Поможет переустановка Windows с образа. Файлы и программы при ней можно сохранить.</value>
   </data>
   <data name="UpdateRepair_ComponentsNotRepairable" xml:space="preserve">
-    <value>Хранилище компонентов повреждено и не восстанавливается. Его исправит установка Windows поверх с образа.</value>
+    <value>Хранилище компонентов повреждено и не восстанавливается. Поможет переустановка Windows с образа. Файлы и программы при ней можно сохранить.</value>
   </data>
   <data name="UpdateRepair_MeteredConnection" xml:space="preserve">
     <value>Сеть помечена как лимитное подключение: по нему Windows может не скачивать обновления. Снимите эту отметку в параметрах сети.</value>
@@ -514,9 +536,8 @@
     <value>Починка закончена, поиск обновлений запущен. Откройте Центр обновления Windows и установите обновления. Если они не находятся, перезагрузите компьютер и проверьте еще раз.</value>
   </data>
   <data name="UpdateRepair_Summary_Partial" xml:space="preserve">
-    <value>Исправить удалось не все: смотрите пометки выше. Откройте Центр обновления Windows и проверьте наличие обновлений. Если они все равно не устанавливаются, установите Windows поверх с образа: файлы и программы сохранятся.</value>
+    <value>Исправить удалось не все: смотрите пометки выше. Откройте Центр обновления Windows и проверьте наличие обновлений. Если они все равно не устанавливаются, переустановите Windows с образа, выбрав сохранение файлов и программ.</value>
   </data>
-
   <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
     <value>Получение данных из интернета…</value>
   </data>
@@ -560,7 +581,10 @@
     <value>список дистрибутивов Linux</value>
   </data>
   <data name="OsRequirements_DoYouWantToContinue.Text" xml:space="preserve">
-    <value>Или продолжите без этих данных: параметры, которым они нужны, сообщат об этом на своих карточках.</value>
+    <value>Можно продолжить и без этих данных: параметры, которым они нужны, сообщат об этом.</value>
+  </data>
+  <data name="Button_CheckAgain.Content" xml:space="preserve">
+    <value>Проверить снова</value>
   </data>
   <data name="Button_Continue.Content" xml:space="preserve">
     <value>Продолжить</value>
@@ -569,7 +593,7 @@
     <value>Проверка шифрования системного диска BitLocker…</value>
   </data>
   <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_1.Text" xml:space="preserve">
-    <value>Системный диск зашифрован, хотя BitLocker отключен.</value>
+    <value>Системный диск зашифрован, но защита BitLocker на нем не включена. Это не ошибка: Windows 11 может сама зашифровать диск при установке.</value>
   </data>
   <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_2.Text" xml:space="preserve">
     <value>Расшифровать диск? «Да» запустит расшифровку в фоне, «Нет» оставит диск как есть. Программа продолжит работу в обоих случаях.</value>
@@ -596,25 +620,119 @@
     <value>На вашем устройстве еще не установлены обновленные сертификаты "Windows UEFI CA 2023".</value>
   </data>
   <data name="OsRequirements_UpdateUEFICertificates_3.Text" xml:space="preserve">
-    <value>Вы можете установить их вручную по руководству или продолжить без них.</value>
+    <value>Windows продолжит загружаться, но не получит новую защиту загрузки. Установите сертификаты вручную по руководству или продолжите без них.</value>
   </data>
   <data name="Button_UpdateUEFICertificates.Content" xml:space="preserve">
     <value>Открыть руководство</value>
   </data>
   <data name="OsRequirements_EnableSecureBoot.Text" xml:space="preserve">
-    <value>Secure Boot отключен. Включите его в настройках UEFI компьютера по руководству или продолжите без него.</value>
+    <value>Secure Boot отключен. Эта функция не дает вредоносным программам запуститься раньше Windows. Включите ее в настройках UEFI по руководству или продолжите без нее.</value>
   </data>
   <data name="Button_EnableSecureBoot.Content" xml:space="preserve">
     <value>Открыть руководство</value>
+  </data>
+  <data name="OsRequirements_GetWriteFilter" xml:space="preserve">
+    <value>Проверка фильтра записи…</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_1.Text" xml:space="preserve">
+    <value>Системный диск защищен объединенным фильтром записи (UWF). После перезагрузки Windows отменит все изменения, в том числе параметры, которые применит программа.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_2.Text" xml:space="preserve">
+    <value>Чтобы параметры сохранились, выполните шаги по порядку. Или продолжите как есть.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_Step1.Text" xml:space="preserve">
+    <value>1. В командной строке от имени администратора выполните «uwfmgr filter disable» и перезагрузите ПК.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_Step2.Text" xml:space="preserve">
+    <value>2. Запустите SophiApp for Windows снова и примените параметры.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_Step3.Text" xml:space="preserve">
+    <value>3. Выполните «uwfmgr filter enable» и перезагрузите ПК еще раз.</value>
   </data>
   <data name="OsRequirements_GetFirmwareType" xml:space="preserve">
     <value>Проверка режима загрузки Windows…</value>
   </data>
   <data name="OsRequirements_LegacyBoot_1.Text" xml:space="preserve">
-    <value>Windows загружается в режиме Legacy BIOS, а не UEFI. В этом режиме Secure Boot не работает, а Windows 11 требует UEFI с Secure Boot.</value>
+    <value>Windows загружается в устаревшем режиме Legacy BIOS. Windows 11 рассчитана на режим UEFI: только в нем работает Secure Boot, который защищает загрузку.</value>
   </data>
   <data name="OsRequirements_LegacyBoot_2.Text" xml:space="preserve">
-    <value>Чтобы Windows загружалась в режиме UEFI, преобразуйте системный диск из MBR в GPT с помощью MBR2GPT по руководству, затем включите режим UEFI и отключите CSM (поддержку Legacy) в настройках компьютера. Или продолжите как есть.</value>
+    <value>На UEFI можно перейти без переустановки Windows: системный диск подходит для преобразования из MBR в GPT. Выполните шаги по порядку или нажмите «Продолжить», чтобы оставить все как есть.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step1.Text" xml:space="preserve">
+    <value>1. Сделайте резервную копию данных: отменить преобразование нельзя.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step2.Text" xml:space="preserve">
+    <value>2. Нажмите «Преобразовать диск». CSM (Compatibility Support Module) в настройках UEFI на этом шаге должен быть включен.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step3.Text" xml:space="preserve">
+    <value>3. После преобразования перезагрузите ПК, войдите в настройки UEFI (обычно клавиша Del или F2) и отключите CSM. Пока он включен, Windows не загрузится.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step4.Text" xml:space="preserve">
+    <value>4. Когда Windows загрузится, перезагрузите ПК еще раз, снова войдите в настройки UEFI и включите Secure Boot.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_NotConvertible_1" xml:space="preserve">
+    <value>Преобразовать системный диск из MBR в GPT сейчас нельзя: программа Windows MBR2GPT сообщила об ошибке с кодом {0}. Что значит этот код, написано в руководстве, а причина указана в журнале.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_NotConvertible_2.Text" xml:space="preserve">
+    <value>Не отключайте CSM (Compatibility Support Module) в настройках UEFI: без него Windows с этого диска не загрузится. Чтобы оставить все как есть, нажмите «Продолжить».</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_WithoutUefi.Text" xml:space="preserve">
+    <value>Судя по данным материнской платы, она не поддерживает UEFI. Не преобразовывайте диск в GPT: Windows перестанет загружаться. Чтобы оставить все как есть, нажмите «Продолжить».</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converting" xml:space="preserve">
+    <value>Идет преобразование диска. Это может занять несколько минут. Не выключайте ПК и не закрывайте программу.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStart" xml:space="preserve">
+    <value>Подготовка к преобразованию…</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep" xml:space="preserve">
+    <value>Шаг {0} из {1}: {2}</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep1" xml:space="preserve">
+    <value>проверка разметки диска</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep2" xml:space="preserve">
+    <value>освобождение места для загрузочного раздела</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep3" xml:space="preserve">
+    <value>создание загрузочного раздела EFI</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep4" xml:space="preserve">
+    <value>запись файлов загрузки</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep5" xml:space="preserve">
+    <value>преобразование диска в GPT</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep6" xml:space="preserve">
+    <value>перенос записей загрузки</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converted_1.Text" xml:space="preserve">
+    <value>Системный диск преобразован в GPT. Осталось переключить ПК на UEFI: в режиме Legacy BIOS Windows больше не загрузится.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converted_2.Text" xml:space="preserve">
+    <value>1. Перезагрузите ПК, войдите в настройки UEFI (обычно клавиша Del или F2) и отключите CSM (Compatibility Support Module).</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converted_3.Text" xml:space="preserve">
+    <value>2. Когда Windows загрузится, перезагрузите ПК еще раз, снова войдите в настройки UEFI и включите Secure Boot.</value>
+  </data>
+  <data name="Button_ConvertDrive.Content" xml:space="preserve">
+    <value>Преобразовать диск</value>
+  </data>
+  <data name="Button_RestartPC.Content" xml:space="preserve">
+    <value>Перезагрузить ПК</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Title" xml:space="preserve">
+    <value>Преобразовать системный диск в GPT?</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Undo" xml:space="preserve">
+    <value>Отменить преобразование нельзя. Сделайте резервную копию данных и не выключайте ПК, пока оно не закончится.</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Picture" xml:space="preserve">
+    <value>Сначала проверьте видеокарту: отключите CSM (Compatibility Support Module) в настройках UEFI, перезагрузите ПК и откройте эти настройки снова.
+Если они открылись, включите CSM обратно. Если экран остался черным, видеокарта не поддерживает UEFI, и преобразовывать диск нельзя.</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Next" xml:space="preserve">
+    <value>После преобразования перезагрузите ПК и отключите CSM в настройках UEFI. **Пока он включен, Windows не загрузится.**</value>
   </data>
   <data name="Button_ConvertToGpt.Content" xml:space="preserve">
     <value>Открыть руководство</value>
@@ -635,7 +753,8 @@
     <value>Критическая ошибка:</value>
   </data>
   <data name="AppFatalError_2.Text" xml:space="preserve">
-    <value>SophiApp for Windows столкнулась с ошибкой и не может продолжить работу. Возможно, ее вызвала утилита, вмешивающаяся в работу Microsoft Defender, например "Defender Killer". Запустите программу заново; если ошибка повторится, пришлите нам файл журнала по ссылкам ниже.</value>
+    <value>SophiApp for Windows столкнулась с ошибкой и не может продолжить работу. Запустите программу заново, а если ошибка повторится, пришлите нам файл журнала по ссылкам ниже.
+Ошибку могла вызвать утилита, которая вмешивается в работу Microsoft Defender, например "Defender Killer".</value>
   </data>
   <data name="NavigationItem_Privacy.Content" xml:space="preserve">
     <value>Конфиденциальность</value>
@@ -649,11 +768,11 @@
   <data name="NavigationItem_AI.Content" xml:space="preserve">
     <value>Windows AI</value>
   </data>
-  <data name="NavigationItem_UWP_Gaming.Content" xml:space="preserve">
-    <value>UWP | Игры</value>
+  <data name="NavigationItem_UWP.Content" xml:space="preserve">
+    <value>UWP-приложения</value>
   </data>
   <data name="NavigationItem_TaskScheduler.Content" xml:space="preserve">
-    <value>Планировщик заданий</value>
+    <value>Обслуживание Windows</value>
   </data>
   <data name="NavigationItem_Security.Content" xml:space="preserve">
     <value>Безопасность</value>
@@ -737,7 +856,7 @@
     <value>Флажки и списки показывают текущее состояние Windows. Изменения вступают в силу после нажатия кнопки **Применить**.</value>
   </data>
   <data name="PageNote_Policies" xml:space="preserve">
-    <value>SophiApp for Windows сводит использование политик к минимуму. Параметры, которые все же создают политики, отображают их также в оснастке Редактора локальной групповой политики (`gpedit.msc`), если она доступна в вашей редакции Windows.</value>
+    <value>Программа старается обходиться без политик. Те, что она задает, видны и в Редакторе локальной групповой политики (`gpedit.msc`), если он есть в вашей редакции Windows.</value>
   </data>
   <data name="Page_DiagTrackMissing.Message" xml:space="preserve">
     <value>Служба "DiagTrack" (Функциональные возможности для подключенных пользователей и телеметрия) не найдена, поэтому параметр службы телеметрии недоступен. Эта служба входит в состав Windows: скорее всего, эта Windows была изменена.</value>
@@ -770,7 +889,8 @@
     <value>Включить службу телеметрии (DiagTrack)</value>
   </data>
   <data name="UIModel_DiagTrackService_Description" xml:space="preserve">
-    <value>Настроить службу `Функциональные возможности для подключенных пользователей и телеметрия` (DiagTrack) и соединение для исходящего трафика клиента единой телеметрии. Отключение службы может привести к тому, что вы больше не сможете получать достижения XBOX, и повлияет на работу Центра отзывов. Программа предварительной оценки Windows также станет недоступна.</value>
+    <value>Служба `Функциональные возможности для подключенных пользователей и телеметрия` (DiagTrack) отправляет Microsoft диагностические данные Windows. При отключении ее соединения блокируются и в брандмауэре Windows.
+Без нее могут не приходить достижения XBOX и неправильно работать Центр отзывов, а программа предварительной оценки Windows станет недоступна.</value>
   </data>
   <data name="UIModel_Exception_DiagTrackServiceNotFound" xml:space="preserve">
     <value>Отсутствует служба "DiagTrack".</value>
@@ -779,7 +899,8 @@
     <value>Настроить уровень сбора диагностических данных Windows</value>
   </data>
   <data name="UIModel_DiagnosticDataLevel_Description" xml:space="preserve">
-    <value>Обязательные диагностические данные — это минимум, необходимый Windows для безопасности, актуальности и правильной работы. Необязательные диагностические данные добавляют сведения о том, как вы используете приложения и функции. Если отправляются только обязательные данные, программа предварительной оценки Windows недоступна. В редакциях Enterprise и Education сбор диагностических данных вместо этого отключается.</value>
+    <value>Обязательные данные — минимум, нужный Windows для безопасности и обновлений. Необязательные показывают, как вы используете приложения и функции.
+Без необязательных недоступна программа предварительной оценки Windows. В редакциях Enterprise и Education вместо минимума данные отключаются полностью.</value>
   </data>
   <data name="UIModel_DiagnosticDataLevel_Title_1" xml:space="preserve">
     <value>Необязательные диагностические данные</value>
@@ -791,16 +912,17 @@
     <value>Включить запись отчетов об ошибках Windows</value>
   </data>
   <data name="UIModel_ErrorReporting_Description" xml:space="preserve">
-    <value>Отчеты об ошибках позволяют сообщать в Microsoft о сбоях приложений и ядра, зависших приложениях и других проблемах приложений. Microsoft может использовать отчеты, чтобы предоставлять сведения для устранения неполадок, решения или обновления для конкретных проблем.</value>
+    <value>Windows сообщает Microsoft о сбоях и зависаниях приложений и о сбоях самой системы. В ответ Microsoft может предложить решение или обновление.</value>
   </data>
   <data name="UIModel_Exception_ErrorReportingServiceNotFound" xml:space="preserve">
-    <value>Обнаружено нарушение стабильности работы компонента "Служба регистрации ошибок Windows". Переустановите Windows, используя только подлинный ISO-образ.</value>
+    <value>Служба регистрации ошибок Windows не найдена. Переустановите Windows с оригинального образа Microsoft.</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Title" xml:space="preserve">
     <value>Рекомендуемое устранение неполадок</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Description" xml:space="preserve">
-    <value>Microsoft может рекомендовать и запускать средства устранения неполадок. Насколько Microsoft должна помогать, когда на устройстве есть неполадки, которые могут исправить такие средства? Для работы этой функции уровень сбора диагностических данных будет изменен на `Необязательные диагностические данные`, а запись отчетов об ошибках Windows будет включена.</value>
+    <value>Microsoft может рекомендовать средства, которые исправляют неполадки Windows. Выберите, запускать их автоматически или сначала спрашивать вас.
+Для этого будут включены `Необязательные диагностические данные` и отчеты об ошибках Windows.</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Title_1" xml:space="preserve">
     <value>Автоматически запускать средства устранения неполадок, затем уведомлять</value>
@@ -857,7 +979,7 @@
     <value>Показывать в поиске результаты из интернета и главное в поиске</value>
   </data>
   <data name="UIModel_BingSearch_Description" xml:space="preserve">
-    <value>По умолчанию поиск в меню `Пуск` показывает также результаты из интернета, найденные через Bing, а главное в поиске — примечательные события дня, например праздники и годовщины, в поле поиска и на начальной странице поиска. Главное в поиске берется из поиска в интернете, поэтому они включаются и отключаются вместе.</value>
+    <value>Поиск в меню `Пуск` показывает результаты из интернета, найденные через Bing, и главное в поиске: праздники, годовщины и другие события дня. Они включаются и отключаются вместе.</value>
   </data>
   <data name="UIModel_WindowsWelcomeExperience_Title" xml:space="preserve">
     <value>Показывать интерфейс приветствия Windows после обновлений и при входе в систему, чтобы показать новые и рекомендуемые возможности</value>
@@ -876,6 +998,101 @@
   </data>
   <data name="UIModel_SigninInfo_Description" xml:space="preserve">
     <value>Некоторым обновлениям для завершения установки нужны перезагрузка и вход в систему. С этим параметром Windows использует ваши данные для входа, чтобы автоматически войти после перезагрузки, завершить настройку компьютера и снова заблокировать его.</value>
+  </data>
+  <data name="UIModel_AMDTelemetry_Title" xml:space="preserve">
+    <value>Участвовать в программе взаимодействия с пользователями AMD (AMD User Experience Program)</value>
+  </data>
+  <data name="UIModel_AMDTelemetry_Description" xml:space="preserve">
+    <value>AMD Software: Adrenalin Edition отправляет AMD данные о ПК и об использовании ее программ, если вы согласились участвовать в программе.
+При отключении записывается отказ и выключаются служба и задание программы. Драйвер работает как раньше, но функции, которые просят вступить в программу, перестанут работать.
+Впервые вступить в программу можно только в самом приложении. AMD не описывает такой способ отключения.</value>
+  </data>
+  <data name="UIModel_IntelTelemetry_Title" xml:space="preserve">
+    <value>Участвовать в программе Intel Computing Improvement Program</value>
+  </data>
+  <data name="UIModel_IntelTelemetry_Description" xml:space="preserve">
+    <value>Intel Computing Improvement Program отправляет Intel данные о ПК и его использовании, если вы согласились участвовать. Она ставится вместе с Intel Driver &amp; Support Assistant и драйверами видеокарт Intel.
+При отключении останавливаются и выключаются ее службы и задание. Можно также отказаться от участия в Панели управления или удалить программу.</value>
+  </data>
+  <data name="UIModel_NVIDIATelemetry_Title" xml:space="preserve">
+    <value>Загружать модули телеметрии драйвера NVIDIA</value>
+  </data>
+  <data name="UIModel_NVIDIATelemetry_Description" xml:space="preserve">
+    <value>Служба NVIDIA Display Container загружает модули `_NvGSTPlugin` и `_DisplayDriverRAS`, которые пользователи считают телеметрией драйвера. Без них драйвер, Панель управления NVIDIA и приложение NVIDIA работают как раньше.
+NVIDIA не описывает такой способ отключения. Необходима перезагрузка, а обновление драйвера включает модули снова.</value>
+  </data>
+  <data name="SettingsGroup_AppTelemetry" xml:space="preserve">
+    <value>Телеметрия других приложений</value>
+  </data>
+  <data name="UIModel_Microsoft365Telemetry_Title" xml:space="preserve">
+    <value>Отправлять диагностические данные приложений Microsoft 365</value>
+  </data>
+  <data name="UIModel_Microsoft365Telemetry_Description" xml:space="preserve">
+    <value>Приложения Microsoft 365 отправляют Microsoft диагностические данные о своей работе. Политика отключает и обязательные, и необязательные данные для текущего пользователя.
+Данные, без которых не работают службы Microsoft 365, отправляются по-прежнему. Чтобы изменения вступили в силу, перезапустите приложения.</value>
+  </data>
+  <data name="UIModel_VisualStudioTelemetry_Title" xml:space="preserve">
+    <value>Участвовать в программе улучшения качества Visual Studio (Visual Studio Customer Experience Improvement Program)</value>
+  </data>
+  <data name="UIModel_VisualStudioTelemetry_Description" xml:space="preserve">
+    <value>Visual Studio по умолчанию отправляет Microsoft данные о том, как ей пользуются. Политика отключает это для всех пользователей ПК.
+Обязательные диагностические данные отправляются по-прежнему.</value>
+  </data>
+  <data name="UIModel_VSCodeTelemetry_Title" xml:space="preserve">
+    <value>Отправлять телеметрию Visual Studio Code</value>
+  </data>
+  <data name="UIModel_VSCodeTelemetry_Description" xml:space="preserve">
+    <value>Visual Studio Code отправляет Microsoft данные об использовании, отчеты об ошибках и о сбоях. Политика `TelemetryLevel` отключает это для всех пользователей ПК и действует с версии 1.99.
+У расширений может быть своя телеметрия.</value>
+  </data>
+  <data name="UIModel_DotNetTelemetry_Title" xml:space="preserve">
+    <value>Отправлять телеметрию .NET SDK</value>
+  </data>
+  <data name="UIModel_DotNetTelemetry_Description" xml:space="preserve">
+    <value>.NET SDK отправляет Microsoft данные о командах `dotnet`, которые вы запускаете. Переменная среды `DOTNET_CLI_TELEMETRY_OPTOUT` отключает это для всех пользователей ПК.
+Изменение действует для консолей и программ, запущенных после него.</value>
+  </data>
+  <data name="UIModel_PowerShellTelemetry_Title" xml:space="preserve">
+    <value>Отправлять телеметрию PowerShell 7</value>
+  </data>
+  <data name="UIModel_PowerShellTelemetry_Description" xml:space="preserve">
+    <value>PowerShell 7 при запуске отправляет Microsoft базовую телеметрию. Переменная среды `POWERSHELL_TELEMETRY_OPTOUT` отключает это для всех пользователей ПК.
+Изменение действует для PowerShell, запущенного после него. Версия 7.6.2 и новее не отправляет телеметрию и тогда, когда в Windows отключены необязательные диагностические данные.</value>
+  </data>
+  <data name="UIModel_EdgeTelemetry_Title" xml:space="preserve">
+    <value>Отправлять диагностические данные Microsoft Edge</value>
+  </data>
+  <data name="UIModel_EdgeTelemetry_Description" xml:space="preserve">
+    <value>Microsoft Edge отправляет Microsoft данные о своей работе, а с вашего разрешения и о сайтах, которые вы открываете. Политика `DiagnosticData` отключает для всех пользователей ПК и обязательные данные, хотя Microsoft советует их оставить.
+Microsoft Edge будет показывать, что им управляет организация. Чтобы изменения вступили в силу, перезапустите его.</value>
+  </data>
+  <data name="UIModel_FirefoxTelemetry_Title" xml:space="preserve">
+    <value>Отправлять телеметрию Firefox</value>
+  </data>
+  <data name="UIModel_FirefoxTelemetry_Description" xml:space="preserve">
+    <value>Firefox отправляет Mozilla данные о своей работе и о том, как им пользуются. Политика `DisableTelemetry` отключает это для всех пользователей ПК, хотя Mozilla советует телеметрию оставить.
+Firefox может показывать, что им управляет организация. Чтобы изменения вступили в силу, перезапустите его.</value>
+  </data>
+  <data name="UIModel_BraveTelemetry_Title" xml:space="preserve">
+    <value>Отправлять статистику Brave</value>
+  </data>
+  <data name="UIModel_BraveTelemetry_Description" xml:space="preserve">
+    <value>Brave отправляет разработчикам анонимные данные об используемых функциях (P3A) и сигнал для подсчета пользователей. Политики `BraveP3AEnabled` и `BraveStatsPingEnabled` отключают это для всех пользователей ПК. Отчеты о сбоях отключаются в самом Brave.
+Brave может показывать, что им управляет организация. Чтобы изменения вступили в силу, перезапустите его.</value>
+  </data>
+  <data name="UIModel_ThunderbirdTelemetry_Title" xml:space="preserve">
+    <value>Отправлять телеметрию Thunderbird</value>
+  </data>
+  <data name="UIModel_ThunderbirdTelemetry_Description" xml:space="preserve">
+    <value>Thunderbird отправляет разработчикам данные о своей работе и о том, как ей пользуются. Политика `DisableTelemetry` отключает это для всех пользователей ПК.
+Чтобы изменения вступили в силу, перезапустите Thunderbird.</value>
+  </data>
+  <data name="UIModel_AcrobatTelemetry_Title" xml:space="preserve">
+    <value>Отправлять данные об использовании Adobe Acrobat</value>
+  </data>
+  <data name="UIModel_AcrobatTelemetry_Description" xml:space="preserve">
+    <value>Adobe Acrobat и Acrobat Reader отправляют Adobe данные об использовании. Политика `bUsageMeasurement` отключает это для всех пользователей ПК, но только в версиях DC.
+Экран приветствия при запуске тоже не будет показываться. Чтобы изменения вступили в силу, перезапустите Adobe Acrobat.</value>
   </data>
   <data name="SettingsGroup_FileExplorer" xml:space="preserve">
     <value>Проводник</value>
@@ -986,7 +1203,7 @@
     <value>Показывать кнопку `Мини-приложения` на панели задач</value>
   </data>
   <data name="UIModel_TaskbarWidgets_Description" xml:space="preserve">
-    <value>Параметр изменяется без отключения и удаления драйвера UCPD.</value>
+    <value>Драйвер Windows UCPD не дает программам менять этот параметр. SophiApp for Windows меняет его, не отключая и не удаляя драйвер.</value>
   </data>
   <data name="UIModel_Exception_WidgetsNotInstalled" xml:space="preserve">
     <value>Мини-приложения (виджеты) не установлены.</value>
@@ -1127,7 +1344,8 @@
     <value>Установить курсоры Sophia</value>
   </data>
   <data name="UIModel_Cursors_Description" xml:space="preserve">
-    <value>Установить собственные курсоры программы в стиле Windows 11, темные или светлые. В наборе 17 указателей, каждый нарисован в пяти размерах от 32 до 128 пикселей, поэтому они остаются четкими при любом масштабе экрана. Курсоры встроены в программу: соединение с интернетом не требуется.</value>
+    <value>Собственные курсоры программы в стиле Windows 11, темные или светлые. 17 указателей в пяти размерах от 32 до 128 пикселей остаются четкими при любом масштабе экрана.
+Соединение с интернетом не требуется.</value>
   </data>
   <data name="UIModel_Cursors_Title_1" xml:space="preserve">
     <value>Темные</value>
@@ -1151,7 +1369,8 @@
     <value>Качество обоев рабочего стола в формате JPEG</value>
   </data>
   <data name="UIModel_JPEGWallpapersQuality_Description" xml:space="preserve">
-    <value>Когда вы выбираете изображение JPEG как обои рабочего стола или слайд-шоу, Windows снижает качество исходного изображения до 85 %. На изображения PNG это не влияет. После выбора максимального качества назначьте обои заново: Windows перестанет сжимать изображение только при новой установке обоев.</value>
+    <value>Windows снижает качество обоев JPEG до 85 %. На обои PNG это не влияет.
+После выбора максимального качества назначьте обои заново: Windows сжимает их только при установке.</value>
   </data>
   <data name="UIModel_JPEGWallpapersQuality_Title_1" xml:space="preserve">
     <value>Максимальное</value>
@@ -1196,7 +1415,7 @@
     <value>OneDrive</value>
   </data>
   <data name="UIModel_OneDrive_Description" xml:space="preserve">
-    <value>Пользовательская папка OneDrive не будет удалена, если в ней есть файлы. Для скачивания установщика OneDrive с сервера Microsoft требуется соединение с интернетом.</value>
+    <value>OneDrive — облачное хранилище Microsoft. Пользовательская папка OneDrive не будет удалена, если в ней есть файлы. Для скачивания установщика OneDrive с сервера Microsoft требуется соединение с интернетом.</value>
   </data>
   <data name="UIModel_OneDrive_Folder" xml:space="preserve">
     <value>Открыть папку OneDrive</value>
@@ -1235,7 +1454,8 @@
     <value>Установить Linux в Windows с помощью WSL</value>
   </data>
   <data name="UIModel_InstallWSL_Description" xml:space="preserve">
-    <value>Включить подсистему Windows для Linux (WSL), установить последнюю версию ядра Linux для WSL и выбранный дистрибутив Linux. Чтобы получать обновления ядра, параметр `Получать обновления для других продуктов Майкрософт` будет включен автоматически. Требуется соединение с интернетом. После первого включения WSL необходима перезагрузка.</value>
+    <value>Включить подсистему Windows для Linux (WSL), установить последнее ядро Linux и выбранный дистрибутив. Чтобы ядро обновлялось, будет включен параметр `Получать обновления для других продуктов Майкрософт`.
+Требуется соединение с интернетом. После первого включения WSL необходима перезагрузка.</value>
   </data>
   <data name="UIModel_InstallWSL_NoChoice" xml:space="preserve">
     <value>Выберите дистрибутив</value>
@@ -1250,31 +1470,34 @@
     <value>Распространяемые пакеты Microsoft Visual C++ 2017–2026 x86</value>
   </data>
   <data name="UIModel_InstallVisualC_x86_Description" xml:space="preserve">
-    <value>Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+    <value>Библиотеки Microsoft, без которых не запускаются многие программы и игры. Версия x86 нужна 32-разрядным программам, в том числе в 64-разрядной Windows. Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
   </data>
   <data name="UIModel_InstallVisualC_x64_Title" xml:space="preserve">
     <value>Распространяемые пакеты Microsoft Visual C++ 2017–2026 x64</value>
   </data>
   <data name="UIModel_InstallVisualC_x64_Description" xml:space="preserve">
-    <value>Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+    <value>Библиотеки Microsoft, без которых не запускаются многие программы и игры. Версия x64 нужна 64-разрядным программам. Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_10_Title" xml:space="preserve">
     <value>.NET Desktop Runtime 10 x64</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_10_Description" xml:space="preserve">
-    <value>.NET — преемник .NET Framework. Установить .NET 10 нужно, если приложение создано для этой версии, даже если уже установлены другие версии .NET. .NET 10 — выпуск LTS (Long Term Support, долгосрочная поддержка). Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+    <value>.NET 10 нужен приложениям, созданным для этой версии, даже если установлены другие версии .NET. Это выпуск LTS (Long Term Support, долгосрочная поддержка).
+Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_11_Title" xml:space="preserve">
     <value>.NET Desktop Runtime 11 x64</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_11_Description" xml:space="preserve">
-    <value>.NET — преемник .NET Framework. Установить .NET 11 нужно, если приложение создано для этой версии, даже если уже установлены другие версии .NET. .NET 11 — выпуск STS (Standard Term Support, стандартный срок поддержки). Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
+    <value>.NET 11 нужен приложениям, созданным для этой версии, даже если установлены другие версии .NET. Это выпуск STS (Standard Term Support, стандартный срок поддержки).
+Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
   </data>
   <data name="UIModel_WindowsSandbox_Title" xml:space="preserve">
     <value>Включить Песочницу Windows</value>
   </data>
   <data name="UIModel_WindowsSandbox_Description" xml:space="preserve">
-    <value>Песочница Windows — это облегченная среда рабочего стола для безопасного запуска приложений в изоляции. Программы, установленные в Песочнице Windows, остаются в ней и работают отдельно от основной системы. Песочница временная: при ее закрытии все программы, файлы и состояние удаляются. При каждом запуске вы получаете новый чистый экземпляр. Доступна только в редакциях Pro, Enterprise и Education. В параметрах UEFI должна быть включена виртуализация. Необходима перезагрузка.</value>
+    <value>Песочница Windows — временный рабочий стол для безопасного запуска программ. Все, что в ней установлено, не затрагивает основную систему и удаляется при закрытии.
+Нужны редакция Pro, Enterprise или Education и виртуализация, включенная в UEFI. Необходима перезагрузка.</value>
   </data>
   <data name="UIModel_Exception_WindowsSandbox_UndefinedState" xml:space="preserve">
     <value>Состояние Песочницы Windows не определено.</value>
@@ -1289,10 +1512,8 @@
     <value>Недавнее (Recall)</value>
   </data>
   <data name="UIModel_Recall_Description" xml:space="preserve">
-    <value>Функция `Недавнее` (Recall) делает снимки экрана и позволяет искать по ним с помощью ИИ. Работает только на компьютерах Copilot+ с ИИ-ускорителем (NPU). Кнопка `Удалить` убирает компонент Recall из Windows, `Восстановить` возвращает его; для восстановления может понадобиться соединение с интернетом.</value>
-  </data>
-  <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
-    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), поэтому функция "Недавнее" (Recall) на нем не работает. Удалить компонент при этом можно.</value>
+    <value>Функция `Недавнее` (Recall) делает снимки экрана и позволяет искать по ним с помощью ИИ. Работает только на компьютерах Copilot+ с ИИ-ускорителем (NPU).
+`Удалить` убирает компонент Recall из Windows, `Восстановить` возвращает его. Для восстановления может понадобиться интернет.</value>
   </data>
   <data name="UIModel_Exception_Recall_Missing" xml:space="preserve">
     <value>В этой версии Windows нет компонента Recall.</value>
@@ -1301,7 +1522,7 @@
     <value>Включить функцию `Действие щелчком` (Click to Do)</value>
   </data>
   <data name="UIModel_ClickToDo_Description" xml:space="preserve">
-    <value>Функция `Действие щелчком` предлагает действия с тем, что на экране, например кратко пересказать текст или удалить фон изображения, по нажатию Win+Q или Win+щелчок. Нужен встроенный ИИ-ускоритель (NPU), поэтому функция работает только на компьютерах Copilot+.</value>
+    <value>Функция `Действие щелчком` предлагает действия с тем, что на экране, например кратко пересказать текст или удалить фон изображения, по нажатию Win+Q или Win+щелчок. Работает только на компьютерах Copilot+: одного встроенного ИИ-ускорителя (NPU) недостаточно.</value>
   </data>
   <data name="UIModel_NotepadAI_Title" xml:space="preserve">
     <value>Включить Copilot в Блокноте</value>
@@ -1313,25 +1534,28 @@
     <value>Включить создание изображений с помощью ИИ в Paint</value>
   </data>
   <data name="UIModel_PaintAI_Description" xml:space="preserve">
-    <value>«Создатель изображений» (Image Creator), Cocreator и генеративная заливка в меню Copilot в Paint. Paint показывает «Создатель изображений» только в тех регионах, где Microsoft его предлагает, а для Cocreator и генеративной заливки нужен встроенный ИИ-ускоритель (NPU), поэтому на части компьютеров ничего не изменится. Для генеративного удаления и удаления фона политик нет: они и кнопка Copilot остаются. Чтобы изменения вступили в силу, перезапустите Paint.</value>
+    <value>«Создатель изображений» (Image Creator), Cocreator и генеративная заливка в меню Copilot. Они есть не на каждом ПК: первый зависит от региона, остальным нужен ИИ-ускоритель (NPU).
+Генеративное удаление, удаление фона и кнопка Copilot останутся: политик для них нет. Чтобы изменения вступили в силу, перезапустите Paint.</value>
   </data>
   <data name="UIModel_Microsoft365AI_Title" xml:space="preserve">
     <value>Включить Copilot и функции анализа содержимого в приложениях Microsoft 365</value>
   </data>
   <data name="UIModel_Microsoft365AI_Description" xml:space="preserve">
-    <value>У Microsoft нет политики для самого Copilot в приложениях Microsoft 365. Copilot входит в число функций, которые анализируют ваше содержимое, а они включаются и отключаются вместе, поэтому отключатся и Designer, предложения Редактора, Переводчик и диктовка. Применяется к текущему пользователю.</value>
+    <value>Отдельной политики для Copilot в приложениях Microsoft 365 нет. Вместе с ним отключатся и другие функции, которые анализируют ваше содержимое: Designer, предложения Редактора, Переводчик и диктовка.
+Действует для текущего пользователя.</value>
   </data>
   <data name="UIModel_EdgeAI_Title" xml:space="preserve">
     <value>Включить Copilot и ИИ-функции в Microsoft Edge</value>
   </data>
   <data name="UIModel_EdgeAI_Description" xml:space="preserve">
-    <value>Copilot на новой вкладке и в адресной строке, действия Copilot в браузере, Remix, Interactive Brief, ИИ-поиск по журналу, темы, созданные ИИ, встроенные ИИ-API для сайтов и локальная ИИ-модель. Политики, которые действуют только для рабочих учетных записей, не задаются. Когда функции отключены, Microsoft Edge показывает, что им управляет организация. Чтобы изменения вступили в силу, перезапустите Microsoft Edge.</value>
+    <value>Copilot на новой вкладке и в адресной строке, его действия в браузере, ИИ-поиск по журналу, ИИ-темы, Remix, Interactive Brief, ИИ-API для сайтов и локальная ИИ-модель.
+Microsoft Edge будет показывать, что им управляет организация. Чтобы изменения вступили в силу, перезапустите его.</value>
   </data>
   <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
-    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), поэтому функция "Недавнее" (Recall) на нем не работает. Удалить компонент при этом можно.</value>
+    <value>Ваш ПК не является компьютером Copilot+, поэтому функция "Недавнее" (Recall) на нем не работает. Удалить компонент при этом можно.</value>
   </data>
   <data name="UIModel_Exception_NoAIAccelerator" xml:space="preserve">
-    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), который нужен для функции "Действие щелчком" (Click to Do).</value>
+    <value>Ваш ПК не является компьютером Copilot+, который нужен для функции "Действие щелчком" (Click to Do).</value>
   </data>
   <data name="SettingsGroup_Updates" xml:space="preserve">
     <value>Обновления Windows</value>
@@ -1340,7 +1564,7 @@
     <value>Включить оптимизацию доставки обновлений Windows</value>
   </data>
   <data name="UIModel_DeliveryOptimization_Description" xml:space="preserve">
-    <value>Оптимизация доставки позволяет компьютеру получать обновления Windows и приложения Microsoft Store с других компьютеров в локальной сети или в интернете, которые уже скачали их, и таким же образом отправлять их другим компьютерам. Это сокращает интернет-трафик при обновлении нескольких устройств и делает скачивание надежнее при медленном соединении.</value>
+    <value>Windows может скачивать обновления и приложения Microsoft Store с других компьютеров в локальной сети или в интернете и так же отдавать их другим. Это экономит трафик, когда обновляется несколько устройств, и помогает при медленном соединении.</value>
   </data>
   <data name="UIModel_UpdateMicrosoftProducts_Title" xml:space="preserve">
     <value>Получать обновления для других продуктов Майкрософт</value>
@@ -1391,13 +1615,17 @@
     <value>Включить режим гибернации</value>
   </data>
   <data name="UIModel_Hibernation_Description" xml:space="preserve">
-    <value>Гибернация — это энергосберегающий режим, который используется в основном на ноутбуках. В отличие от сна, при гибернации открытые документы и программы сохраняются в файл `%SystemDrive%\hiberfil.sys` на системном диске, после чего компьютер выключается. По умолчанию размер скрытого защищенного системного файла `%SystemDrive%\hiberfil.sys` составляет 40% от объема установленной оперативной памяти. Отключение гибернации отключит также быстрый запуск, а пункт `Гибернация` пропадет из меню завершения работы. Не рекомендуется отключать гибернацию на ноутбуках.</value>
+    <value>При гибернации открытые документы и программы сохраняются в скрытый файл `%SystemDrive%\hiberfil.sys`, и компьютер выключается. По умолчанию файл занимает 40% от объема оперативной памяти.
+Вместе с гибернацией отключатся быстрый запуск и пункт `Гибернация` в меню завершения работы. На ноутбуках отключать ее не рекомендуется.</value>
   </data>
   <data name="UIModel_Exception_HibernationNotSupported" xml:space="preserve">
     <value>Прошивка этого устройства не поддерживает гибернацию.</value>
   </data>
   <data name="UIModel_Exception_ApplyFailed" xml:space="preserve">
     <value>Не удалось применить параметр. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="UIModel_Exception_NotSignedByMicrosoft" xml:space="preserve">
+    <value>У файла {0} нет действительной подписи Microsoft, поэтому он не запущен.</value>
   </data>
   <data name="UIModel_PowerPlan_Title" xml:space="preserve">
     <value>Выбрать схему управления питанием</value>
@@ -1478,7 +1706,8 @@
     <value>Включить удаление кэша миниатюр</value>
   </data>
   <data name="UIModel_ThumbnailCacheRemoval_Description" xml:space="preserve">
-    <value>Windows автоматически удаляет кэш миниатюр после перезагрузки или завершения работы с помощью запланированного задания `SilentCleanup`, и проводнику приходится создавать миниатюры заново. Удаление можно отключить, чтобы кэш не удалялся автоматически. Кэш миниатюр хранится в виде файлов .db в папке `%LOCALAPPDATA%\Microsoft\Windows\Explorer`.</value>
+    <value>После перезагрузки или завершения работы Windows удаляет кэш миниатюр заданием `SilentCleanup`, и проводник создает миниатюры заново.
+Кэш хранится в папке `%LOCALAPPDATA%\Microsoft\Windows\Explorer`.</value>
   </data>
   <data name="UIModel_Win32LongPathsSupport_Title" xml:space="preserve">
     <value>Включить поддержку длинных путей Windows</value>
@@ -1568,7 +1797,8 @@
     <value>Назначить приложения по умолчанию для типов файлов</value>
   </data>
   <data name="UIModel_SetAssociation_Description" xml:space="preserve">
-    <value>Windows защищает выбор приложения по умолчанию хэшем. SophiApp for Windows регистрирует программу, вычисляет хэш и делает ее приложением по умолчанию для расширения файла или протокола без всплывающего окна `Каким образом вы хотите открыть этот файл?`. Нажмите **Добавить**, затем укажите программу (путь к ней или ее ProgId), расширение и при желании значок, который получат файлы этого типа. Все приложения по умолчанию можно экспортировать в файл и импортировать из него, например после переустановки Windows: сначала нужно установить приложения, перечисленные в файле.</value>
+    <value>Назначает программу по умолчанию для расширения файла или протокола без окна `Каким образом вы хотите открыть этот файл?`. Нажмите **Добавить** и укажите программу (путь к ней или ProgId), расширение и при желании значок файлов.
+Все приложения по умолчанию можно экспортировать в файл и импортировать, например после переустановки Windows. Сначала установите приложения, перечисленные в файле.</value>
   </data>
   <data name="Association_Program.Header" xml:space="preserve">
     <value>Путь к программе или ее ProgId</value>
@@ -1651,6 +1881,15 @@
   <data name="UIModel_Exception_PackageNotInstalled" xml:space="preserve">
     <value>Приложение "{0}" не установлено.</value>
   </data>
+  <data name="UIModel_Exception_GraphicsCardNotFound" xml:space="preserve">
+    <value>В этом ПК нет видеокарты {0}.</value>
+  </data>
+  <data name="UIModel_Exception_DriverNotInstalled" xml:space="preserve">
+    <value>Драйвер видеокарты {0} не установлен.</value>
+  </data>
+  <data name="UIModel_Exception_StoreAppNotInstalled" xml:space="preserve">
+    <value>Версия приложения "{0}" из Microsoft Store не установлена.</value>
+  </data>
   <data name="UIModel_Autoplay_Title" xml:space="preserve">
     <value>Использовать автозапуск для всех носителей и устройств</value>
   </data>
@@ -1673,7 +1912,7 @@
     <value>Отображать параметры Stop-ошибки при появлении BSoD</value>
   </data>
   <data name="UIModel_BSoDStopError_Description" xml:space="preserve">
-    <value>По умолчанию при появлении BSoD Windows показывает только название Stop-ошибки. С этим параметром на синем экране показываются также параметры ошибки, которые помогают определить причину BSoD. Необходима перезагрузка.</value>
+    <value>По умолчанию на «синем экране смерти» (BSoD) показано только название Stop-ошибки. С этим параметром видны и параметры ошибки, которые помогают определить ее причину. Необходима перезагрузка.</value>
   </data>
   <data name="UIModel_RegistryBackup_Title" xml:space="preserve">
     <value>Включить автоматическое резервное копирование реестра Windows</value>
@@ -1700,7 +1939,7 @@
     <value>UWP-приложения</value>
   </data>
   <data name="PageNote_UwpApps" xml:space="preserve">
-    <value>Отметьте UWP-приложения, которые нужно удалить, и нажмите «Применить». Список не подготовлен заранее: он строится в реальном времени с собственными значками приложений и локализованными названиями, взятыми из Windows.</value>
+    <value>Отметьте приложения, которые нужно удалить, и нажмите **Применить**. В списке только то, что установлено на этом ПК.</value>
   </data>
   <data name="UwpPage_ForAllUsers.Header" xml:space="preserve">
     <value>Показывать пакеты для всех пользователей</value>
@@ -1723,14 +1962,12 @@
   <data name="UIModel_ContextMenu_CopyPackageName.Text" xml:space="preserve">
     <value>Копировать имя пакета</value>
   </data>
-  <data name="NavigationItem_Gaming" xml:space="preserve">
-    <value>Игры</value>
-  </data>
   <data name="UIModel_XBOXGameBar_Title" xml:space="preserve">
     <value>Включить XBOX Game Bar</value>
   </data>
   <data name="UIModel_XBOXGameBar_Description" xml:space="preserve">
-    <value>Отключите, чтобы не появлялось сообщение `Вам понадобится новое приложение, чтобы открыть этот ms-gamingoverlay`, даже если приложение XBOX Game Bar было удалено ранее.</value>
+    <value>XBOX Game Bar открывается поверх игры по нажатию Win+G: в ней записывают игру и следят за производительностью.
+Отключите ее, чтобы не появлялось сообщение `Вам понадобится новое приложение, чтобы открыть этот ms-gamingoverlay`, даже если само приложение уже удалено.</value>
   </data>
   <data name="UIModel_XBOXGameTips_Title" xml:space="preserve">
     <value>Показывать советы XBOX Game Bar</value>
@@ -1739,7 +1976,8 @@
     <value>Включить планирование графического процессора с аппаратным ускорением</value>
   </data>
   <data name="UIModel_GPUScheduling_Description" xml:space="preserve">
-    <value>При планировании графического процессора с аппаратным ускорением видеокарта сама управляет своей видеопамятью и очередностью получаемых задач, что снимает часть нагрузки с процессора и может уменьшить задержки. Не стоит ожидать заметного влияния на производительность. Работает только с дискретной видеокартой и WDDM версии 2.7 и выше. Необходима перезагрузка.</value>
+    <value>Видеокарта сама управляет своей памятью и очередью задач. Это снимает часть нагрузки с процессора и может уменьшить задержки, но заметного прироста производительности не ждите.
+Нужна дискретная видеокарта с драйвером WDDM 2.7 или новее. Необходима перезагрузка.</value>
   </data>
   <data name="UIModel_Exception_GPUScheduling_VirtualMachine" xml:space="preserve">
     <value>Windows запущена на виртуальной машине.</value>
@@ -1751,19 +1989,250 @@
     <value>Требуется WDDM версии 2.7 и выше. Текущая версия WDDM — {0}.</value>
   </data>
   <data name="PageNote_Tasks_Title" xml:space="preserve">
-    <value>Задания очистки Windows</value>
+    <value>Как работает обслуживание</value>
   </data>
   <data name="PageNote_Tasks" xml:space="preserve">
-    <value>Запланированных заданий, приведенных ниже, вполне достаточно для поддержания чистоты Windows. Нет необходимости постоянно очищать другие системные папки, как часто советуют в интернете. Задания учитывают режим **Не беспокоить**: их уведомления не появятся, пока вы играете, смотрите видео во весь экран или когда этот режим включен.</value>
+    <value>Этих заданий достаточно: чистить другие системные папки не нужно.</value>
+  </data>
+  <data name="PageNote_Tasks_Run" xml:space="preserve">
+    <value>Созданное задание можно запустить сразу кнопкой **Запустить** на его карточке. Уведомления не появляются в режиме **Не беспокоить**, в игре и при просмотре видео во весь экран.</value>
+  </data>
+  <data name="PageNote_Tasks_Search" xml:space="preserve">
+    <value>Поиск внизу страницы находит ненужные установщики и прежние версии драйверов. Удаляется только то, что вы отметите.</value>
   </data>
   <data name="TaskSchedulerPage_OpenTaskScheduler.Content" xml:space="preserve">
     <value>Открыть Планировщик заданий</value>
+  </data>
+  <data name="SettingScheduledTask_Run.Content" xml:space="preserve">
+    <value>Запустить</value>
+  </data>
+  <data name="SettingScheduledTask_QuietHours.Message" xml:space="preserve">
+    <value>Включен режим «Не беспокоить», и задание ждет, пока он выключится. Выключите его в параметрах уведомлений: задание продолжит работу в течение 10 минут.</value>
+  </data>
+  <data name="SettingScheduledTask_OpenQuietHours.Content" xml:space="preserve">
+    <value>Открыть параметры уведомлений</value>
+  </data>
+  <data name="TaskStatus_Running" xml:space="preserve">
+    <value>Выполняется…</value>
+  </data>
+  <data name="TaskStatus_NeverRun" xml:space="preserve">
+    <value>Еще не запускалось.</value>
+  </data>
+  <data name="TaskStatus_LastRun" xml:space="preserve">
+    <value>Последний запуск: {0}.</value>
+  </data>
+  <data name="TaskStatus_NextRun" xml:space="preserve">
+    <value>Следующий запуск: {0}.</value>
+  </data>
+  <data name="TaskStatus_NextReminder" xml:space="preserve">
+    <value>Следующее напоминание: {0}.</value>
+  </data>
+  <data name="TaskStatus_Freed" xml:space="preserve">
+    <value>Освобождено {0}.</value>
+  </data>
+  <data name="TaskStatus_Done" xml:space="preserve">
+    <value>Выполнено.</value>
+  </data>
+  <data name="TaskStatus_NotStarted" xml:space="preserve">
+    <value>Запустить не удалось: задание или его файл удалены либо изменены. Создайте задание заново.</value>
+  </data>
+  <data name="TaskStatus_Gigabytes" xml:space="preserve">
+    <value>{0} ГБ</value>
+  </data>
+  <data name="TaskStatus_Megabytes" xml:space="preserve">
+    <value>{0} МБ</value>
+  </data>
+  <data name="Panel_CreatedTasks.Message" xml:space="preserve">
+    <value>Задания очистки созданы. Запустите первую очистку сейчас, не дожидаясь расписания.</value>
+  </data>
+  <data name="Button_RunCreatedTasks.Content" xml:space="preserve">
+    <value>Запустить</value>
+  </data>
+  <data name="TaskSchedulerPage_Scheduled.Text" xml:space="preserve">
+    <value>По расписанию</value>
+  </data>
+  <data name="TaskSchedulerPage_Search.Text" xml:space="preserve">
+    <value>Найти и удалить</value>
+  </data>
+  <data name="CleanupSearch_Find" xml:space="preserve">
+    <value>Найти</value>
+  </data>
+  <data name="CleanupSearch_FindAgain" xml:space="preserve">
+    <value>Искать снова</value>
+  </data>
+  <data name="CleanupSearch_Searching" xml:space="preserve">
+    <value>Идет поиск…</value>
+  </data>
+  <data name="CleanupSearch_SelectAll.Content" xml:space="preserve">
+    <value>Выбрать все</value>
+  </data>
+  <data name="CleanupSearch_Selected" xml:space="preserve">
+    <value>Выбрано: {0} ({1})</value>
+  </data>
+  <data name="CleanupSearch_NothingSelected" xml:space="preserve">
+    <value>Ничего не выбрано</value>
+  </data>
+  <data name="CleanupSearch_More" xml:space="preserve">
+    <value>Показать остальные: {0} ({1})</value>
+  </data>
+  <data name="CleanupSearch_Move.Content" xml:space="preserve">
+    <value>Переместить в папку…</value>
+  </data>
+  <data name="CleanupSearch_Delete" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="CleanupSearch_DeleteSize" xml:space="preserve">
+    <value>Удалить {0}</value>
+  </data>
+  <data name="CleanupSearch_AcceptRisk" xml:space="preserve">
+    <value>Я понимаю риск и удаляю по своему решению</value>
+  </data>
+  <data name="CleanupSearch_AcceptMoveRisk" xml:space="preserve">
+    <value>Я понимаю риск и перемещаю по своему решению</value>
+  </data>
+  <data name="CleanupSearch_MoveNow" xml:space="preserve">
+    <value>Переместить</value>
+  </data>
+  <data name="Dialog_CleanupDelete_Title" xml:space="preserve">
+    <value>Удалить выбранное?</value>
+  </data>
+  <data name="Dialog_CleanupMove_Title" xml:space="preserve">
+    <value>Переместить выбранное?</value>
+  </data>
+  <data name="CleanupSearch_Installer_Title" xml:space="preserve">
+    <value>Неиспользуемые файлы установщиков</value>
+  </data>
+  <data name="CleanupSearch_Installer_Description" xml:space="preserve">
+    <value>Файлы .msi и .msp в папке {0}, которые остались от удаленных программ. Поиск ничего не удаляет.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Found" xml:space="preserve">
+    <value>Найдено файлов: {0} ({1}). Оставлено файлов: {2} — они нужны установленным программам.</value>
+  </data>
+  <data name="CleanupSearch_Installer_NothingFound" xml:space="preserve">
+    <value>Неиспользуемых файлов нет: все файлы в папке нужны установленным программам (файлов: {0}, {1}).</value>
+  </data>
+  <data name="CleanupSearch_Installer_Failed" xml:space="preserve">
+    <value>Windows Installer не сообщил обо всех файлах, которые ему нужны, поэтому ничего не предлагается к удалению. Повторите поиск позже.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Busy" xml:space="preserve">
+    <value>Сейчас устанавливается, обновляется или удаляется программа. Повторите, когда это закончится.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveInside" xml:space="preserve">
+    <value>Эта папка находится внутри {0}. Выберите другую.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveFailed" xml:space="preserve">
+    <value>Не удалось записать в выбранную папку. Выберите другую.</value>
+  </data>
+  <data name="CleanupSearch_Installer_NothingRemoved" xml:space="preserve">
+    <value>Ничего не удалено: файлы заняты, изменились после поиска или снова нужны. Повторите поиск.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Deleted" xml:space="preserve">
+    <value>Удалено файлов: {0}, освобождено {1}.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Moved" xml:space="preserve">
+    <value>Перемещено файлов: {0} ({1}) в папку {2}.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Skipped" xml:space="preserve">
+    <value>Пропущено файлов: {0} — они заняты, изменились после поиска или снова нужны.</value>
+  </data>
+  <data name="CleanupSearch_Installer_DeleteQuestion" xml:space="preserve">
+    <value>Файлы будут удалены без возможности восстановления: {0} ({1}). Если сомневаетесь, переместите их в другую папку: оттуда файл можно вернуть на место.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Risk" xml:space="preserve">
+    <value>В списке только файлы, которые Windows Installer не числит ни за одной программой. Если файл все же понадобится при обновлении, восстановлении или удалении программы, ее придется установить заново.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveQuestion" xml:space="preserve">
+    <value>Файлы будут перемещены из папки {3} в папку {2}: {0} ({1}). Оттуда файл можно вернуть на место.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveRisk" xml:space="preserve">
+    <value>В списке только файлы, которые Windows Installer не числит ни за одной программой. Если файл все же понадобится при обновлении, восстановлении или удалении программы, верните его на место вручную.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Title" xml:space="preserve">
+    <value>Старые драйверы</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Description" xml:space="preserve">
+    <value>Прежние версии драйверов, которые Windows хранит после обновления и которые не использует ни одно устройство. Поиск ничего не удаляет.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Item" xml:space="preserve">
+    <value>Версия {0} от {1}, есть более новая {2} · {3} ({4})</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Found" xml:space="preserve">
+    <value>Найдено старых пакетов: {0} ({1}). Оставлено пакетов: {2} — это последние версии и драйверы, которые используются.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_NothingFound" xml:space="preserve">
+    <value>Старых драйверов нет: в хранилище только последние версии и драйверы, которые используются (пакетов: {0}).</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Failed" xml:space="preserve">
+    <value>Windows не сообщила, какие драйверы есть в хранилище и какие из них используются, поэтому ничего не предлагается к удалению. Повторите поиск позже.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_MoveInside" xml:space="preserve">
+    <value>Эта папка находится внутри папки Windows. Выберите другую.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_NothingRemoved" xml:space="preserve">
+    <value>Ничего не удалено: драйверы снова используются, их копии не удалось сохранить или Windows отказалась их удалять. Повторите поиск.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Deleted" xml:space="preserve">
+    <value>Удалено пакетов: {0}, освобождено {1}.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Moved" xml:space="preserve">
+    <value>Удалено пакетов: {0} ({1}), их копии сохранены в папке {2}. Вернуть драйвер из копии можно командой pnputil /add-driver.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Skipped" xml:space="preserve">
+    <value>Пропущено пакетов: {0} — они снова используются, их копии не удалось сохранить или Windows отказалась их удалять.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_DeleteQuestion" xml:space="preserve">
+    <value>Пакеты драйверов будут удалены из хранилища Windows без возможности восстановления: {0} ({1}). Откатить драйвер к такой версии будет нельзя. Если сомневаетесь, переместите их в другую папку: там останутся копии.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Risk" xml:space="preserve">
+    <value>В списке только пакеты, которые не использует ни одно устройство и у которых есть более новая версия. Если новый драйвер окажется неудачным, прежний придется скачать у производителя устройства.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_MoveQuestion" xml:space="preserve">
+    <value>Пакеты драйверов будут удалены из хранилища Windows, а их копии сохранены в папке {2}: {0} ({1}). Вернуть драйвер из копии можно командой pnputil /add-driver.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_MoveRisk" xml:space="preserve">
+    <value>В списке только пакеты, которые не использует ни одно устройство и у которых есть более новая версия. Если новый драйвер окажется неудачным, прежний придется вернуть из копии вручную.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Title" xml:space="preserve">
+    <value>Остатки установщиков драйверов</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Description" xml:space="preserve">
+    <value>Распакованные и загруженные установщики драйверов NVIDIA, AMD и Intel, которые остаются на диске после установки. Поиск ничего не удаляет.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Installer" xml:space="preserve">
+    <value>Распакованный установщик {0}</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Download" xml:space="preserve">
+    <value>Загруженные установщики драйверов {0}</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Found" xml:space="preserve">
+    <value>Найдено папок: {0} ({1}). Папки, на которые ссылаются установленные программы, оставлены.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_NothingFound" xml:space="preserve">
+    <value>Остатков нет.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Failed" xml:space="preserve">
+    <value>Не удалось прочитать список установленных программ, поэтому ничего не предлагается к удалению. Повторите поиск позже.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_NothingRemoved" xml:space="preserve">
+    <value>Ничего не удалено: файлы заняты, или папки снова нужны установленным программам. Повторите поиск.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Deleted" xml:space="preserve">
+    <value>Удалено папок: {0}, освобождено {1}.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Skipped" xml:space="preserve">
+    <value>Пропущено папок: {0} — их файлы заняты, или папки снова нужны.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_DeleteQuestion" xml:space="preserve">
+    <value>Папки будут удалены без возможности восстановления: {0} ({1}).</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Risk" xml:space="preserve">
+    <value>В списке только папки, на которые не ссылаются ни программы, ни службы, ни автозагрузка, ни задания планировщика. Если папка все же понадобится, драйвер или программу придется установить заново.</value>
   </data>
   <data name="UIModel_CleanupTask_Title" xml:space="preserve">
     <value>Создать запланированное задание `Windows Cleanup`</value>
   </data>
   <data name="UIModel_CleanupTask_Description" xml:space="preserve">
-    <value>Создать в папке Sophia Планировщика заданий задание `Windows Cleanup` и задание `Windows Cleanup Notification`, показывающее всплывающее уведомление, для очистки неиспользуемых файлов и обновлений Windows. Каждые 30 дней стандартное уведомление предлагает запустить очистку, а по ее завершении появляется еще одно.</value>
+    <value>В папке Sophia Планировщика заданий появятся два задания. `Windows Cleanup Notification` каждые 30 дней показывает уведомление с предложением начать очистку. `Windows Cleanup` удаляет неиспользуемые файлы и старые обновления Windows.</value>
   </data>
   <data name="TaskScheduler_WindowsCleanup_Description" xml:space="preserve">
     <value>Очистка неиспользуемых файлов и обновлений Windows с помощью встроенной программы "Очистка диска". Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
@@ -1784,7 +2253,8 @@
     <value>Создать запланированное задание `SoftwareDistribution`</value>
   </data>
   <data name="UIModel_SoftwareDistributionTask_Description" xml:space="preserve">
-    <value>Создать в папке Sophia Планировщика заданий задание `SoftwareDistribution` для очистки папки `%SystemRoot%\SoftwareDistribution\Download`, куда скачиваются файлы установки обновлений Windows. Задание ждет завершения работы службы Центра обновления Windows. Оно выполняется каждые 90 дней и по завершении показывает стандартное уведомление Windows.</value>
+    <value>Задание `SoftwareDistribution` появится в папке Sophia Планировщика заданий. Каждые 90 дней оно очищает папку `%SystemRoot%\SoftwareDistribution\Download`, куда Windows скачивает обновления, и показывает уведомление.
+Если Центр обновления Windows работает, задание ждет, пока он закончит.</value>
   </data>
   <data name="TaskScheduler_SoftwareDistribution_Description" xml:space="preserve">
     <value>Очистка папки кэша обновлений Windows "{1}". Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
@@ -1796,7 +2266,7 @@
     <value>Создать запланированное задание `Temp`</value>
   </data>
   <data name="UIModel_TempTask_Description" xml:space="preserve">
-    <value>Создать в папке Sophia Планировщика заданий задание `Temp` для очистки папки `%TEMP%`. Удаляются только файлы старше одного дня. Задание выполняется каждые 60 дней и по завершении показывает стандартное уведомление Windows.</value>
+    <value>Задание `Temp` появится в папке Sophia Планировщика заданий. Каждые 60 дней оно удаляет из папки `%TEMP%` файлы старше одного дня и показывает уведомление.</value>
   </data>
   <data name="TaskScheduler_TempTask_Description" xml:space="preserve">
     <value>Очистка временной папки "{1}" (%TEMP%). Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
@@ -1823,7 +2293,7 @@
     <value>Включить песочницу для Microsoft Defender</value>
   </data>
   <data name="UIModel_DefenderSandbox_Description" xml:space="preserve">
-    <value>Запуск Microsoft Defender в песочнице гарантирует, что в маловероятном случае взлома вредоносные действия останутся в изолированной среде и не затронут остальную систему. Необходима перезагрузка.</value>
+    <value>Microsoft Defender будет работать в изолированной среде. Если его взломают, остальная система не пострадает. Необходима перезагрузка.</value>
   </data>
   <data name="UIModel_EventViewerCustomView_Title" xml:space="preserve">
     <value>Создать настраиваемое представление `Создание процесса` в Просмотре событий</value>
@@ -1847,13 +2317,14 @@
     <value>Отмечать файлы, скачанные из интернета, как небезопасные</value>
   </data>
   <data name="UIModel_SaveZoneInformation_Description" xml:space="preserve">
-    <value>Диспетчер вложений входит в состав Windows и защищает компьютер от небезопасных файлов, скачанных из интернета. Если Диспетчер вложений считает вложение небезопасным, он не дает открыть файл (блокирует его) или предупреждает перед открытием. Метаданные сохраняются в альтернативном потоке данных (ADS). Чтобы разблокировать скачанный файл вручную, щелкните его правой кнопкой мыши, выберите `Свойства` и нажмите `Разблокировать`.</value>
+    <value>Диспетчер вложений Windows помечает файлы, скачанные из интернета: предупреждает перед их открытием или блокирует небезопасные.
+Чтобы разблокировать один файл вручную, щелкните его правой кнопкой мыши, выберите `Свойства` и нажмите `Разблокировать`.</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Title" xml:space="preserve">
     <value>Настроить DNS с использованием DNS-over-HTTPS</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Description" xml:space="preserve">
-    <value>DNS-over-HTTPS шифрует DNS-запросы, поэтому другие участники сети не могут увидеть, какие сайты вы открываете, или подменить ответы. DNS-серверы выбранного поставщика назначаются используемому сейчас сетевому адаптеру. [Подробнее о клиенте DNS-over-HTTPS в Windows](https://learn.microsoft.com/ru-ru/windows-server/networking/dns/doh-client-support)</value>
+    <value>DNS-over-HTTPS шифрует DNS-запросы, поэтому другие участники сети не могут их прочитать или подменить ответы. DNS-серверы выбранного поставщика назначаются используемому сейчас сетевому адаптеру. [Подробнее о клиенте DNS-over-HTTPS в Windows](https://learn.microsoft.com/ru-ru/windows-server/networking/dns/doh-client-support)</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Title_1" xml:space="preserve">
     <value>Cloudflare DNS</value>
@@ -1898,7 +2369,8 @@
     <value>Настроить поведение контроля учетных записей (UAC)</value>
   </data>
   <data name="UIModel_AdminApprovalMode_Description" xml:space="preserve">
-    <value>Когда контроль учетных записей (UAC) включен, Windows запрашивает согласие или учетные данные локального администратора перед запуском программы или задачи, которой нужен полный маркер доступа администратора. Этот запрос не дает вредоносным программам незаметно установиться или запуститься. С параметром `Никогда не уведомлять` приложения могут вносить изменения в компьютер, не спрашивая вас, поэтому такая защита отключается. Не рекомендуется.</value>
+    <value>Контроль учетных записей (UAC) спрашивает разрешения, прежде чем программа получит права администратора. Так вредоносная программа не может незаметно установиться или запуститься.
+С параметром `Никогда не уведомлять` этой защиты нет. Не рекомендуется.</value>
   </data>
   <data name="UIModel_AdminApprovalMode_Title_1" xml:space="preserve">
     <value>Уведомлять только при попытках приложений внести изменения в компьютер</value>
@@ -1940,7 +2412,7 @@
     <value>Wisely</value>
   </data>
   <data name="SettingsPage_ReportBug.Text" xml:space="preserve">
-    <value>Нашли ошибку? Сообщите нам!</value>
+    <value>Есть вопрос или нашли ошибку? Напишите нам!</value>
   </data>
   <data name="App_Website.Text" xml:space="preserve">
     <value>Сайт</value>
@@ -2017,6 +2489,9 @@
   <data name="Dialog_Restore_Text" xml:space="preserve">
     <value>Windows сразу перезагрузится и вернет системные файлы, реестр, установленные программы и драйверы в состояние на момент создания точки. Личные файлы не изменяются. Сначала сохраните работу в других программах.</value>
   </data>
+  <data name="Dialog_Restore_Apps" xml:space="preserve">
+    <value>После восстановления приложения из Microsoft Store, например Терминал или Paint, могут не открыться с первого раза. Запустите их еще раз: так ведет себя сама Windows.</value>
+  </data>
   <data name="Dialog_Restore_Restart" xml:space="preserve">
     <value>Восстановить и перезагрузить</value>
   </data>
@@ -2056,6 +2531,54 @@
   <data name="SettingsPage_HideChanges.Content" xml:space="preserve">
     <value>Не показывать список изменений после обновления</value>
   </data>
+  <data name="SettingsPage_PageNotes.Header" xml:space="preserve">
+    <value>Подсказки на страницах</value>
+  </data>
+  <data name="SettingsPage_PageNotes.Description" xml:space="preserve">
+    <value>Окна, которые при первом открытии страницы объясняют, как работают параметры, список приложений UWP и обслуживание Windows.</value>
+  </data>
+  <data name="SettingsPage_ShowPageNotes.Content" xml:space="preserve">
+    <value>Показывать</value>
+  </data>
+  <data name="SystemPage_UpdateRepair.Header" xml:space="preserve">
+    <value>Починка обновлений Windows</value>
+  </data>
+  <data name="SystemPage_UpdateRepair.Description" xml:space="preserve">
+    <value>Починить Центр обновления Windows, если он не находит обновления или не может их установить.</value>
+  </data>
+  <data name="SystemPage_UpdateRepairButton.Content" xml:space="preserve">
+    <value>Починить</value>
+  </data>
+  <data name="SettingsPage_Insider.Header" xml:space="preserve">
+    <value>Программа предварительной оценки Windows</value>
+  </data>
+  <data name="SettingsPage_Insider.Description" xml:space="preserve">
+    <value>Починить вход в программу, если ее страницы нет в параметрах Windows или она не дает присоединиться.</value>
+  </data>
+  <data name="Button_OpenWindowsInsider.Content" xml:space="preserve">
+    <value>Открыть страницу программы</value>
+  </data>
+  <data name="Button_RepairInsider.Content" xml:space="preserve">
+    <value>Починить</value>
+  </data>
+  <data name="Dialog_Insider_Title" xml:space="preserve">
+    <value>Починить вход в Программу предварительной оценки Windows?</value>
+  </data>
+  <data name="Dialog_Insider_Text" xml:space="preserve">
+    <value>Программа удалит политики, которые запрещают предварительные сборки или закрепляют версию Windows, включит необязательные диагностические данные и службу телеметрии (DiagTrack) и сбросит параметры предварительной оценки на этом устройстве.</value>
+  </data>
+  <data name="Dialog_Insider_Leaves" xml:space="preserve">
+    <value>Устройство, которое участвует в программе, выйдет из нее: присоединитесь заново в параметрах Windows. Параметры, выбранные в программе, но не примененные, будут сброшены.</value>
+  </data>
+  <data name="SettingsPage_InsiderRepaired.Message" xml:space="preserve">
+    <value>Вход в Программу предварительной оценки Windows починен. Откройте страницу программы и присоединитесь. Если страница не изменилась, перезагрузите компьютер.</value>
+  </data>
+  <data name="SettingsPage_InsiderNotRepaired.Message" xml:space="preserve">
+    <value>Не удалось полностью починить вход в Программу предварительной оценки Windows. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="Panel_Status_RepairingInsider" xml:space="preserve">
+    <value>Починка входа в Программу предварительной оценки Windows</value>
+  </data>
   <data name="SettingsPage_Reset.Header" xml:space="preserve">
     <value>Параметры Windows по умолчанию</value>
   </data>
@@ -2065,6 +2588,45 @@
   <data name="Button_ResetToDefaults.Content" xml:space="preserve">
     <value>Сбросить</value>
   </data>
+  <data name="SettingsPage_LastApply.Header" xml:space="preserve">
+    <value>Отменить последнее применение</value>
+  </data>
+  <data name="SettingsPage_LastApply_Text" xml:space="preserve">
+    <value>{0}. Применено: {1}, можно вернуть: {2}. Будут выбраны значения, которые были до этого. Удаленные приложения, установки и действия не отменяются.</value>
+  </data>
+  <data name="Button_UndoLastApply.Content" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="Preset_LastApply.Text" xml:space="preserve">
+    <value>Прежние значения</value>
+  </data>
+  <data name="Preset_Report_ProOnly" xml:space="preserve">
+    <value>В бесплатной редакции параметру Pro можно вернуть только значение Windows по умолчанию</value>
+  </data>
+  <data name="Dialog_SystemStop_Title" xml:space="preserve">
+    <value>Windows остановилась после применения параметров</value>
+  </data>
+  <data name="Dialog_SystemStop_StopError" xml:space="preserve">
+    <value>Параметры были применены {0}. После этого Windows остановилась с ошибкой {1} (синий экран) и перезагрузилась.</value>
+  </data>
+  <data name="Dialog_SystemStop_PowerLoss" xml:space="preserve">
+    <value>Параметры были применены {0}. После этого Windows неожиданно выключилась: она зависла и была выключена кнопкой питания, или пропало питание.</value>
+  </data>
+  <data name="Dialog_SystemStop_Count" xml:space="preserve">
+    <value>Таких остановок после применения: {0}.</value>
+  </data>
+  <data name="Dialog_SystemStop_Unfinished" xml:space="preserve">
+    <value>Применение тогда прервалось: часть параметров могла не примениться.</value>
+  </data>
+  <data name="Dialog_SystemStop_Advice" xml:space="preserve">
+    <value>Причиной могут быть эти параметры, а также драйвер или обновление Windows. Если Windows остановится снова, выберите прежние значения и примените их или верните Windows к точке восстановления на странице «{0}».</value>
+  </data>
+  <data name="Dialog_SystemStop_AdviceNoUndo" xml:space="preserve">
+    <value>Причиной могут быть эти параметры, а также драйвер или обновление Windows. Если Windows остановится снова, верните ее к точке восстановления на странице «{0}».</value>
+  </data>
+  <data name="Dialog_SystemStop_Undo" xml:space="preserve">
+    <value>Выбрать прежние значения</value>
+  </data>
   <data name="Dialog_Reset_Title" xml:space="preserve">
     <value>Сбросить параметры к значениям Windows по умолчанию?</value>
   </data>
@@ -2072,7 +2634,7 @@
     <value>Параметров, отличающихся от чистой Windows: {0}. Им будут возвращены значения по умолчанию.</value>
   </data>
   <data name="Dialog_Reset_Kept" xml:space="preserve">
-    <value>Удаленные UWP-приложения, установленные компоненты, приложения по умолчанию, схема электропитания, метод ввода и расположение пользовательских папок останутся как есть.</value>
+    <value>Удаленные UWP-приложения, установленные компоненты и приложения по умолчанию останутся как есть. OneDrive будет установлен, если его нет на этом ПК. Пользовательские папки получат расположение по умолчанию, файлы в них не переносятся.</value>
   </data>
   <data name="Dialog_Reset_Nothing" xml:space="preserve">
     <value>У всех параметров уже значения чистой Windows.</value>
@@ -2094,9 +2656,6 @@
   </data>
   <data name="AppTeam_Tester.Text" xml:space="preserve">
     <value>QA &amp; QC: Yevhenii "lowlif3" Zabronskyi, Dmitry Nefedov</value>
-  </data>
-  <data name="AppTeam_Supporter.Text" xml:space="preserve">
-    <value>Financial &amp; Moral Support: David "BenchTweakGaming" Nguyen</value>
   </data>
   <data name="AppTeam_Promoter.Text" xml:space="preserve">
     <value>Product promotion: Pavel "Negative" Shovkun</value>
@@ -2199,6 +2758,9 @@
   </data>
   <data name="Panel_Status_RestartingToRestore" xml:space="preserve">
     <value>Windows перезагружается для восстановления системы</value>
+  </data>
+  <data name="Panel_Status_RestorePending" xml:space="preserve">
+    <value>Windows не перезагрузилась. Перезагрузите ее, чтобы восстановить систему.</value>
   </data>
   <data name="Panel_RestorePointFailure.Message" xml:space="preserve">
     <value>Не удалось создать точку восстановления, поэтому параметры не применены. Подробности смотрите в файле журнала.</value>
@@ -2308,11 +2870,14 @@
   <data name="UIModel_Notice_SetByAnotherSetting" xml:space="preserve">
     <value>Значение задает выбранный вами параметр "{0}". Отмените его выбор, чтобы изменить этот параметр.</value>
   </data>
+  <data name="UIModel_Notice_ReturnedByUndo" xml:space="preserve">
+    <value>Значение такое же, каким было до применения параметра "{0}". Отмените его выбор, чтобы изменить этот параметр.</value>
+  </data>
   <data name="UIModel_Exception_ActiveNetworkAdapterNotFound" xml:space="preserve">
     <value>Не удалось определить используемый сетевой адаптер: активное сетевое подключение не найдено. Подключитесь к сети.</value>
   </data>
   <data name="UIModel_Exception_DnsServerNotResponding" xml:space="preserve">
-    <value>Сервер DNS-over-HTTPS "{0}" не отвечает. Восстановлены DNS-серверы по умолчанию.</value>
+    <value>Сервер DNS-over-HTTPS "{0}" не отвечает. Возвращены DNS-серверы, которые работали до этого.</value>
   </data>
   <data name="Panel_ProPage.Title" xml:space="preserve">
     <value>SophiApp Pro</value>
@@ -2348,7 +2913,7 @@
     <value>Редакция Pro</value>
   </data>
   <data name="License_Details_Free" xml:space="preserve">
-    <value>Страницы «Система», «UWP | Игры» и «Планировщик заданий», пресеты и запуск из командной строки входят в редакцию Pro.</value>
+    <value>Страницы «Система», «UWP-приложения», «Игры» и «Обслуживание Windows», пресеты и запуск из командной строки входят в редакцию Pro.</value>
   </data>
   <data name="License_Details_Pro" xml:space="preserve">
     <value>Обновления до {0}. Версии, выпущенные до этого дня, остаются в редакции Pro навсегда.</value>
@@ -2366,12 +2931,11 @@
     <value>Файл лицензии на этом ПК не читается. Введите ключ заново или восстановите покупку.</value>
   </data>
   <data name="License_Details_UnknownKey" xml:space="preserve">
-    <value>Файл лицензии подписан ключом, которого в этой версии программы нет. При запуске с доступом в интернет программа сама получает новый файл с сервера лицензий. Если это не помогло, установите последнюю версию программы.</value>
+    <value>Эта версия программы не может проверить подпись файла лицензии. При запуске с доступом в интернет программа сама получает новый файл с сервера лицензий. Если это не помогло, установите последнюю версию программы.</value>
   </data>
   <data name="License_Details_DeviceUnknown" xml:space="preserve">
     <value>Windows не сообщила номера оборудования этого ПК, поэтому файл лицензии не проверен. Перезапустите программу.</value>
   </data>
-
   <data name="License_Outcome_Done" xml:space="preserve">
     <value>Готово.</value>
   </data>
@@ -2393,14 +2957,21 @@
   <data name="License_Outcome_ServerError" xml:space="preserve">
     <value>Сервер лицензий дал ответ, который программа не понимает. Повторите попытку позже или обновите программу.</value>
   </data>
+  <data name="License_Outcome_UnknownKey" xml:space="preserve">
+    <value>Эта версия программы не может проверить подпись лицензии, полученной с сервера. Установите последнюю версию программы и повторите попытку.</value>
+  </data>
   <data name="License_Outcome_NotSaved" xml:space="preserve">
     <value>Не удалось записать файл лицензии в папку программы. Перенесите программу в папку, куда разрешена запись.</value>
   </data>
   <data name="License_Outcome_NotAvailable" xml:space="preserve">
     <value>В этой сборке программы активировать лицензию пока нельзя.</value>
   </data>
+  <data name="License_Outcome_DeviceUnknown" xml:space="preserve">
+    <value>Windows не сообщила номера оборудования этого ПК, поэтому у программы нет кода ПК для лицензии. Перезапустите программу и повторите попытку.</value>
+  </data>
   <data name="License_Notice_Activated" xml:space="preserve">
-    <value>Редакция Pro активирована. Спасибо за покупку! Лицензия лежит в файле License.json рядом с программой: новые версии программы кладите в эту же папку. Pro работает и без интернета, но через месяц после оплаты, а потом хотя бы раз в 90 дней программу нужно запустить с интернетом, чтобы сверить лицензию.</value>
+    <value>Редакция Pro активирована. Спасибо за покупку! Новые версии программы кладите в эту же папку: лицензия лежит в ней в файле License.json.
+Pro работает и без интернета, но через месяц после оплаты, а потом хотя бы раз в 90 дней запускайте программу с интернетом, чтобы сверить лицензию.</value>
   </data>
   <data name="License_Notice_Released" xml:space="preserve">
     <value>Лицензия убрана с этого ПК. Ее ключ можно активировать на другом.</value>
@@ -2423,11 +2994,17 @@
   <data name="License_Upgrade_Presets" xml:space="preserve">
     <value>Пресеты входят в редакцию Pro: готовые, свои из файла и сохранение текущих параметров в файл.</value>
   </data>
+  <data name="License_Upgrade_Cleanup" xml:space="preserve">
+    <value>Удаление найденного входит в редакцию Pro. Поиск и список доступны в любой редакции.</value>
+  </data>
+  <data name="License_Upgrade_GameConfig" xml:space="preserve">
+    <value>Исправление конфига входит в редакцию Pro. Проверка и список доступны в любой редакции.</value>
+  </data>
   <data name="License_Upgrade_Has" xml:space="preserve">
-    <value>В редакции Pro есть страницы «Система», «UWP | Игры» и «Планировщик заданий», пресеты и применение пресетов из командной строки.</value>
+    <value>В редакции Pro есть страницы «Система», «UWP-приложения», «Игры» и «Обслуживание Windows», пресеты и применение пресетов из командной строки.</value>
   </data>
   <data name="License_Upgrade_Terms" xml:space="preserve">
-    <value>Одна покупка, без подписки. Одна лицензия — один ПК; для нескольких ПК покупают несколько лицензий и получают один ключ на все. В лицензию входит год обновлений, и каждая версия, выпущенная за этот год, остается в редакции Pro навсегда.</value>
+    <value>Одна покупка, без подписки. Одна лицензия — один ПК, для нескольких ПК вы получите один ключ на все. В лицензию входит год обновлений. Версии, выпущенные за этот год, остаются в редакции Pro навсегда.</value>
   </data>
   <data name="License_Upgrade_Reset" xml:space="preserve">
     <value>В бесплатной редакции эти параметры всегда можно вернуть к значениям Windows по умолчанию: по одному на их страницах или все сразу в настройках программы.</value>
@@ -2442,13 +3019,13 @@
     <value>Введите ключ из письма, полученного после покупки. Требуется соединение с интернетом.</value>
   </data>
   <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
-    <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
+    <value>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</value>
   </data>
   <data name="License_Key_Box.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Ключ лицензии</value>
   </data>
   <data name="License_Key_Sent.Text" xml:space="preserve">
-    <value>Чтобы активировать лицензию, программа отправляет на сервер лицензий ключ, свою версию и код этого ПК. Код — это хеш номеров оборудования: восстановить их по нему нельзя. Больше ничего не отправляется.</value>
+    <value>Чтобы активировать лицензию, программа отправляет на сервер лицензий ключ, свою версию и два кода этого ПК. Коды считаются как хеши номеров оборудования: восстановить их по ним нельзя. Больше ничего не отправляется.</value>
   </data>
   <data name="License_Key_Restore.Content" xml:space="preserve">
     <value>На этом ПК уже была лицензия: восстановить без ключа</value>
@@ -2505,7 +3082,7 @@
     <value>Ключ потерян: прислать новый на почту</value>
   </data>
   <data name="License_Key_LostText.Text" xml:space="preserve">
-    <value>Введите адрес, который указали при покупке. На сервер лицензий уйдет только он. Новый ключ придет на этот адрес, а прежний перестанет действовать. Активированные ПК продолжат работать.</value>
+    <value>Введите адрес, который указали при покупке. На сервер лицензий уйдет только он. Новый ключ придет на этот адрес. Прежний действует, пока вы не активируете ПК новым. Активированные ПК продолжат работать.</value>
   </data>
   <data name="License_Key_Email.PlaceholderText" xml:space="preserve">
     <value>name@example.com</value>
@@ -2525,7 +3102,6 @@
   <data name="License_Details_CheckDue" xml:space="preserve">
     <value>Лицензию пора сверить с сервером лицензий, а связаться с ним не удалось. Пока связи нет, программа работает как бесплатная. Подключитесь к интернету и перезапустите программу: лицензия вернется сама.</value>
   </data>
-
   <data name="Dialog_ReleaseLicense_Title" xml:space="preserve">
     <value>Убрать лицензию с этого ПК?</value>
   </data>
@@ -2536,7 +3112,7 @@
     <value>Пресеты входят в редакцию Pro, а на этом ПК нет лицензии для этой версии. Ничего не применено. Активируйте лицензию в настройках программы или аргументом -LicenseKey. Пресет Default, который возвращает параметры к значениям Windows по умолчанию, работает без лицензии.</value>
   </data>
   <data name="CommandLine_PresetPro" xml:space="preserve">
-    <value>Для пресетов нужна редакция Pro; без лицензии применяется только пресет Default, а для любого другого код выхода равен {0}.</value>
+    <value>Для пресетов нужна редакция Pro. Без лицензии работает только пресет Default, с любым другим программа вернет код завершения {0}.</value>
   </data>
   <data name="OsRequirements_NewAppVersionFound_Licensed" xml:space="preserve">
     <value>Ваша лицензия действует и для новой версии: на этом ПК она тоже будет работать в редакции Pro.</value>
@@ -2548,7 +3124,8 @@
     <value>Обновления по вашей лицензии закончились {0}. Если новая версия выпущена позже, с этой лицензией она работает как бесплатная.</value>
   </data>
   <data name="OsRequirements_NewAppVersionNotCovered_2.Text" xml:space="preserve">
-    <value>Версия, которая у вас сейчас, остается в редакции Pro навсегда. Нажмите «Остаться на этой версии», чтобы продолжить работу в ней. Чтобы новая версия тоже работала в редакции Pro, купите еще год обновлений и введите новый ключ в настройках программы: в этой версии или в новой.</value>
+    <value>Ваша версия остается в редакции Pro навсегда. Чтобы продолжить работу в ней, нажмите «Остаться на этой версии».
+Чтобы и новая версия работала в редакции Pro, купите еще год обновлений. Ключ останется прежним.</value>
   </data>
   <data name="OsRequirements_NewAppVersionKept" xml:space="preserve">
     <value>Доступна SophiApp for Windows {0}. Ваша лицензия на нее не действует, поэтому вы остаетесь на этой версии. Еще год обновлений можно купить в настройках программы.</value>
@@ -2572,20 +3149,19 @@
     <value>Доступна SophiApp for Windows {0}, но она выпущена после окончания ваших обновлений. Эта версия остается в редакции Pro; для новой нужен еще год обновлений.</value>
   </data>
   <data name="License_Upgrade_Checks" xml:space="preserve">
-    <value>Обе редакции при запуске проверяют Windows одинаково, и лицензия эти проверки не отключает. Ключ занимает ПК только после того, как программа на нем запустилась, поэтому сначала запустите бесплатную редакцию на каждом ПК, для которого покупаете лицензию. Если Windows позже будет повреждена, программа не запустится, пока Windows не исправят, а лицензия останется за этим ПК.</value>
+    <value>Перед покупкой запустите бесплатную редакцию на каждом ПК, для которого нужна лицензия: обе редакции проверяют Windows одинаково. Если Windows позже будет повреждена, программа не запустится, пока ее не исправят, а лицензия останется за этим ПК.</value>
   </data>
   <data name="CommandLine_LicenseKeyPlaceholder" xml:space="preserve">
     <value>ключ</value>
   </data>
   <data name="CommandLine_LicenseKey" xml:space="preserve">
-    <value>Активирует лицензию на этом ПК ключом из письма о покупке. Один ключ работает на стольких ПК, на сколько куплена лицензия, и каждый ПК занимает одно место. Требуется соединение с интернетом.</value>
-
+    <value>Активирует лицензию на этом ПК. Ключ указан в письме о покупке и работает на стольких ПК, на сколько куплена лицензия. Требуется соединение с интернетом.</value>
   </data>
   <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
-    <value>Ключ используется после того, как пройдены проверки при запуске: ПК, на котором программа не запускается, места не занимает. Пресеты той же командной строки применяются после этого.</value>
+    <value>Ключ отправляется только после проверок при запуске, поэтому ПК, на котором программа не работает, лицензию не займет. Если указаны и пресеты, они применяются после активации.</value>
   </data>
   <data name="CommandLine_LicenseKeyClose" xml:space="preserve">
-    <value>С {0} и без пресетов программа закрывается, как только ключ обработан. Код завершения 0 — лицензия активирована, {1} — нет; причина записана в журнале.</value>
+    <value>Если указать {0} без пресетов, программа закроется сразу после проверки ключа. Код завершения: 0 — лицензия активирована, {1} — не активирована, причина указана в журнале.</value>
   </data>
   <data name="License_Upgrade_EnterKey" xml:space="preserve">
     <value>Ввести ключ</value>
@@ -2604,6 +3180,47 @@
   </data>
   <data name="Button_Close.Content" xml:space="preserve">
     <value>Закрыть</value>
+  </data>
+  <data name="SettingsPage_Trademarks.Text" xml:space="preserve">
+    <value>Team Sophia не связана с компаниями, продукты которых названы в программе. Названия и логотипы нужны только для того, чтобы обозначить эти продукты.
+
+Microsoft, Windows, Azure, Copilot, DirectX, Microsoft 365, Microsoft Edge, .NET, OneDrive, PowerShell, Visual Studio, Windows Subsystem for Linux (WSL), Xbox и их логотипы являются товарными знаками группы компаний Microsoft.
+GitHub и логотип GitHub являются товарными знаками GitHub, Inc.
+LinkedIn и логотип LinkedIn являются товарными знаками LinkedIn Corporation.
+AMD, Radeon, FidelityFX и логотип AMD являются товарными знаками Advanced Micro Devices, Inc.
+Intel и логотип Intel являются товарными знаками Intel Corporation или ее дочерних компаний.
+NVIDIA, G-SYNC и логотип NVIDIA являются товарными знаками NVIDIA Corporation.
+Qualcomm является товарным знаком Qualcomm Incorporated.
+Realtek является товарным знаком Realtek Semiconductor Corp.
+Counter-Strike и Steam являются товарными знаками Valve Corporation.
+Easy Anti-Cheat является товарным знаком Epic Games, Inc.
+Adobe, Acrobat и логотип Acrobat являются товарными знаками Adobe Inc.
+Firefox, Thunderbird и их логотипы являются товарными знаками Mozilla Foundation.
+Brave и логотип Brave являются товарными знаками Brave Software, Inc.
+Google и логотип Google являются товарными знаками Google LLC.
+Cloudflare и логотип Cloudflare являются товарными знаками Cloudflare, Inc.
+OpenDNS и логотип OpenDNS являются товарными знаками Cisco Technology, Inc.
+AdGuard и логотип AdGuard являются товарными знаками Adguard Software Limited.
+Quad9 и логотип Quad9 являются товарными знаками Quad9 Foundation.
+Discord и логотип Discord являются товарными знаками Discord Inc.
+Telegram и логотип Telegram являются товарными знаками Telegram FZ-LLC.
+Linux® является зарегистрированным товарным знаком Linus Torvalds в США и других странах.
+Ubuntu и логотип Ubuntu являются товарными знаками Canonical Ltd.
+Debian и логотип Debian являются товарными знаками Software in the Public Interest, Inc.
+Fedora и логотип Fedora являются товарными знаками Red Hat, Inc.
+SUSE, openSUSE и их логотипы являются товарными знаками SUSE LLC или ее аффилированных компаний.
+AlmaLinux и логотип AlmaLinux являются товарными знаками AlmaLinux OS Foundation.
+Arch Linux и логотип Arch Linux являются товарными знаками Levente Polyák и Judd Vinet.
+Kali Linux и логотип Kali Linux являются товарными знаками OffSec Services Limited.
+Wi-Fi® является зарегистрированным товарным знаком Wi-Fi Alliance.
+
+Остальные названия и логотипы являются товарными знаками их владельцев.</value>
+  </data>
+  <data name="SettingsPage_TrademarksCard.Header" xml:space="preserve">
+    <value>Товарные знаки</value>
+  </data>
+  <data name="SettingsPage_TrademarksCard.Description" xml:space="preserve">
+    <value>Кому принадлежат названия и логотипы в программе</value>
   </data>
   <data name="SettingsPage_Legal.Header" xml:space="preserve">
     <value>Правовая информация</value>
@@ -2668,9 +3285,6 @@
   <data name="DiagnosticTask_MapsToastTask" xml:space="preserve">
     <value>Показывает уведомления, связанные с картами.</value>
   </data>
-  <data name="DiagnosticTask_MapsUpdateTask" xml:space="preserve">
-    <value>Проверяет обновления карт, загруженных для автономного использования. Если отключить задание, Windows не будет сообщать об обновленных картах.</value>
-  </data>
   <data name="PowerPlan_Balanced" xml:space="preserve">
     <value>Сбалансированная</value>
   </data>
@@ -2682,5 +3296,472 @@
   </data>
   <data name="PowerPlan_UltimatePerformance" xml:space="preserve">
     <value>Максимальная производительность</value>
+  </data>
+  <data name="NavigationItem_Gaming.Content" xml:space="preserve">
+    <value>Игры</value>
+  </data>
+  <data name="Preset_CS2.Text" xml:space="preserve">
+    <value>Counter-Strike 2</value>
+  </data>
+  <data name="PresetsDialog_CS2.Text" xml:space="preserve">
+    <value>Параметры Windows для этой игры: видеокарта, игровой режим, мышь и меньше работы в фоне.</value>
+  </data>
+  <data name="SettingsGroup_AllGames" xml:space="preserve">
+    <value>Все игры</value>
+  </data>
+  <data name="SettingsGroup_CS2" xml:space="preserve">
+    <value>Counter-Strike 2</value>
+  </data>
+  <data name="UIModel_CS2GraphicsCard_Title" xml:space="preserve">
+    <value>Запускать Counter-Strike 2 на производительной видеокарте</value>
+  </data>
+  <data name="UIModel_CS2GraphicsCard_Description" xml:space="preserve">
+    <value>Важно для ПК с двумя видеокартами, чаще всего это ноутбуки: Windows не запустит игру на слабой из них. На ПК с одной видеокартой ничего не изменится.</value>
+  </data>
+  <data name="UIModel_CS2FullscreenOptimizations_Title" xml:space="preserve">
+    <value>Включить оптимизацию во весь экран для Counter-Strike 2</value>
+  </data>
+  <data name="UIModel_CS2FullscreenOptimizations_Description" xml:space="preserve">
+    <value>С оптимизацией Windows быстрее переключается между игрой во весь экран и другими окнами. Отключайте ее, только если игра в полноэкранном режиме идет рывками: на большинстве ПК разницы нет.</value>
+  </data>
+  <data name="GameConfig_Title.Text" xml:space="preserve">
+    <value>Проверка конфига игры</value>
+  </data>
+  <data name="GameConfig_Description.Text" xml:space="preserve">
+    <value>Ищет в autoexec.cfg и в файлах, которые он запускает, команды, которых в Counter-Strike 2 нет: старые из CS:GO и опечатки. Без вашего подтверждения ничего не меняется.</value>
+  </data>
+  <data name="GameConfig_Check" xml:space="preserve">
+    <value>Проверить</value>
+  </data>
+  <data name="GameConfig_CheckAgain" xml:space="preserve">
+    <value>Проверить снова</value>
+  </data>
+  <data name="GameConfig_Found" xml:space="preserve">
+    <value>Команд, которых в игре нет: {0}. Проверено файлов: {1}.</value>
+  </data>
+  <data name="GameConfig_NothingFound" xml:space="preserve">
+    <value>Таких команд нет. Проверено файлов: {0}.</value>
+  </data>
+  <data name="GameConfig_NoFile" xml:space="preserve">
+    <value>В папке игры нет файла autoexec.cfg, проверять нечего.</value>
+  </data>
+  <data name="GameConfig_NotInstalled" xml:space="preserve">
+    <value>Counter-Strike 2 на этом ПК не найдена.</value>
+  </data>
+  <data name="GameConfig_Place" xml:space="preserve">
+    <value>{0}, строка {1}</value>
+  </data>
+  <data name="GameConfig_Changed" xml:space="preserve">
+    <value>Файл изменился после проверки, поэтому ничего не исправлено. Проверьте его снова.</value>
+  </data>
+  <data name="GameConfig_Dialog.Text" xml:space="preserve">
+    <value>Анализ конфига</value>
+  </data>
+  <data name="GameConfig_Hint.Text" xml:space="preserve">
+    <value>Отмеченные команды будут удалены или заменены новыми. Копия прежнего файла останется рядом с ним.</value>
+  </data>
+  <data name="GameConfig_All.Content" xml:space="preserve">
+    <value>Выбрать все</value>
+  </data>
+  <data name="GameConfig_Summary" xml:space="preserve">
+    <value>Заменить: {0} · Удалить: {1} · Неизвестные: {2}</value>
+  </data>
+  <data name="GameConfig_Apply" xml:space="preserve">
+    <value>Исправить ({0})</value>
+  </data>
+  <data name="GameConfig_Cancel" xml:space="preserve">
+    <value>Ничего не менять</value>
+  </data>
+  <data name="GameConfig_Replace" xml:space="preserve">
+    <value>Заменить на {0}</value>
+  </data>
+  <data name="GameConfig_Delete" xml:space="preserve">
+    <value>Удалить: в Counter-Strike 2 такой команды нет</value>
+  </data>
+  <data name="GameConfig_Double" xml:space="preserve">
+    <value>Удалить: новая команда {0} уже есть в конфиге</value>
+  </data>
+  <data name="GameConfig_NoValue" xml:space="preserve">
+    <value>Удалить: вместо нее теперь {0}, значение задайте сами</value>
+  </data>
+  <data name="GameConfig_Unknown" xml:space="preserve">
+    <value>Игра не знает этой команды. Возможно, это опечатка</value>
+  </data>
+  <data name="GameConfig_Done" xml:space="preserve">
+    <value>Удалено команд: {0}, заменено: {1}. Прежний файл: {2}.</value>
+  </data>
+  <data name="GameConfig_NotRead" xml:space="preserve">
+    <value>Не удалось прочитать файлы конфига. Возможно, они открыты в другой программе.</value>
+  </data>
+  <data name="GameConfig_NotWritten" xml:space="preserve">
+    <value>Не удалось изменить файл: он доступен только для чтения или открыт в другой программе.</value>
+  </data>
+  <data name="GameLaunch_Title.Text" xml:space="preserve">
+    <value>Параметры запуска</value>
+  </data>
+  <data name="GameLaunch_Description.Text" xml:space="preserve">
+    <value>Выберите параметры, скопируйте строку и вставьте ее в Steam: правой кнопкой по игре, затем «Свойства» &gt; «Общие» &gt; «Параметры запуска». Сами по себе они не повышают FPS.</value>
+  </data>
+  <data name="GameLaunch_Fullscreen" xml:space="preserve">
+    <value>Запускает игру в полноэкранном режиме.</value>
+  </data>
+  <data name="GameLaunch_Console" xml:space="preserve">
+    <value>Включает консоль разработчика.</value>
+  </data>
+  <data name="GameLaunch_FpsMax" xml:space="preserve">
+    <value>Снимает ограничение частоты кадров. Не добавляйте, если ограничиваете ее сами, например для G-SYNC.</value>
+  </data>
+  <data name="GameLaunch_Exec" xml:space="preserve">
+    <value>Выполняет ваш autoexec.cfg при запуске игры.</value>
+  </data>
+  <data name="GameLaunch_Copy.Content" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="GameLaunch_Useless.Text" xml:space="preserve">
+    <value>Параметры -tickrate 128, +mat_queue_mode 2, +cl_forcepreload 1 и +cl_updaterate 128 из гайдов в Counter-Strike 2 не действуют.
+Не добавляйте -threads: с ним FPS часто ниже. Не добавляйте и -allow_third_party_software: он отключает доверенный режим игры.</value>
+  </data>
+  <data name="UIModel_GameMode_Title" xml:space="preserve">
+    <value>Включить игровой режим</value>
+  </data>
+  <data name="UIModel_GameMode_Description" xml:space="preserve">
+    <value>Пока идет игра, Windows отдает ей больше ресурсов ПК, чем фоновым программам, не устанавливает драйверы через Центр обновления и не просит перезагрузиться. Частота кадров становится ровнее, а не выше.</value>
+  </data>
+  <data name="UIModel_Transparency_Title" xml:space="preserve">
+    <value>Эффекты прозрачности</value>
+  </data>
+  <data name="UIModel_Transparency_Description" xml:space="preserve">
+    <value>Сквозь панель задач, меню «Пуск» и некоторые окна видно то, что под ними. На ПК со слабой видеокартой эффекты лучше отключить.</value>
+  </data>
+  <data name="UIModel_WindowAnimation_Title" xml:space="preserve">
+    <value>Анимация окон и элементов управления</value>
+  </data>
+  <data name="UIModel_WindowAnimation_Description" xml:space="preserve">
+    <value>Окна, меню и кнопки появляются и исчезают плавно. Без анимации медленный ПК отвечает быстрее.</value>
+  </data>
+  <data name="GameTips_Title.Text" xml:space="preserve">
+    <value>Если игре не хватает FPS</value>
+  </data>
+  <data name="GameTips_Description.Text" xml:space="preserve">
+    <value>Средний FPS больше всего поднимают настройки самой игры: уменьшите разрешение, сглаживание и качество теней, включите FidelityFX Super Resolution.
+От рывков помогает другое: закройте лишние программы, уберите их из автозагрузки и отключите фоновую запись игр в Steam.</value>
+  </data>
+  <data name="GameTips_Startup.Content" xml:space="preserve">
+    <value>Открыть автозагрузку</value>
+  </data>
+  <data name="SettingsGroup_GameChecks" xml:space="preserve">
+    <value>Проверка ПК</value>
+  </data>
+  <data name="UIModel_WindowedGamesOptimizations_Title" xml:space="preserve">
+    <value>Включить оптимизацию игр в оконном режиме</value>
+  </data>
+  <data name="UIModel_WindowedGamesOptimizations_Description" xml:space="preserve">
+    <value>Игры на DirectX 10 и 11 в окне и в окне без рамки выводят кадры новым способом, и задержка становится меньше. На игры в полноэкранном режиме не влияет. Игру нужно перезапустить.</value>
+  </data>
+  <data name="UIModel_Exception_WindowedGamesOptimizations_AutoHDR" xml:space="preserve">
+    <value>Включен Auto HDR: для него нужна эта оптимизация, и Windows не дает ее отключить.</value>
+  </data>
+  <data name="GamePc_Title.Text" xml:space="preserve">
+    <value>Проверка монитора, памяти и видеокарты</value>
+  </data>
+  <data name="GamePc_Description.Text" xml:space="preserve">
+    <value>Показывает, из-за чего ПК работает в играх медленнее, чем может: низкая частота монитора, память без профиля XMP или EXPO или в одном канале, монитор, подключенный не к той видеокарте. Ничего не меняет.</value>
+  </data>
+  <data name="GamePc_Found" xml:space="preserve">
+    <value>Можно улучшить: {0}.</value>
+  </data>
+  <data name="GamePc_NothingFound" xml:space="preserve">
+    <value>Проблем не найдено.</value>
+  </data>
+  <data name="GamePc_Partly" xml:space="preserve">
+    <value>Проверить удалось не все: смотрите список ниже.</value>
+  </data>
+  <data name="GamePc_NotChecked" xml:space="preserve">
+    <value>Не удалось проверить ПК. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="GamePc_DisplaysNotChecked_Title" xml:space="preserve">
+    <value>Мониторы проверить не удалось</value>
+  </data>
+  <data name="GamePc_DisplaysNotChecked_Text" xml:space="preserve">
+    <value>Windows не сообщила нужные сведения. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="GamePc_MemoryNotChecked_Title" xml:space="preserve">
+    <value>Память проверить не удалось</value>
+  </data>
+  <data name="GamePc_MemoryNotChecked_Text" xml:space="preserve">
+    <value>Windows не сообщила нужные сведения. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="GamePc_CardsNotChecked_Title" xml:space="preserve">
+    <value>Видеокарты проверить не удалось</value>
+  </data>
+  <data name="GamePc_CardsNotChecked_Text" xml:space="preserve">
+    <value>Windows не сообщила нужные сведения. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="GamePc_Settings.Content" xml:space="preserve">
+    <value>Открыть параметры</value>
+  </data>
+  <data name="GamePc_Remote_Title" xml:space="preserve">
+    <value>Частоту монитора проверить нельзя</value>
+  </data>
+  <data name="GamePc_Remote_Text" xml:space="preserve">
+    <value>Вы подключены к этому ПК удаленно. Запустите проверку за самим ПК.</value>
+  </data>
+  <data name="GamePc_Display_Title" xml:space="preserve">
+    <value>Монитор работает на {2} Гц, а может на {3} Гц</value>
+  </data>
+  <data name="GamePc_Display_Text" xml:space="preserve">
+    <value>Разрешение {0} × {1}. Выберите {3} Гц в дополнительных параметрах дисплея: сейчас лишние кадры вы не видите.</value>
+  </data>
+  <data name="GamePc_DisplayGood_Title" xml:space="preserve">
+    <value>Монитор работает на {2} Гц</value>
+  </data>
+  <data name="GamePc_DisplayGood_Text" xml:space="preserve">
+    <value>Для разрешения {0} × {1} Windows не предлагает частоту выше. Если монитор рассчитан на большую, проверьте кабель и меню монитора.</value>
+  </data>
+  <data name="GamePc_MemoryUnknown_Title" xml:space="preserve">
+    <value>Память проверить нельзя</value>
+  </data>
+  <data name="GamePc_MemoryUnknown_Text" xml:space="preserve">
+    <value>Она распаяна на плате, либо ПК не сообщает о ней достаточно данных.</value>
+  </data>
+  <data name="GamePc_Speed_Title" xml:space="preserve">
+    <value>Память работает на {0} МТ/с, а рассчитана на {1} МТ/с</value>
+  </data>
+  <data name="GamePc_Speed_Text" xml:space="preserve">
+    <value>Включите профиль XMP (Intel) или EXPO (AMD) в BIOS. В CS2 скорость памяти заметно влияет на FPS. Если после этого ПК станет работать нестабильно, выключите профиль.</value>
+  </data>
+  <data name="GamePc_SpeedLaptop_Title" xml:space="preserve">
+    <value>Память работает на {0} МТ/с, а рассчитана на {1} МТ/с</value>
+  </data>
+  <data name="GamePc_SpeedLaptop_Text" xml:space="preserve">
+    <value>В ноутбуках скорость обычно ограничивает процессор или BIOS, и изменить ее нельзя.</value>
+  </data>
+  <data name="GamePc_SpeedGood_Title" xml:space="preserve">
+    <value>Память работает на полной скорости: {0} МТ/с</value>
+  </data>
+  <data name="GamePc_SpeedGood_Text" xml:space="preserve">
+    <value>Это скорость, на которую рассчитаны модули.</value>
+  </data>
+  <data name="GamePc_SpeedTold_Title" xml:space="preserve">
+    <value>Память работает на {0} МТ/с</value>
+  </data>
+  <data name="GamePc_SpeedTold_Text" xml:space="preserve">
+    <value>Сверьте со скоростью на упаковке или наклейке модулей. Если там больше, включите профиль XMP или EXPO в BIOS.</value>
+  </data>
+  <data name="GamePc_OneModule_Title" xml:space="preserve">
+    <value>Установлен один модуль памяти</value>
+  </data>
+  <data name="GamePc_OneModule_Text" xml:space="preserve">
+    <value>Память работает в одном канале, то есть вдвое медленнее, чем могла бы. Два одинаковых модуля повысят FPS, особенно со встроенной графикой.</value>
+  </data>
+  <data name="GamePc_OneChannel_Title" xml:space="preserve">
+    <value>Модули памяти стоят в одном канале</value>
+  </data>
+  <data name="GamePc_OneChannel_Text" xml:space="preserve">
+    <value>Модулей: {0}, но второй канал пуст, и память работает вдвое медленнее, чем могла бы. Переставьте модули по инструкции к плате: чаще всего это второй и четвертый слоты от процессора.</value>
+  </data>
+  <data name="GamePc_FirstSlots_Title" xml:space="preserve">
+    <value>Модули памяти стоят в разных каналах, но не в тех слотах</value>
+  </data>
+  <data name="GamePc_FirstSlots_Text" xml:space="preserve">
+    <value>Два канала работают. Но на платах с четырьмя слотами для двух модулей обычно советуют второй и четвертый от процессора: там профиль XMP или EXPO работает стабильнее. Сверьтесь с инструкцией к плате.</value>
+  </data>
+  <data name="GamePc_ChannelsGood_Title" xml:space="preserve">
+    <value>Модули памяти стоят в разных каналах</value>
+  </data>
+  <data name="GamePc_ChannelsGood_Text" xml:space="preserve">
+    <value>Модулей: {0}. Так сообщает BIOS. Убедиться, что двухканальный режим включен, можно в программе CPU-Z.</value>
+  </data>
+  <data name="GamePc_ChannelsUnknown_Title" xml:space="preserve">
+    <value>Каналы памяти определить не удалось</value>
+  </data>
+  <data name="GamePc_ChannelsUnknown_Text" xml:space="preserve">
+    <value>Модулей: {0}, но BIOS не сообщает, в каких каналах они стоят. Посмотреть режим можно в программе CPU-Z.</value>
+  </data>
+  <data name="GamePc_NoCard_Title" xml:space="preserve">
+    <value>Видеокарта с драйвером не найдена</value>
+  </data>
+  <data name="GamePc_NoCard_Text" xml:space="preserve">
+    <value>Windows использует базовый драйвер, и игры на нем почти не работают. Установите драйвер с сайта производителя видеокарты.</value>
+  </data>
+  <data name="GamePc_WrongPort_Title" xml:space="preserve">
+    <value>Монитор подключен не к видеокарте {0}</value>
+  </data>
+  <data name="GamePc_WrongPort_Text" xml:space="preserve">
+    <value>Изображение идет через «{1}». Переключите кабель в разъем видеокарты: сейчас готовые кадры копируются через другую, и часть FPS теряется.</value>
+  </data>
+  <data name="GamePc_WrongCard_Title" xml:space="preserve">
+    <value>Counter-Strike 2 может запускаться не на {0}</value>
+  </data>
+  <data name="GamePc_WrongCard_Text" xml:space="preserve">
+    <value>В ПК несколько видеокарт, и самая мощная для игры не выбрана. Включите ниже «Запускать Counter-Strike 2 на производительной видеокарте».</value>
+  </data>
+  <data name="GamePc_CardGood_Title" xml:space="preserve">
+    <value>Видеокарта: {0}</value>
+  </data>
+  <data name="GamePc_CardGood_Text" xml:space="preserve">
+    <value>Проблем с подключением монитора и выбором видеокарты не найдено.</value>
+  </data>
+  <data name="GameTweaks_Title.Text" xml:space="preserve">
+    <value>Поиск вредных и бесполезных твиков</value>
+  </data>
+  <data name="GameTweaks_Description.Text" xml:space="preserve">
+    <value>Ищет настройки, которые другие оптимизаторы и гайды меняют ради FPS, а на деле они замедляют ПК, снижают его защиту или ничего не дают. Без вашего подтверждения ничего не меняется.</value>
+  </data>
+  <data name="GameTweaks_Found" xml:space="preserve">
+    <value>Найдено настроек: {0}.</value>
+  </data>
+  <data name="GameTweaks_NothingFound" xml:space="preserve">
+    <value>Вредных и бесполезных твиков не найдено.</value>
+  </data>
+  <data name="GameTweaks_Dialog.Text" xml:space="preserve">
+    <value>Вредные и бесполезные твики</value>
+  </data>
+  <data name="GameTweaks_Question.Text" xml:space="preserve">
+    <value>Вернуть отмеченное на значения по умолчанию? Пункты без галочки вредят не всегда или, скорее всего, ничего не меняют, поэтому выберите их сами.</value>
+  </data>
+  <data name="GameTweaks_Restore" xml:space="preserve">
+    <value>Вернуть ({0})</value>
+  </data>
+  <data name="GameTweaks_Done" xml:space="preserve">
+    <value>Возвращено к значениям по умолчанию: {0}. Перезагрузите ПК, чтобы изменения вступили в силу.</value>
+  </data>
+  <data name="GameTweaks_Failed" xml:space="preserve">
+    <value>Не удалось вернуть: {0}. Возможно, настройкой управляет другая программа.</value>
+  </data>
+  <data name="GameTweaks_NotRead" xml:space="preserve">
+    <value>Не удалось прочитать настройки Windows.</value>
+  </data>
+  <data name="GameTweaks_NotReturned" xml:space="preserve">
+    <value>Не удалось вернуть значения по умолчанию. Запустите проверку снова: она покажет, что осталось.</value>
+  </data>
+  <data name="GameTweak_BootTimer_Title" xml:space="preserve">
+    <value>Изменен системный таймер в параметрах загрузки</value>
+  </data>
+  <data name="GameTweak_BootTimer_Text" xml:space="preserve">
+    <value>Microsoft предназначает этот параметр только для отладки. С ним таймер может работать медленнее, а игры идти рывками.</value>
+  </data>
+  <data name="GameTweak_PageFile_Title" xml:space="preserve">
+    <value>Отключен файл подкачки</value>
+  </data>
+  <data name="GameTweak_PageFile_Text" xml:space="preserve">
+    <value>Когда память закончится, игра вылетит, даже если на ПК много памяти. Размером файла снова будет управлять Windows.</value>
+  </data>
+  <data name="GameTweak_Mitigations_Title" xml:space="preserve">
+    <value>Отключена защита процессора от Spectre и Meltdown</value>
+  </data>
+  <data name="GameTweak_Mitigations_Text" xml:space="preserve">
+    <value>Вредоносный код может читать чужую память, например пароли в браузере. На новых процессорах прироста FPS почти нет.</value>
+  </data>
+  <data name="GameTweak_SystemCache_Title" xml:space="preserve">
+    <value>Память отдана под кэш файлов</value>
+  </data>
+  <data name="GameTweak_SystemCache_Text" xml:space="preserve">
+    <value>Это режим для файловых серверов: играм и программам достается меньше памяти.</value>
+  </data>
+  <data name="GameTweak_GraphicsRecovery_Title" xml:space="preserve">
+    <value>Отключено восстановление видеодрайвера</value>
+  </data>
+  <data name="GameTweak_GraphicsRecovery_Text" xml:space="preserve">
+    <value>Если видеокарта зависнет, Windows не перезапустит драйвер, и ПК придется выключать кнопкой. FPS это не повышает.</value>
+  </data>
+  <data name="GameTweak_Multimedia_Title" xml:space="preserve">
+    <value>Планировщик мультимедиа отключен</value>
+  </data>
+  <data name="GameTweak_Multimedia_Text" xml:space="preserve">
+    <value>При значении 100 звук и видео теряют приоритет: возможны треск и рывки.</value>
+  </data>
+  <data name="GameTweak_InputQueue_Title" xml:space="preserve">
+    <value>Уменьшена очередь ввода мыши или клавиатуры</value>
+  </data>
+  <data name="GameTweak_InputQueue_Text" xml:space="preserve">
+    <value>Задержка от этого не уменьшается, зато под нагрузкой теряются движения и нажатия.</value>
+  </data>
+  <data name="GameTweak_GamePriority_Title" xml:space="preserve">
+    <value>Для cs2.exe задан постоянный приоритет</value>
+  </data>
+  <data name="GameTweak_GamePriority_Text" xml:space="preserve">
+    <value>Игра может отнимать время процессора у драйверов, звука и сети, и начинаются рывки. Замеры не показывают прироста FPS.</value>
+  </data>
+  <data name="GameTweak_NetworkThrottling_Title" xml:space="preserve">
+    <value>Снято ограничение сетевых пакетов</value>
+  </data>
+  <data name="GameTweak_NetworkThrottling_Text" xml:space="preserve">
+    <value>CS2 передает мало данных и до ограничения не доходит, поэтому пинг не меняется. Но звук при загрузке файлов может прерываться.</value>
+  </data>
+  <data name="GameTweak_Overlays_Title" xml:space="preserve">
+    <value>Отключены аппаратные оверлеи (MPO)</value>
+  </data>
+  <data name="GameTweak_Overlays_Text" xml:space="preserve">
+    <value>Так лечат мерцание экрана с некоторыми драйверами. Если мерцания не было, верните: в окне без рамки задержка станет меньше.</value>
+  </data>
+  <data name="GameTweak_SysMain_Title" xml:space="preserve">
+    <value>Отключена служба SysMain</value>
+  </data>
+  <data name="GameTweak_SysMain_Text" xml:space="preserve">
+    <value>Она заранее загружает в память программы, которыми вы часто пользуетесь, и сжимает память. Без нее они открываются медленнее, а FPS не растет.</value>
+  </data>
+  <data name="GameTweak_ProcessorSharing_Title" xml:space="preserve">
+    <value>Изменено распределение времени процессора</value>
+  </data>
+  <data name="GameTweak_ProcessorSharing_Text" xml:space="preserve">
+    <value>Скорее всего, плацебо. Гайды обещают более ровный FPS, но замеры этого не подтверждают: активному окну Windows и так отдает больше времени.</value>
+  </data>
+  <data name="GameTweak_ProcessorReserve_Title" xml:space="preserve">
+    <value>Уменьшен запас процессора для фоновых программ</value>
+  </data>
+  <data name="GameTweak_ProcessorReserve_Text" xml:space="preserve">
+    <value>Скорее всего, плацебо: прироста FPS замеры не показывают. Вместо значений меньше 10 Windows все равно берет обычные 20.</value>
+  </data>
+  <data name="GameTweak_GamesTask_Title" xml:space="preserve">
+    <value>Изменен приоритет игр в планировщике мультимедиа</value>
+  </data>
+  <data name="GameTweak_GamesTask_Text" xml:space="preserve">
+    <value>Скорее всего, плацебо. Действует только на программы, которые сами обращаются к этому планировщику, и прироста FPS замеры не показывают.</value>
+  </data>
+  <data name="GameTweak_GlobalTimer_Title" xml:space="preserve">
+    <value>Точный таймер включен для всех программ</value>
+  </data>
+  <data name="GameTweak_GlobalTimer_Text" xml:space="preserve">
+    <value>Скорее всего, плацебо. Игры сами запрашивают точный таймер, поэтому FPS не растет. А ноутбук может быстрее разряжаться.</value>
+  </data>
+  <data name="GameLaunchCheck_Title.Text" xml:space="preserve">
+    <value>Проверка параметров запуска</value>
+  </data>
+  <data name="GameLaunchCheck_Description.Text" xml:space="preserve">
+    <value>Ищет в параметрах запуска CS2 в Steam вредное и бесполезное. В Steam ничего не меняет: готовую строку вставьте туда сами. Если вы только что изменили параметры, сначала закройте Steam, иначе проверится старая строка.</value>
+  </data>
+  <data name="GameLaunchCheck_NoSteam" xml:space="preserve">
+    <value>Steam на этом ПК не найден.</value>
+  </data>
+  <data name="GameLaunchCheck_Empty" xml:space="preserve">
+    <value>Параметры запуска не заданы, убирать нечего.</value>
+  </data>
+  <data name="GameLaunchCheck_NotRead" xml:space="preserve">
+    <value>Не удалось прочитать настройки Steam.</value>
+  </data>
+  <data name="GameLaunchCheck_Good" xml:space="preserve">
+    <value>Вредного и бесполезного нет. Сейчас в Steam: {0}</value>
+  </data>
+  <data name="GameLaunchCheck_Found" xml:space="preserve">
+    <value>Лучше убрать: {1}. Сейчас в Steam: {0}</value>
+  </data>
+  <data name="GameLaunchCheck_Clean.Text" xml:space="preserve">
+    <value>Строка без них. Вставьте ее в Steam вместо прежней:</value>
+  </data>
+  <data name="GameLaunchCheck_NothingLeft" xml:space="preserve">
+    <value>Ничего не останется: очистите поле в Steam.</value>
+  </data>
+  <data name="GameLaunchCheck_Trust" xml:space="preserve">
+    <value>Ослабляет защиту игры: вас могут не пустить на серверы с VAC</value>
+  </data>
+  <data name="GameLaunchCheck_Threads" xml:space="preserve">
+    <value>Игра сама выбирает число потоков. С этим параметром FPS часто ниже</value>
+  </data>
+  <data name="GameLaunchCheck_NoEffect" xml:space="preserve">
+    <value>Не помогает в Counter-Strike 2</value>
+  </data>
+  <data name="GameLaunchCheck_OldCommand" xml:space="preserve">
+    <value>В Counter-Strike 2 такой команды нет</value>
   </data>
 </root>

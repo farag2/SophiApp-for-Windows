@@ -104,15 +104,17 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 ## Key features
 
 * `SophiApp for Windows` takes care of your Windows stability: it checks Windows every time it starts and warns you if it detects a problem
-* More than 110 settings to configure Windows using Microsoft's officially documented ways without harming the system
+* More than 130 settings to configure Windows with its own tools: settings, policies, and the registry. System files are not changed
   * The app shows the current state of every setting on your PC
   * Every setting can be returned to the Windows default: one by one, or all at once
 * Nothing is changed until you select `Apply`, and the app offers to create a restore point first
-* [Presets](#presets): the ready-made `Gamer` and `Full`, and your own, which you export to a JSON file and import on another PC
+* [Presets](#presets): the ready-made `Gamer`, `Counter-Strike 2`, and `Full`, and your own, which you export to a JSON file and import on another PC
 * [Command line](#command-line) for an unattended setup
 * Portable: one file, no installation
-* The app does not change game files and does not interfere with anti-cheats such as [VAC](https://help.steampowered.com/faqs/view/571A-97DA-70E9-FF74#whatisvac) and Easy Anti-Cheat
+* The app does not change game files (only your own `autoexec.cfg` for Counter-Strike 2, and only when you tell it to) and does not interfere with anti-cheats such as [VAC](https://help.steampowered.com/faqs/view/571A-97DA-70E9-FF74#whatisvac) and Easy Anti-Cheat
 * Configure Windows privacy, security, and personalization: File Explorer, the taskbar, Start, appearance
+* [Turn off the telemetry of other apps](#telemetry-of-other-apps): Microsoft Edge, Firefox, Visual Studio Code, AMD, Intel, and NVIDIA software, and more
+* Games: a check of the monitor, the memory and the graphics card, a search for harmful and useless tweaks of other optimizers and their return to the Windows defaults, a check of the configuration and the launch options of Counter-Strike 2
 * Configure Windows AI: Recall, Click to Do, Copilot in Notepad, Paint, Microsoft 365 apps, and Microsoft Edge
 * Uninstall UWP apps showing their localized names and icons
 * Uninstall OneDrive
@@ -141,6 +143,7 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 
 * [Key features](#key-features)
 * [Windows checks](#windows-checks)
+* [Telemetry of other apps](#telemetry-of-other-apps)
 * [Editions](#editions)
 * [How to download](#how-to-download)
 * [How to use](#how-to-use)
@@ -190,6 +193,16 @@ The checks are the same in Free and Pro. Every message is explained on the [help
   </tr>
 </table>
 
+## Telemetry of other apps
+
+Windows is not the only one that sends data to its developers. `SophiApp for Windows` finds the installed apps and turns this off in one section of the `Privacy` page. Works in Free and Pro.
+
+Microsoft Edge, Firefox, Brave, Thunderbird, Adobe Acrobat, Microsoft 365, Visual Studio, Visual Studio Code, .NET SDK, PowerShell 7, AMD Software, Intel Computing Improvement Program, NVIDIA driver.
+
+The description of each setting says which data is no longer sent and which still is.
+
+<img src="./img/Telemetry.png" width="800" alt="Telemetry of other apps">
+
 ## Editions
 
 |                                                              | Free | Pro |
@@ -197,7 +210,10 @@ The checks are the same in Free and Pro. Every message is explained on the [help
 | `Privacy`, `Personalization`, `Windows AI`, `Security`, `Context menu` pages | ✔ | ✔ |
 | Search, restore points                                       | ✔    | ✔   |
 | Returning any setting to the Windows default                 | ✔    | ✔   |
-| `System`, `UWP \| Gaming`, `Task Scheduler` pages             |      | ✔   |
+| Search for unused installer files, old drivers, and driver installer leftovers on the `Windows maintenance` page | ✔ | ✔ |
+| Checks on the `Gaming` page: the PC, tweaks left by other programs with a return to the Windows values, the config and the launch options of Counter-Strike 2 | ✔ | ✔ |
+| The settings of the `System`, `UWP apps`, `Gaming`, `Windows maintenance` pages |      | ✔   |
+| Removing what the search has found, fixing the Counter-Strike 2 config |      | ✔   |
 | Presets: ready-made, import, and export                      |      | ✔   |
 | Applying presets from the command line                       |      | ✔   |
 
@@ -219,6 +235,7 @@ Download the app from the [release page](https://github.com/farag2/SophiApp-for-
 A preset chooses a ready-made list of settings on their pages. Nothing is applied until you select `Apply`.
 
 * `Gamer`: the settings that matter in games
+* `Counter-Strike 2`: the settings of Windows for this game: the graphics card, Game Mode, the mouse, and less work in the background
 * `Full`: the whole recommended set of settings
 * Your own preset: choose the settings, then `Presets` → `Export the current settings as a preset`. The JSON file can be imported on another PC or passed to the command line
 
@@ -234,7 +251,7 @@ The app applies presets and answers its own startup questions from the command l
 
 | Argument | What it does |
 |:---------|:-------------|
-| `-Preset <name or file>, <name or file>` | Applies presets right after the start, one over another. Presets that come with the app: `Gaming`, `Full`, `Default` (the values of a clean Windows). Needs the Pro edition; without a license only `Default` is applied |
+| `-Preset <name or file>, <name or file>` | Applies presets right after the start, one over another. Presets that come with the app: `Gaming`, `CS2`, `Full`, `Default` (the values of a clean Windows). Needs the Pro edition; without a license only `Default` is applied |
 | `-RestorePointCreate`, `-RestorePointSkip` | A restore point is created before the presets are applied, or is not |
 | `-Close` | Closes the app when the presets are applied |
 | `-LicenseKey <key>` | Activates a license on this PC |
@@ -243,6 +260,7 @@ The app applies presets and answers its own startup questions from the command l
 | `-SecureBootSkip` | Secure Boot is turned off: the app goes on |
 | `-UEFICertificatesSkip` | The Secure Boot certificates are to be updated: the app goes on |
 | `-LegacyBootSkip` | Windows starts in Legacy BIOS mode instead of UEFI mode: the app goes on |
+| `-WriteFilterSkip` | The Unified Write Filter (UWF) drops all changes at the restart: the app goes on |
 | `-InternetSkip` | The sites the app reads its data from cannot be reached: the app goes on without that data |
 
 Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be read or a setting could not be applied, `2` a preset needs the Pro edition, `3` the license was not activated.
@@ -313,7 +331,7 @@ Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be 
 
 * The Free edition sends us nothing: no accounts, no telemetry, no analytics, no ads
 * When you activate a Pro license, the app sends the license key and the device identifier to our license server. The identifier is a hash of hardware numbers; the numbers themselves cannot be restored from it
-* The app keeps its settings, its log, and a Pro license (the `License.json` file) in its own folder, and nothing outside it
+* The app keeps its files in its own folder, and nothing outside it: `Settings.json` (the app settings), `LastApply.json` (the values from before the last applying, used to undo it), `License.json` (the Pro license), and the log in the `Log` folder
 * The app needs the Internet to check for a new version and to download the components you choose yourself. The sites it connects to:
   * <https://raw.githubusercontent.com> and <https://github.com>: the latest version of the app, the supported Windows builds, the list of WSL distributions
   * <https://aka.ms> and <https://builds.dotnet.microsoft.com>: Microsoft Visual C++ Redistributable Packages and .NET Desktop Runtime

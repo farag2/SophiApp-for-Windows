@@ -74,7 +74,7 @@ All efforts are directed towards the SophiApp 2.0 development. Read more: <https
 * The function to open `Windows Terminal` as admin in the context menu item as administrator is back;
   * It fully relies on `Windows Terminal` feature by editing its config. No more 3rd part context menu items.
 * Improved all scheduled tasks creation;
-  * Unified tasks with [Sophia Script](https://github.com/farag2/Sophia-Script-for-Windows): they are created now in `Sophia` folder;
+  * Unified tasks with [Sophia Script for Windows](https://github.com/farag2/Sophia-Script-for-Windows): they are created now in `Sophia` folder;
   * When you remove all tasks in the `Task Scheduler`, folder will be removed too;
   * If you run the app, it will show that you haven't any scheduled tasks created due to they are created in a new folder by default. Create them again, and all your old tasks will be removed without traces.
 

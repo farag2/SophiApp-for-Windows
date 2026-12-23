@@ -130,55 +130,58 @@
     <value>name or file</value>
   </data>
   <data name="CommandLine_Preset" xml:space="preserve">
-    <value>Applies presets right after the start, without questions, one over another.</value>
+    <value>Applies the presets one after another right after the start, without asking anything.</value>
   </data>
   <data name="CommandLine_PresetNames" xml:space="preserve">
-    <value>Presets that come with the app: {0}, {1}, {2} (the values of a clean Windows).</value>
+    <value>Ready-made presets: {0}, {1}, {2}, and {3} (the Windows defaults).</value>
   </data>
   <data name="CommandLine_PresetFile" xml:space="preserve">
-    <value>Your own preset is a JSON file made in the app: Presets &gt; Export the current settings as a preset.</value>
+    <value>Your own preset is a JSON file. You can save one in the app: Presets &gt; Export the current settings as a preset.</value>
   </data>
   <data name="CommandLine_RestorePoint" xml:space="preserve">
-    <value>A restore point is created first, unless the question about it is turned off in the app settings.</value>
+    <value>A restore point is created first, unless you have turned off the question about it in the app settings.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
-    <value>If the app is already open, the presets are applied in it.</value>
+    <value>If the app is already open, the presets are applied in it. If it has choices that are not applied yet, the presets are only chosen and wait until you select Apply. Exit code: 1 if the open app did not take them.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
-    <value>A restore point is created before the presets are applied.</value>
+    <value>Creates a restore point before applying the presets.</value>
   </data>
   <data name="CommandLine_RestorePointSkip" xml:space="preserve">
-    <value>The presets are applied without a restore point.</value>
+    <value>Applies the presets without a restore point.</value>
   </data>
   <data name="CommandLine_Close" xml:space="preserve">
-    <value>Closes the app when the presets are applied. The exit code is 0 if everything was applied, and 1 if a preset could not be read or a setting could not be applied.</value>
+    <value>Closes the app after the presets are applied. Exit code: 0 if everything was applied, 1 if a preset could not be read or a setting could not be applied.</value>
   </data>
   <data name="CommandLine_CloseStays" xml:space="preserve">
-    <value>The app stays open if its start is stopped by a check that cannot be passed by, such as a pending restart.</value>
+    <value>The app stays open if a check that cannot be skipped stops it from starting. For example, Windows is waiting for a restart.</value>
   </data>
   <data name="CommandLine_Answers" xml:space="preserve">
-    <value>The questions the app asks while it starts can be answered here, so nobody is needed at the PC:</value>
+    <value>The app may ask questions when it starts. To keep it from waiting for you, answer them in advance:</value>
   </data>
   <data name="CommandLine_BitLocker" xml:space="preserve">
-    <value>The system drive is encrypted, although BitLocker is turned off: the drive is decrypted.</value>
+    <value>Decrypts the system drive if it is encrypted although BitLocker is turned off.</value>
   </data>
   <data name="CommandLine_BitLockerSkip" xml:space="preserve">
-    <value>The system drive is encrypted, although BitLocker is turned off: the drive is left as it is.</value>
+    <value>Leaves the system drive as it is if it is encrypted although BitLocker is turned off.</value>
   </data>
   <data name="CommandLine_SecureBoot" xml:space="preserve">
-    <value>Secure Boot is turned off: the app goes on.</value>
+    <value>Continues if Secure Boot is turned off.</value>
   </data>
   <data name="CommandLine_UefiCertificates" xml:space="preserve">
-    <value>The Secure Boot certificates are to be updated: the app goes on.</value>
+    <value>Continues if the Secure Boot certificates need an update.</value>
+  </data>
+  <data name="CommandLine_WriteFilter" xml:space="preserve">
+    <value>Continues if the Unified Write Filter (UWF) protects the system drive.</value>
   </data>
   <data name="CommandLine_LegacyBoot" xml:space="preserve">
-    <value>Windows starts in Legacy BIOS mode instead of UEFI mode: the app goes on.</value>
+    <value>Continues if Windows starts in Legacy BIOS mode instead of UEFI mode.</value>
   </data>
   <data name="CommandLine_Internet" xml:space="preserve">
-    <value>The sites the app reads its data from cannot be reached: the app goes on without that data.</value>
+    <value>Continues if the sites the app gets its data from are unavailable. The app will work without that data.</value>
   </data>
   <data name="CommandLine_Terms" xml:space="preserve">
-    <value>You have read the license agreement and the privacy policy of the app and accept them, so the welcome page is not shown.</value>
+    <value>Confirms that you have read and accept the license agreement and the privacy policy. The welcome page is not shown.</value>
   </data>
   <data name="CommandLine_Help" xml:space="preserve">
     <value>Shows this help.</value>
@@ -187,7 +190,7 @@
     <value>Examples:</value>
   </data>
   <data name="CommandLine_NoRights" xml:space="preserve">
-    <value>SophiApp for Windows needs administrator rights. The app is not started: the request for them was declined.</value>
+    <value>SophiApp for Windows needs administrator rights. The request was declined, so the app did not start.</value>
   </data>
   <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Language</value>
@@ -202,10 +205,10 @@
     <value>A few things to know before you start.</value>
   </data>
   <data name="Welcome_Fact_Games" xml:space="preserve">
-    <value>The app does not change game files and does not interfere with anti-cheats such as **VAC** and **Easy Anti-Cheat**.</value>
+    <value>The app does not change game files (only your own autoexec.cfg for Counter-Strike 2, and only when you tell it to) and does not interfere with anti-cheats such as **VAC** and **Easy Anti-Cheat**.</value>
   </data>
   <data name="Welcome_Fact_Team" xml:space="preserve">
-    <value>If you run into a problem, write to **Team Sophia** via GitHub, Telegram, Discord, or email: we will look into it.</value>
+    <value>**Team Sophia** takes responsibility for its product. If you run into a problem, contact us right away via GitHub, Telegram, Discord, or email.</value>
   </data>
   <data name="Welcome_Fact_Methods.Text" xml:space="preserve">
     <value>Settings are changed with the tools of Windows itself: its API, policies, and the registry. The app does not patch system files, breaks nothing, and does not offer to turn off Microsoft Defender or Windows Update.</value>
@@ -253,13 +256,31 @@
     <value>not passed</value>
   </data>
   <data name="OsRequirements_GetWindowsComponentStability" xml:space="preserve">
-    <value>Checking Windows component stability…</value>
+    <value>Checking Windows components…</value>
   </data>
   <data name="OsRequirements_WindowsComponentStabilityDisrupted" xml:space="preserve">
-    <value>An instability issue has been detected in the "{0}" component.</value>
+    <value>The "{0}" component is missing or damaged.</value>
   </data>
   <data name="OsRequirements_ReinstallWindows.Text" xml:space="preserve">
-    <value>SophiApp for Windows does not work on a damaged Windows. Reinstall Windows from an original Microsoft image, then start the app again.</value>
+    <value>SophiApp for Windows does not work on a damaged copy of Windows. Reinstall Windows from an original Microsoft image, then start the app again.</value>
+  </data>
+  <data name="Button_OpenWindowsUpdate.Content" xml:space="preserve">
+    <value>Open Windows Update</value>
+  </data>
+  <data name="Button_RepairWindowsUpdate.Content" xml:space="preserve">
+    <value>Repair Windows Update</value>
+  </data>
+  <data name="Button_BackToChecks.Content" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Button_OpenNetworkSettings.Content" xml:space="preserve">
+    <value>Open network settings</value>
+  </data>
+  <data name="Button_OpenHostsFolder.Content" xml:space="preserve">
+    <value>Open the hosts file folder</value>
+  </data>
+  <data name="HelpLink" xml:space="preserve">
+    <value>More about this message</value>
   </data>
   <data name="Button_DownloadWindows.Content" xml:space="preserve">
     <value>Download Windows 11</value>
@@ -274,7 +295,7 @@
     <value>It is most likely blocked by a security program.</value>
   </data>
   <data name="OsRequirements_PowerShellBlocked_2.Text" xml:space="preserve">
-    <value>Allow SophiApp for Windows to start Windows PowerShell in that program, then start the app again.</value>
+    <value>In the settings of the antivirus or security program, allow SophiApp for Windows to start Windows PowerShell, then select Check again.</value>
   </data>
   <data name="OsRequirements_GetCpuArchitecture" xml:space="preserve">
     <value>Checking CPU architecture…</value>
@@ -289,7 +310,7 @@
     <value>A new version is available: SophiApp for Windows {0}.</value>
   </data>
   <data name="OsRequirements_NewAppVersionFound_2.Text" xml:space="preserve">
-    <value>This version no longer runs. Select "Update" to open the page of the new version, download it, and run it instead of this one.</value>
+    <value>Your version no longer runs. Select "Update" to open the page of the new version, then download it and run it instead of the old one.</value>
   </data>
   <data name="Button_Update.Content" xml:space="preserve">
     <value>Update</value>
@@ -310,7 +331,7 @@
     <value>Checking for harmful tweakers…</value>
   </data>
   <data name="OsRequirements_HarmfulTweakerFound" xml:space="preserve">
-    <value>Windows stability may have been compromised by using {0}.</value>
+    <value>Traces of {0} were found. This tweaker may have damaged Windows.</value>
   </data>
   <data name="OsRequirements_Malware_GhostToolbox" xml:space="preserve">
     <value>Ghost Toolbox</value>
@@ -352,13 +373,13 @@
     <value>RemoveWindowsAI</value>
   </data>
   <data name="OsRequirements_GetUWPComponents" xml:space="preserve">
-    <value>Checking UWP components status…</value>
+    <value>Checking UWP components…</value>
   </data>
   <data name="OsRequirements_UWPComponentsMissing" xml:space="preserve">
     <value>The "{0}" UWP component is missing.</value>
   </data>
   <data name="OsRequirements_GetDefenderComponents" xml:space="preserve">
-    <value>Checking Microsoft Defender components status…</value>
+    <value>Checking Microsoft Defender components…</value>
   </data>
   <data name="OsRequirements_DefenderComponentsMissing" xml:space="preserve">
     <value>The "{0}" component of Microsoft Defender is missing.</value>
@@ -370,19 +391,19 @@
     <value>{0} (turned off)</value>
   </data>
   <data name="OsRequirements_GetControlledFolderAccess" xml:space="preserve">
-    <value>Checking Controlled Folder access status…</value>
+    <value>Checking controlled folder access…</value>
   </data>
   <data name="OsRequirements_DisableControlledFolderAccessPanel_1.Text" xml:space="preserve">
     <value>Controlled folder access is turned on: it can block the changes SophiApp for Windows makes.</value>
   </data>
   <data name="OsRequirements_DisableControlledFolderAccessPanel_2.Text" xml:space="preserve">
-    <value>Turn it off in Windows Security and start SophiApp for Windows again.</value>
+    <value>Turn it off in Windows Security and select Check again.</value>
   </data>
   <data name="Button_OpenControlledFolderSettings.Content" xml:space="preserve">
     <value>Open Controlled folder access settings</value>
   </data>
   <data name="OsRequirements_GetRebootPending" xml:space="preserve">
-    <value>Checking pending reboot status…</value>
+    <value>Checking whether Windows is waiting for a restart…</value>
   </data>
   <data name="OsRequirements_RebootPendingUpdates.Text" xml:space="preserve">
     <value>Windows Update installed updates and is waiting for a restart to finish installing them. Restart your PC and start SophiApp for Windows again.</value>
@@ -424,7 +445,8 @@
     <value>If Windows does not find updates or cannot install them, select Repair (an Internet connection is required). The app looks at what usually stands in the way and repairs what it finds:</value>
   </data>
   <data name="UpdateRepairPage_Consequences.Message" xml:space="preserve">
-    <value>The update history in Windows Settings is cleared, and the updates that are already downloaded are downloaded again. A pause of updates is lifted. Policies set by your organization come back by themselves. Restoring a damaged component store can take a long time.</value>
+    <value>The update history is cleared, the downloaded updates are downloaded again, and a pause of updates is lifted. Policies of your organization come back by themselves.
+Restoring a damaged component store can take a long time.</value>
   </data>
   <data name="UpdateRepair_Step_Policies" xml:space="preserve">
     <value>Policies that keep updates away</value>
@@ -469,7 +491,7 @@
     <value>The service {0} is disabled, and Windows does not let enable it.</value>
   </data>
   <data name="UpdateRepair_ServiceMissing" xml:space="preserve">
-    <value>Windows does not have the service {0}. Only installing Windows over itself from its image brings it back.</value>
+    <value>Windows does not have the service {0}. Only reinstalling Windows from its image brings it back. You can keep your files and apps.</value>
   </data>
   <data name="UpdateRepair_TaskEnabled" xml:space="preserve">
     <value>The task {0} is enabled</value>
@@ -496,10 +518,10 @@
     <value>The component store is restored</value>
   </data>
   <data name="UpdateRepair_ComponentsNotRestored" xml:space="preserve">
-    <value>The component store is damaged, and DISM could not restore it (code {0}). Installing Windows over itself from its image repairs it.</value>
+    <value>The component store is damaged, and DISM could not restore it (code {0}). Reinstalling Windows from its image repairs it. You can keep your files and apps.</value>
   </data>
   <data name="UpdateRepair_ComponentsNotRepairable" xml:space="preserve">
-    <value>The component store is damaged and cannot be restored. Installing Windows over itself from its image repairs it.</value>
+    <value>The component store is damaged and cannot be restored. Reinstalling Windows from its image repairs it. You can keep your files and apps.</value>
   </data>
   <data name="UpdateRepair_MeteredConnection" xml:space="preserve">
     <value>The network is set as a metered connection: Windows may not download updates over it. Turn that off in the network settings.</value>
@@ -514,9 +536,8 @@
     <value>The repair is over, and the search for updates is started. Open Windows Update and install the updates. If none are found, restart your PC and check again.</value>
   </data>
   <data name="UpdateRepair_Summary_Partial" xml:space="preserve">
-    <value>Not everything could be repaired: see the notes above. Open Windows Update and check for updates. If they still do not install, install Windows over itself from its image: your files and apps are kept.</value>
+    <value>Not everything could be repaired: see the notes above. Open Windows Update and check for updates. If they still do not install, reinstall Windows from its image and choose to keep your files and apps.</value>
   </data>
-
   <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
     <value>Getting data from the Internet…</value>
   </data>
@@ -524,7 +545,7 @@
     <value>Could not connect to these sites:</value>
   </data>
   <data name="OsRequirements_Obstacle_Title" xml:space="preserve">
-    <value>What can be in the way:</value>
+    <value>What may be blocking the connection:</value>
   </data>
   <data name="OsRequirements_Obstacle_Pac" xml:space="preserve">
     <value>• a proxy auto-configuration script (PAC) is set in Windows: {0}</value>
@@ -533,7 +554,7 @@
     <value>• a proxy server is turned on in Windows: {0}</value>
   </data>
   <data name="OsRequirements_Obstacle_Hosts" xml:space="preserve">
-    <value>• the hosts file has records for: {0}</value>
+    <value>• the hosts file has entries for: {0}</value>
   </data>
   <data name="OsRequirements_ExternalDataUnavailable_2.Text" xml:space="preserve">
     <value>To fix it, check your Internet connection, VPN, proxy, firewall, and the hosts file, then start SophiApp for Windows again.</value>
@@ -560,16 +581,19 @@
     <value>the list of Linux distributions</value>
   </data>
   <data name="OsRequirements_DoYouWantToContinue.Text" xml:space="preserve">
-    <value>Or continue without this data: the settings that need it will say so on their cards.</value>
+    <value>You can also continue without this data: the settings that need it will tell you so.</value>
+  </data>
+  <data name="Button_CheckAgain.Content" xml:space="preserve">
+    <value>Check again</value>
   </data>
   <data name="Button_Continue.Content" xml:space="preserve">
     <value>Continue</value>
   </data>
   <data name="OsRequirements_GetSystemDriveEncryptedBitLocker" xml:space="preserve">
-    <value>Checking BitLocker system drive encryption status…</value>
+    <value>Checking BitLocker encryption of the system drive…</value>
   </data>
   <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_1.Text" xml:space="preserve">
-    <value>The system drive is encrypted, although BitLocker is turned off.</value>
+    <value>The system drive is encrypted, but BitLocker protection is not turned on for it. This is not an error: Windows 11 can encrypt the drive by itself during installation.</value>
   </data>
   <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_2.Text" xml:space="preserve">
     <value>Decrypt the drive? "Yes" starts the decryption in the background, "No" leaves the drive as it is. The app goes on either way.</value>
@@ -587,7 +611,7 @@
     <value>Windows could not start decrypting the drive. Restart your PC and try again, turn BitLocker off in its settings, or continue without decrypting.</value>
   </data>
   <data name="OsRequirements_GetUEFICertificates" xml:space="preserve">
-    <value>Checking UEFI certificate expiration status…</value>
+    <value>Checking whether the UEFI certificates have expired…</value>
   </data>
   <data name="OsRequirements_UpdateUEFICertificates_1.Text" xml:space="preserve">
     <value>The "Microsoft Windows Production PCA 2011" Secure Boot certificate expired in October 2026.</value>
@@ -596,25 +620,119 @@
     <value>Your device has not yet received the updated "Windows UEFI CA 2023" certificates.</value>
   </data>
   <data name="OsRequirements_UpdateUEFICertificates_3.Text" xml:space="preserve">
-    <value>You can install them manually by the guide, or continue without them.</value>
+    <value>Windows will keep starting, but it will not get new protection of the startup. Install the certificates manually by following the guide, or continue without them.</value>
   </data>
   <data name="Button_UpdateUEFICertificates.Content" xml:space="preserve">
     <value>Open guide</value>
   </data>
   <data name="OsRequirements_EnableSecureBoot.Text" xml:space="preserve">
-    <value>Secure Boot is turned off. Turn it on in the UEFI settings of your PC as the guide tells, or continue without it.</value>
+    <value>Secure Boot is turned off. This feature keeps malware from starting before Windows. Follow the guide to turn it on in the UEFI settings of your PC, or continue without it.</value>
   </data>
   <data name="Button_EnableSecureBoot.Content" xml:space="preserve">
     <value>Open guide</value>
+  </data>
+  <data name="OsRequirements_GetWriteFilter" xml:space="preserve">
+    <value>Checking the write filter…</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_1.Text" xml:space="preserve">
+    <value>The Unified Write Filter (UWF) protects the system drive. After a restart, Windows drops all changes, including the settings this app applies.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_2.Text" xml:space="preserve">
+    <value>To keep the settings, follow the steps in this order. Or continue as is.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_Step1.Text" xml:space="preserve">
+    <value>1. In Command Prompt as administrator, run “uwfmgr filter disable” and restart your PC.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_Step2.Text" xml:space="preserve">
+    <value>2. Start SophiApp for Windows again and apply the settings.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_Step3.Text" xml:space="preserve">
+    <value>3. Run “uwfmgr filter enable” and restart your PC once more.</value>
   </data>
   <data name="OsRequirements_GetFirmwareType" xml:space="preserve">
     <value>Checking the boot mode of Windows…</value>
   </data>
   <data name="OsRequirements_LegacyBoot_1.Text" xml:space="preserve">
-    <value>Windows starts in Legacy BIOS mode, not in UEFI mode. Secure Boot cannot work in this mode, and Windows 11 needs UEFI with Secure Boot.</value>
+    <value>Windows starts in the outdated Legacy BIOS mode. Windows 11 is designed for UEFI mode: only there does Secure Boot work, which protects the startup.</value>
   </data>
   <data name="OsRequirements_LegacyBoot_2.Text" xml:space="preserve">
-    <value>To start Windows in UEFI mode, convert the system drive from MBR to GPT with the MBR2GPT tool as the guide tells, then turn on UEFI mode and turn off CSM (Legacy support) in the settings of your PC. Or continue as is.</value>
+    <value>You can switch to UEFI without reinstalling Windows: the system drive can be converted from MBR to GPT. Follow the steps in this order, or select Continue to leave everything as it is.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step1.Text" xml:space="preserve">
+    <value>1. Back up your data: the conversion cannot be undone.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step2.Text" xml:space="preserve">
+    <value>2. Select Convert drive. CSM (Compatibility Support Module) must be turned on in the UEFI settings at this step.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step3.Text" xml:space="preserve">
+    <value>3. After the conversion, restart your PC, open its UEFI settings (usually with the Del or F2 key) and turn off CSM. While it is on, Windows will not start.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Step4.Text" xml:space="preserve">
+    <value>4. When Windows has started, restart your PC once more, open the UEFI settings again and turn on Secure Boot.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_NotConvertible_1" xml:space="preserve">
+    <value>The system drive cannot be converted from MBR to GPT now: the Windows tool MBR2GPT reported an error with the code {0}. The guide tells what this code means, and the log has the reason.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_NotConvertible_2.Text" xml:space="preserve">
+    <value>Do not turn off CSM (Compatibility Support Module) in the UEFI settings: without it, Windows will not start from this drive. To leave everything as it is, select Continue.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_WithoutUefi.Text" xml:space="preserve">
+    <value>The motherboard reports that it does not support UEFI. Do not convert the drive to GPT: Windows would no longer start. To leave everything as it is, select Continue.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converting" xml:space="preserve">
+    <value>The drive is being converted. This can take a few minutes. Do not turn off your PC or close the app.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStart" xml:space="preserve">
+    <value>Preparing the conversion…</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep" xml:space="preserve">
+    <value>Step {0} of {1}: {2}</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep1" xml:space="preserve">
+    <value>checking the drive layout</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep2" xml:space="preserve">
+    <value>making room for the boot partition</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep3" xml:space="preserve">
+    <value>creating the EFI boot partition</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep4" xml:space="preserve">
+    <value>writing the boot files</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep5" xml:space="preserve">
+    <value>converting the drive to GPT</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_ConvertingStep6" xml:space="preserve">
+    <value>moving the boot entries</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converted_1.Text" xml:space="preserve">
+    <value>The system drive has been converted to GPT. Now switch your PC to UEFI: Windows will no longer start in Legacy BIOS mode.</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converted_2.Text" xml:space="preserve">
+    <value>1. Restart your PC, open its UEFI settings (usually with the Del or F2 key) and turn off CSM (Compatibility Support Module).</value>
+  </data>
+  <data name="OsRequirements_LegacyBoot_Converted_3.Text" xml:space="preserve">
+    <value>2. When Windows has started, restart your PC once more, open the UEFI settings again and turn on Secure Boot.</value>
+  </data>
+  <data name="Button_ConvertDrive.Content" xml:space="preserve">
+    <value>Convert drive</value>
+  </data>
+  <data name="Button_RestartPC.Content" xml:space="preserve">
+    <value>Restart PC</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Title" xml:space="preserve">
+    <value>Convert the system drive to GPT?</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Undo" xml:space="preserve">
+    <value>The conversion cannot be undone. Back up your data, and do not turn off your PC until it is over.</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Picture" xml:space="preserve">
+    <value>Check the graphics card first: turn off CSM (Compatibility Support Module) in the UEFI settings, restart your PC and open these settings again.
+If they open, turn CSM back on. If the screen stays black, the graphics card does not support UEFI, and the drive must not be converted.</value>
+  </data>
+  <data name="Dialog_ConvertDrive_Next" xml:space="preserve">
+    <value>After the conversion, restart your PC and turn off CSM in the UEFI settings. **While it is on, Windows will not start.**</value>
   </data>
   <data name="Button_ConvertToGpt.Content" xml:space="preserve">
     <value>Open guide</value>
@@ -635,7 +753,8 @@
     <value>Fatal error:</value>
   </data>
   <data name="AppFatalError_2.Text" xml:space="preserve">
-    <value>SophiApp for Windows ran into an error and cannot continue. It may have been caused by a utility that tampers with Microsoft Defender, such as "Defender Killer". Start the app again; if the error repeats, send us the log file using the links below.</value>
+    <value>SophiApp for Windows ran into an error and cannot continue. Start the app again; if the error repeats, send us the log file using the links below.
+The error may have been caused by a utility that tampers with Microsoft Defender, such as "Defender Killer".</value>
   </data>
   <data name="NavigationItem_Privacy.Content" xml:space="preserve">
     <value>Privacy</value>
@@ -649,11 +768,11 @@
   <data name="NavigationItem_AI.Content" xml:space="preserve">
     <value>Windows AI</value>
   </data>
-  <data name="NavigationItem_UWP_Gaming.Content" xml:space="preserve">
-    <value>UWP | Gaming</value>
+  <data name="NavigationItem_UWP.Content" xml:space="preserve">
+    <value>UWP apps</value>
   </data>
   <data name="NavigationItem_TaskScheduler.Content" xml:space="preserve">
-    <value>Task Scheduler</value>
+    <value>Windows maintenance</value>
   </data>
   <data name="NavigationItem_Security.Content" xml:space="preserve">
     <value>Security</value>
@@ -737,7 +856,7 @@
     <value>Check boxes and lists show the current state of Windows. Changes take effect after you select **Apply**.</value>
   </data>
   <data name="PageNote_Policies" xml:space="preserve">
-    <value>SophiApp for Windows keeps the use of policies to a minimum. The settings that do create policies also show them in the Local Group Policy Editor snap-in (`gpedit.msc`), if it is available in your Windows edition.</value>
+    <value>The app tries to do without policies. The ones it sets are also shown in the Local Group Policy Editor (`gpedit.msc`), if your Windows edition has it.</value>
   </data>
   <data name="Page_DiagTrackMissing.Message" xml:space="preserve">
     <value>The "DiagTrack" service (Connected User Experiences and Telemetry) was not found, so the telemetry service setting is unavailable. The service is a part of Windows: most likely this Windows has been modified.</value>
@@ -770,7 +889,8 @@
     <value>Enable the telemetry-related service (DiagTrack)</value>
   </data>
   <data name="UIModel_DiagTrackService_Description" xml:space="preserve">
-    <value>Configure the `Connected User Experiences and Telemetry` (DiagTrack) service and the connection for the Unified Telemetry Client Outbound Traffic. Disabling the service may prevent you from getting XBOX achievements and affect Feedback Hub. The Windows Insider Program will also be unavailable.</value>
+    <value>The `Connected User Experiences and Telemetry` (DiagTrack) service sends Microsoft the diagnostic data of Windows. Turning it off also blocks its connections in Windows Firewall.
+Without it, you may stop getting XBOX achievements, Feedback Hub may not work properly, and the Windows Insider Program is unavailable.</value>
   </data>
   <data name="UIModel_Exception_DiagTrackServiceNotFound" xml:space="preserve">
     <value>The "DiagTrack" service was not found.</value>
@@ -779,7 +899,8 @@
     <value>Configure the level of diagnostic data collected by Windows</value>
   </data>
   <data name="UIModel_DiagnosticDataLevel_Description" xml:space="preserve">
-    <value>Required diagnostic data is the minimum that Windows needs to stay secure, up to date, and working as expected. Optional diagnostic data adds details about how you use apps and features. With required data only, the Windows Insider Program is unavailable. On the Enterprise and Education editions, diagnostic data is turned off instead.</value>
+    <value>Required data is the minimum Windows needs for security and updates. Optional data shows how you use apps and features.
+Without optional data, the Windows Insider Program is unavailable. On the Enterprise and Education editions, diagnostic data is turned off completely instead.</value>
   </data>
   <data name="UIModel_DiagnosticDataLevel_Title_1" xml:space="preserve">
     <value>Optional diagnostic data</value>
@@ -791,16 +912,17 @@
     <value>Enable Windows Error Reporting</value>
   </data>
   <data name="UIModel_ErrorReporting_Description" xml:space="preserve">
-    <value>The error reporting feature enables users to notify Microsoft of application faults, kernel faults, unresponsive applications, and other application-specific problems. Microsoft can use the error reporting feature to provide customers with troubleshooting information, solutions, or updates for their specific problems.</value>
+    <value>Windows tells Microsoft about apps that crash or stop responding and about crashes of the system itself. Microsoft may offer a solution or an update in return.</value>
   </data>
   <data name="UIModel_Exception_ErrorReportingServiceNotFound" xml:space="preserve">
-    <value>An instability issue has been detected in the "Windows Error Reporting Service" component. Reinstall Windows using only a genuine ISO image.</value>
+    <value>The Windows Error Reporting Service was not found. Reinstall Windows from an original Microsoft image.</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Title" xml:space="preserve">
     <value>Recommended troubleshooting</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Description" xml:space="preserve">
-    <value>Microsoft can recommend and run troubleshooters to fix issues. How much do you want Microsoft to help when there are issues on your device that troubleshooters might be able to fix? For this feature to work, the diagnostic data level will be set to `Optional diagnostic data`, and Windows Error Reporting will be turned on.</value>
+    <value>Microsoft can recommend troubleshooters that fix issues of Windows. Choose whether they run automatically or ask you first.
+For this, `Optional diagnostic data` and Windows Error Reporting will be turned on.</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Title_1" xml:space="preserve">
     <value>Run troubleshooters automatically, then notify</value>
@@ -857,7 +979,7 @@
     <value>Show web results and search highlights in search</value>
   </data>
   <data name="UIModel_BingSearch_Description" xml:space="preserve">
-    <value>By default, search in the Start menu also includes web results from Bing, and search highlights show notable moments of the day, such as holidays and anniversaries, in the search box and on the search home page. Search highlights come from the web search, so both are turned on and off together.</value>
+    <value>Search in the Start menu shows web results from Bing and search highlights: holidays, anniversaries and other notable moments of the day. They are turned on and off together.</value>
   </data>
   <data name="UIModel_WindowsWelcomeExperience_Title" xml:space="preserve">
     <value>Show the Windows welcome experience after updates and when signed in to show what's new and suggested</value>
@@ -876,6 +998,101 @@
   </data>
   <data name="UIModel_SigninInfo_Description" xml:space="preserve">
     <value>Some updates require a restart and a sign-in to finish installing. With this setting, Windows uses your sign-in info to sign in automatically after the restart, finish setting up your PC, and lock it again.</value>
+  </data>
+  <data name="UIModel_AMDTelemetry_Title" xml:space="preserve">
+    <value>Take part in the AMD User Experience Program</value>
+  </data>
+  <data name="UIModel_AMDTelemetry_Description" xml:space="preserve">
+    <value>AMD Software: Adrenalin Edition sends AMD data on the PC and on how AMD software is used, if you agreed to take part in the program.
+Turning it off records the refusal and turns off the service and the scheduled task of the program. The driver works as before, but the features that ask you to join the program stop working.
+You can join the program for the first time only in the app itself. AMD does not document this way of turning it off.</value>
+  </data>
+  <data name="UIModel_IntelTelemetry_Title" xml:space="preserve">
+    <value>Take part in the Intel Computing Improvement Program</value>
+  </data>
+  <data name="UIModel_IntelTelemetry_Description" xml:space="preserve">
+    <value>Intel Computing Improvement Program sends Intel data on the PC and on how it is used, if you agreed to take part. It comes with Intel Driver &amp; Support Assistant and the drivers of Intel graphics.
+Turning it off stops and disables its services and its scheduled task. You can also decline in Control Panel or uninstall the program.</value>
+  </data>
+  <data name="UIModel_NVIDIATelemetry_Title" xml:space="preserve">
+    <value>Load the telemetry plugins of the NVIDIA driver</value>
+  </data>
+  <data name="UIModel_NVIDIATelemetry_Description" xml:space="preserve">
+    <value>The NVIDIA Display Container service loads the `_NvGSTPlugin` and `_DisplayDriverRAS` plugins, which users consider the telemetry of the driver. Without them, the driver, NVIDIA Control Panel and NVIDIA app work as before.
+NVIDIA does not document this way of turning them off. A restart is required, and a driver update turns the plugins on again.</value>
+  </data>
+  <data name="SettingsGroup_AppTelemetry" xml:space="preserve">
+    <value>Telemetry of other apps</value>
+  </data>
+  <data name="UIModel_Microsoft365Telemetry_Title" xml:space="preserve">
+    <value>Send diagnostic data of Microsoft 365 apps</value>
+  </data>
+  <data name="UIModel_Microsoft365Telemetry_Description" xml:space="preserve">
+    <value>Microsoft 365 apps send Microsoft diagnostic data on how they work. The policy turns off both required and optional data for the current user.
+The data that the services of Microsoft 365 need to work is still sent. Restart the apps for the changes to take effect.</value>
+  </data>
+  <data name="UIModel_VisualStudioTelemetry_Title" xml:space="preserve">
+    <value>Take part in the Visual Studio Customer Experience Improvement Program</value>
+  </data>
+  <data name="UIModel_VisualStudioTelemetry_Description" xml:space="preserve">
+    <value>By default, Visual Studio sends Microsoft data on how it is used. The policy turns this off for all users of the PC.
+Required diagnostic data is still sent.</value>
+  </data>
+  <data name="UIModel_VSCodeTelemetry_Title" xml:space="preserve">
+    <value>Send Visual Studio Code telemetry</value>
+  </data>
+  <data name="UIModel_VSCodeTelemetry_Description" xml:space="preserve">
+    <value>Visual Studio Code sends Microsoft usage data, error reports and crash reports. The `TelemetryLevel` policy turns this off for all users of the PC and works since version 1.99.
+Extensions may have telemetry of their own.</value>
+  </data>
+  <data name="UIModel_DotNetTelemetry_Title" xml:space="preserve">
+    <value>Send .NET SDK telemetry</value>
+  </data>
+  <data name="UIModel_DotNetTelemetry_Description" xml:space="preserve">
+    <value>The .NET SDK sends Microsoft data on the `dotnet` commands you run. The `DOTNET_CLI_TELEMETRY_OPTOUT` environment variable turns this off for all users of the PC.
+The change works for the consoles and the apps started after it.</value>
+  </data>
+  <data name="UIModel_PowerShellTelemetry_Title" xml:space="preserve">
+    <value>Send PowerShell 7 telemetry</value>
+  </data>
+  <data name="UIModel_PowerShellTelemetry_Description" xml:space="preserve">
+    <value>PowerShell 7 sends Microsoft basic telemetry when it starts. The `POWERSHELL_TELEMETRY_OPTOUT` environment variable turns this off for all users of the PC.
+The change works for PowerShell started after it. Version 7.6.2 or later sends no telemetry either when optional diagnostic data of Windows is turned off.</value>
+  </data>
+  <data name="UIModel_EdgeTelemetry_Title" xml:space="preserve">
+    <value>Send Microsoft Edge diagnostic data</value>
+  </data>
+  <data name="UIModel_EdgeTelemetry_Description" xml:space="preserve">
+    <value>Microsoft Edge sends Microsoft data on how it works and, if you allowed it, on the websites you open. The `DiagnosticData` policy turns off required data too, for all users of the PC, although Microsoft recommends keeping it.
+Microsoft Edge will show that it is managed by an organization. Restart it for the changes to take effect.</value>
+  </data>
+  <data name="UIModel_FirefoxTelemetry_Title" xml:space="preserve">
+    <value>Send Firefox telemetry</value>
+  </data>
+  <data name="UIModel_FirefoxTelemetry_Description" xml:space="preserve">
+    <value>Firefox sends Mozilla data on how it works and on how it is used. The `DisableTelemetry` policy turns this off for all users of the PC, although Mozilla recommends keeping the telemetry.
+Firefox may show that it is managed by an organization. Restart it for the changes to take effect.</value>
+  </data>
+  <data name="UIModel_BraveTelemetry_Title" xml:space="preserve">
+    <value>Send Brave statistics</value>
+  </data>
+  <data name="UIModel_BraveTelemetry_Description" xml:space="preserve">
+    <value>Brave sends its developers anonymous data on the features in use (P3A) and a ping that helps count its users. The `BraveP3AEnabled` and `BraveStatsPingEnabled` policies turn this off for all users of the PC. Crash reports are turned off in Brave itself.
+Brave may show that it is managed by an organization. Restart it for the changes to take effect.</value>
+  </data>
+  <data name="UIModel_ThunderbirdTelemetry_Title" xml:space="preserve">
+    <value>Send Thunderbird telemetry</value>
+  </data>
+  <data name="UIModel_ThunderbirdTelemetry_Description" xml:space="preserve">
+    <value>Thunderbird sends its developers data on how it works and on how it is used. The `DisableTelemetry` policy turns this off for all users of the PC.
+Restart Thunderbird for the changes to take effect.</value>
+  </data>
+  <data name="UIModel_AcrobatTelemetry_Title" xml:space="preserve">
+    <value>Send Adobe Acrobat usage data</value>
+  </data>
+  <data name="UIModel_AcrobatTelemetry_Description" xml:space="preserve">
+    <value>Adobe Acrobat and Acrobat Reader send Adobe usage data. The `bUsageMeasurement` policy turns this off for all users of the PC, but only in the DC versions.
+The welcome screen is not shown at startup either. Restart Adobe Acrobat for the changes to take effect.</value>
   </data>
   <data name="SettingsGroup_FileExplorer" xml:space="preserve">
     <value>File Explorer</value>
@@ -986,7 +1203,7 @@
     <value>Show the Widgets icon on the taskbar</value>
   </data>
   <data name="UIModel_TaskbarWidgets_Description" xml:space="preserve">
-    <value>The setting is changed without disabling or removing the UCPD driver.</value>
+    <value>The UCPD driver of Windows does not let programs change this setting. SophiApp for Windows changes it without disabling or removing the driver.</value>
   </data>
   <data name="UIModel_Exception_WidgetsNotInstalled" xml:space="preserve">
     <value>Widgets are not installed.</value>
@@ -1127,7 +1344,8 @@
     <value>Install the Sophia cursors</value>
   </data>
   <data name="UIModel_Cursors_Description" xml:space="preserve">
-    <value>Install the app's own cursors in the Windows 11 style, dark or light. The set has 17 pointers, each drawn in five sizes from 32 to 128 pixels, so they stay sharp at any display scale. The cursors are kept inside the app: no Internet connection is required.</value>
+    <value>The app's own cursors in the style of Windows 11, dark or light. 17 pointers in five sizes from 32 to 128 pixels stay sharp at any display scale.
+No Internet connection is required.</value>
   </data>
   <data name="UIModel_Cursors_Title_1" xml:space="preserve">
     <value>Dark</value>
@@ -1151,7 +1369,8 @@
     <value>Desktop wallpaper JPEG quality</value>
   </data>
   <data name="UIModel_JPEGWallpapersQuality_Description" xml:space="preserve">
-    <value>When you set a JPEG image as the desktop wallpaper or slideshow, Windows reduces the quality of the original image to 85%. A PNG image is not affected. After you choose the maximum quality, set the wallpaper again: Windows stops compressing the image only when the wallpaper is set anew.</value>
+    <value>Windows lowers the quality of JPEG wallpapers to 85%. PNG wallpapers are not affected.
+After you select the maximum quality, set the wallpaper again: Windows compresses it only when it is set.</value>
   </data>
   <data name="UIModel_JPEGWallpapersQuality_Title_1" xml:space="preserve">
     <value>Max</value>
@@ -1196,7 +1415,7 @@
     <value>OneDrive</value>
   </data>
   <data name="UIModel_OneDrive_Description" xml:space="preserve">
-    <value>The OneDrive user folder won't be removed if any files are found there. An Internet connection is required to download the OneDrive installer from the Microsoft server.</value>
+    <value>OneDrive is the Microsoft cloud storage. The OneDrive user folder won't be removed if any files are found there. An Internet connection is required to download the OneDrive installer from the Microsoft server.</value>
   </data>
   <data name="UIModel_OneDrive_Folder" xml:space="preserve">
     <value>Open the OneDrive folder</value>
@@ -1235,7 +1454,8 @@
     <value>Install Linux on Windows with WSL</value>
   </data>
   <data name="UIModel_InstallWSL_Description" xml:space="preserve">
-    <value>Enable Windows Subsystem for Linux (WSL), install the latest WSL Linux kernel version and the selected Linux distribution. The `Receive updates for other Microsoft products` setting will be enabled automatically to receive kernel updates. An Internet connection is required. A restart is required after WSL is turned on for the first time.</value>
+    <value>Enable Windows Subsystem for Linux (WSL), install the latest Linux kernel and the selected distribution. The `Receive updates for other Microsoft products` setting will be turned on to keep the kernel updated.
+An Internet connection is required. A restart is required after WSL is turned on for the first time.</value>
   </data>
   <data name="UIModel_InstallWSL_NoChoice" xml:space="preserve">
     <value>Choose distro</value>
@@ -1250,31 +1470,34 @@
     <value>Microsoft Visual C++ Redistributable Packages 2017–2026 x86</value>
   </data>
   <data name="UIModel_InstallVisualC_x86_Description" xml:space="preserve">
-    <value>The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+    <value>Microsoft libraries that many apps and games cannot start without. 32-bit apps need the x86 version, in 64-bit Windows too. The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
   </data>
   <data name="UIModel_InstallVisualC_x64_Title" xml:space="preserve">
     <value>Microsoft Visual C++ Redistributable Packages 2017–2026 x64</value>
   </data>
   <data name="UIModel_InstallVisualC_x64_Description" xml:space="preserve">
-    <value>The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+    <value>Microsoft libraries that many apps and games cannot start without. 64-bit apps need the x64 version. The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_10_Title" xml:space="preserve">
     <value>.NET Desktop Runtime 10 x64</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_10_Description" xml:space="preserve">
-    <value>.NET is the successor to .NET Framework. You need to install .NET 10 if an app was built for this version, even if other .NET versions are already installed. .NET 10 is an LTS (Long Term Support) release. The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+    <value>Apps built for .NET 10 need this version even if other .NET versions are installed. It is an LTS (Long Term Support) release.
+The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_11_Title" xml:space="preserve">
     <value>.NET Desktop Runtime 11 x64</value>
   </data>
   <data name="UIModel_InstallDotNetRuntime_11_Description" xml:space="preserve">
-    <value>.NET is the successor to .NET Framework. You need to install .NET 11 if an app was built for this version, even if other .NET versions are already installed. .NET 11 is an STS (Standard Term Support) release. The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
+    <value>Apps built for .NET 11 need this version even if other .NET versions are installed. It is an STS (Standard Term Support) release.
+The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
   </data>
   <data name="UIModel_WindowsSandbox_Title" xml:space="preserve">
     <value>Enable Windows Sandbox</value>
   </data>
   <data name="UIModel_WindowsSandbox_Description" xml:space="preserve">
-    <value>Windows Sandbox provides a lightweight desktop environment to safely run applications in isolation. Software installed inside the Windows Sandbox environment remains sandboxed and runs separately from the host machine. A sandbox is temporary: when it's closed, all software, files, and state are deleted. You get a brand-new instance of the sandbox every time you open the application. Available only in the Pro, Enterprise, and Education editions. Virtualization must be turned on in the UEFI settings. A restart is required.</value>
+    <value>Windows Sandbox is a temporary desktop for running apps safely. Whatever is installed in it does not affect the main system and is deleted when the sandbox is closed.
+It needs the Pro, Enterprise, or Education edition and virtualization turned on in the UEFI settings. A restart is required.</value>
   </data>
   <data name="UIModel_Exception_WindowsSandbox_UndefinedState" xml:space="preserve">
     <value>The Windows Sandbox state is undefined.</value>
@@ -1289,7 +1512,8 @@
     <value>Windows Recall</value>
   </data>
   <data name="UIModel_Recall_Description" xml:space="preserve">
-    <value>Recall takes snapshots of the screen and lets you search them with AI. It works only on Copilot+ PCs with an AI accelerator (NPU). `Uninstall` removes the Recall component from Windows, `Restore` brings it back; an Internet connection may be needed to restore it.</value>
+    <value>Recall takes snapshots of the screen and lets you search them with AI. It works only on Copilot+ PCs with an AI accelerator (NPU).
+`Uninstall` removes the Recall component from Windows, `Restore` brings it back. An Internet connection may be needed to restore it.</value>
   </data>
   <data name="UIModel_Exception_Recall_Missing" xml:space="preserve">
     <value>This version of Windows has no Recall component.</value>
@@ -1298,7 +1522,7 @@
     <value>Enable Click to Do</value>
   </data>
   <data name="UIModel_ClickToDo_Description" xml:space="preserve">
-    <value>Click to Do offers actions on what is on the screen, such as summarizing text or removing the background of an image, when you press Win+Q or Win+click. It needs a built-in AI accelerator (NPU), so it works only on Copilot+ PCs.</value>
+    <value>Click to Do offers actions on what is on the screen, such as summarizing text or removing the background of an image, when you press Win+Q or Win+click. It works only on Copilot+ PCs: a built-in AI accelerator (NPU) alone is not enough.</value>
   </data>
   <data name="UIModel_NotepadAI_Title" xml:space="preserve">
     <value>Enable Copilot in Notepad</value>
@@ -1310,25 +1534,28 @@
     <value>Enable AI image generation in Paint</value>
   </data>
   <data name="UIModel_PaintAI_Description" xml:space="preserve">
-    <value>Image Creator, Cocreator and generative fill in the Copilot menu of Paint. Paint shows Image Creator only in the regions where Microsoft offers it, and Cocreator and generative fill need a built-in AI accelerator (NPU), so on some PCs nothing changes. Microsoft gives no policy for generative erase and background removal: they and the Copilot button stay. Restart Paint to apply the change.</value>
+    <value>Image Creator, Cocreator and generative fill in the Copilot menu. Not every PC has them: the first depends on the region, the others need an AI accelerator (NPU).
+Generative erase, background removal and the Copilot button stay: there are no policies for them. Restart Paint to apply the change.</value>
   </data>
   <data name="UIModel_Microsoft365AI_Title" xml:space="preserve">
     <value>Enable Copilot and the experiences that analyze your content in Microsoft 365 apps</value>
   </data>
   <data name="UIModel_Microsoft365AI_Description" xml:space="preserve">
-    <value>Microsoft has no policy for Copilot itself in Microsoft 365 apps. Copilot is one of the experiences that analyze your content, and they are turned on and off together, so Designer, Editor suggestions, Translator and dictation are turned off as well. Applies to the current user.</value>
+    <value>There is no separate policy for Copilot in Microsoft 365 apps. The other features that analyze your content are turned off with it: Designer, the suggestions of Editor, Translator, and dictation.
+This applies to the current user.</value>
   </data>
   <data name="UIModel_EdgeAI_Title" xml:space="preserve">
     <value>Enable Copilot and AI features in Microsoft Edge</value>
   </data>
   <data name="UIModel_EdgeAI_Description" xml:space="preserve">
-    <value>Copilot on the new tab page and in the address bar, Copilot browsing actions, Remix, Interactive Brief, AI search in the history, AI generated themes, built-in AI APIs for websites and the local AI model. The policies that apply only to work accounts are not set. When the features are turned off, Microsoft Edge shows that it is managed by your organization. Restart Microsoft Edge to apply the change.</value>
+    <value>Copilot on the new tab page and in the address bar, its browsing actions, AI search in the history, AI themes, Remix, Interactive Brief, AI APIs for websites and the local AI model.
+Microsoft Edge will show that it is managed by your organization. Restart it to apply the change.</value>
   </data>
   <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
-    <value>Your PC does not have a built-in AI accelerator (NPU), so Recall does not work on it. The component can still be removed.</value>
+    <value>Your PC is not a Copilot+ PC, so Recall does not work on it. The component can still be removed.</value>
   </data>
   <data name="UIModel_Exception_NoAIAccelerator" xml:space="preserve">
-    <value>Your PC does not have a built-in AI accelerator (NPU), which Click to Do needs.</value>
+    <value>Your PC is not a Copilot+ PC, which Click to Do needs.</value>
   </data>
   <data name="SettingsGroup_Updates" xml:space="preserve">
     <value>Windows Update</value>
@@ -1337,7 +1564,7 @@
     <value>Enable Windows Update Delivery Optimization</value>
   </data>
   <data name="UIModel_DeliveryOptimization_Description" xml:space="preserve">
-    <value>Delivery Optimization lets your PC get Windows updates and Microsoft Store apps from other PCs on your local network or on the Internet that have already downloaded them, and send them to other PCs in the same way. It reduces the Internet traffic when several devices are updated and makes downloads more reliable on a slow connection.</value>
+    <value>Windows can download updates and Microsoft Store apps from other PCs on your local network or on the Internet, and send them to other PCs in the same way. This saves traffic when several devices are updated and helps on a slow connection.</value>
   </data>
   <data name="UIModel_UpdateMicrosoftProducts_Title" xml:space="preserve">
     <value>Receive updates for other Microsoft products</value>
@@ -1388,13 +1615,17 @@
     <value>Enable hibernation</value>
   </data>
   <data name="UIModel_Hibernation_Description" xml:space="preserve">
-    <value>Hibernation is a power-saving state used primarily on laptops. Unlike sleep, hibernation saves your open documents and programs to the `%SystemDrive%\hiberfil.sys` file on the system drive and turns off your computer. By default, the size of the hidden protected system file `%SystemDrive%\hiberfil.sys` is 40% of the total amount of RAM installed. Disabling hibernation will also disable fast startup, and Hibernate will no longer be shown in the Power menu. It is not recommended to turn hibernation off on laptops.</value>
+    <value>Hibernation saves your open documents and programs to the hidden `%SystemDrive%\hiberfil.sys` file and turns off the PC. By default, the size of the file is 40% of the installed RAM.
+Fast startup and the Hibernate item of the Power menu are turned off together with it. It is not recommended to turn hibernation off on laptops.</value>
   </data>
   <data name="UIModel_Exception_HibernationNotSupported" xml:space="preserve">
     <value>The firmware of this device does not support hibernation.</value>
   </data>
   <data name="UIModel_Exception_ApplyFailed" xml:space="preserve">
     <value>The setting could not be applied. See the log file for details.</value>
+  </data>
+  <data name="UIModel_Exception_NotSignedByMicrosoft" xml:space="preserve">
+    <value>The file {0} has no valid signature of Microsoft, so it was not run.</value>
   </data>
   <data name="UIModel_PowerPlan_Title" xml:space="preserve">
     <value>Choose a power plan</value>
@@ -1475,7 +1706,8 @@
     <value>Enable thumbnail cache removal</value>
   </data>
   <data name="UIModel_ThumbnailCacheRemoval_Description" xml:space="preserve">
-    <value>Windows automatically deletes the thumbnail cache after a restart or shutdown via the `SilentCleanup` scheduled task, and File Explorer has to re-create thumbnails. You can disable thumbnail cache removal to keep the cache from being deleted automatically. The thumbnail cache is stored as .db files in the `%LOCALAPPDATA%\Microsoft\Windows\Explorer` folder.</value>
+    <value>After a restart or shutdown, Windows deletes the thumbnail cache with the `SilentCleanup` task, and File Explorer creates the thumbnails again.
+The cache is stored in the `%LOCALAPPDATA%\Microsoft\Windows\Explorer` folder.</value>
   </data>
   <data name="UIModel_Win32LongPathsSupport_Title" xml:space="preserve">
     <value>Enable Windows long path support</value>
@@ -1565,7 +1797,8 @@
     <value>Set default apps for file types</value>
   </data>
   <data name="UIModel_SetAssociation_Description" xml:space="preserve">
-    <value>Windows protects the choice of a default app with a hash. SophiApp for Windows registers the program, calculates the hash, and makes the program the default app for a file extension or a protocol without the `How do you want to open this file?` pop-up. Select **Add**, then specify the program (its path or its ProgId), the extension, and, if you want, an icon for the files of that type. All default apps can be exported to a file and imported from it, for example after Windows is reinstalled: the apps listed in the file have to be installed first.</value>
+    <value>Sets the default app for a file extension or a protocol without the `How do you want to open this file?` pop-up. Select **Add**, then specify the program (its path or its ProgId), the extension, and, if you want, an icon for the files.
+All default apps can be exported to a file and imported from it, for example after Windows is reinstalled. Install the apps listed in the file first.</value>
   </data>
   <data name="Association_Program.Header" xml:space="preserve">
     <value>Path to the program or its ProgId</value>
@@ -1648,6 +1881,15 @@
   <data name="UIModel_Exception_PackageNotInstalled" xml:space="preserve">
     <value>The "{0}" app is not installed.</value>
   </data>
+  <data name="UIModel_Exception_GraphicsCardNotFound" xml:space="preserve">
+    <value>This PC has no {0} graphics card.</value>
+  </data>
+  <data name="UIModel_Exception_DriverNotInstalled" xml:space="preserve">
+    <value>The {0} graphics driver is not installed.</value>
+  </data>
+  <data name="UIModel_Exception_StoreAppNotInstalled" xml:space="preserve">
+    <value>The Microsoft Store version of the "{0}" app is not installed.</value>
+  </data>
   <data name="UIModel_Autoplay_Title" xml:space="preserve">
     <value>Use AutoPlay for all media and devices</value>
   </data>
@@ -1670,7 +1912,7 @@
     <value>Display the Stop error parameters when a BSoD occurs</value>
   </data>
   <data name="UIModel_BSoDStopError_Description" xml:space="preserve">
-    <value>By default, Windows shows only the name of the Stop error when a BSoD occurs. With this setting, the blue screen also shows the parameters of the error, which help to identify the cause of a BSoD. A restart is required.</value>
+    <value>By default, the blue screen of death (BSoD) shows only the name of the Stop error. With this setting, it also shows the error parameters that help find the cause. A restart is required.</value>
   </data>
   <data name="UIModel_RegistryBackup_Title" xml:space="preserve">
     <value>Enable automatic backup of the Windows registry</value>
@@ -1697,7 +1939,7 @@
     <value>UWP apps</value>
   </data>
   <data name="PageNote_UwpApps" xml:space="preserve">
-    <value>Check the UWP apps to uninstall and select Apply. The list is not prepared in advance: it is built in real time with the apps' native icons and localized names taken from Windows.</value>
+    <value>Check the apps to uninstall and select **Apply**. The list shows only what is installed on this PC.</value>
   </data>
   <data name="UwpPage_ForAllUsers.Header" xml:space="preserve">
     <value>Show packages for all users</value>
@@ -1720,14 +1962,12 @@
   <data name="UIModel_ContextMenu_CopyPackageName.Text" xml:space="preserve">
     <value>Copy package name</value>
   </data>
-  <data name="NavigationItem_Gaming" xml:space="preserve">
-    <value>Gaming</value>
-  </data>
   <data name="UIModel_XBOXGameBar_Title" xml:space="preserve">
     <value>Enable XBOX Game Bar</value>
   </data>
   <data name="UIModel_XBOXGameBar_Description" xml:space="preserve">
-    <value>Turn it off to prevent the `You'll need a new app to open this ms-gamingoverlay` pop-up message, even if you uninstalled the XBOX Game Bar app before.</value>
+    <value>XBOX Game Bar opens over a game with Win+G: it records the game and shows the performance.
+Turn it off to prevent the `You'll need a new app to open this ms-gamingoverlay` message, even if the app itself is already uninstalled.</value>
   </data>
   <data name="UIModel_XBOXGameTips_Title" xml:space="preserve">
     <value>Show XBOX Game Bar tips</value>
@@ -1736,7 +1976,8 @@
     <value>Enable hardware-accelerated GPU scheduling</value>
   </data>
   <data name="UIModel_GPUScheduling_Description" xml:space="preserve">
-    <value>With hardware-accelerated GPU scheduling, the graphics card manages its own video memory and the order of the work it gets, which takes some load off the CPU and may reduce latency. Do not expect a significant impact on performance. It works only with a dedicated GPU and WDDM version 2.7 or higher. A restart is required.</value>
+    <value>The graphics card manages its own memory and the queue of its work. This takes some load off the CPU and may reduce latency, but do not expect a significant gain in performance.
+It needs a dedicated GPU with a WDDM 2.7 driver or later. A restart is required.</value>
   </data>
   <data name="UIModel_Exception_GPUScheduling_VirtualMachine" xml:space="preserve">
     <value>Windows is running on a virtual machine.</value>
@@ -1748,19 +1989,250 @@
     <value>WDDM version 2.7 or higher is required. The current WDDM version is {0}.</value>
   </data>
   <data name="PageNote_Tasks_Title" xml:space="preserve">
-    <value>Windows cleanup tasks</value>
+    <value>How the maintenance works</value>
   </data>
   <data name="PageNote_Tasks" xml:space="preserve">
-    <value>The scheduled tasks below are sufficient to keep Windows clean. There is no need to constantly clean other system folders, as is often advised on the Internet. The tasks respect the **Do not disturb** mode: their notifications won't pop up while you are playing a game, watching a video in full screen, or when the mode is turned on.</value>
+    <value>These tasks are enough: you do not need to clean other system folders.</value>
+  </data>
+  <data name="PageNote_Tasks_Run" xml:space="preserve">
+    <value>You can start a created task at once with the **Run** button on its card. Notifications do not appear in the **Do not disturb** mode, in a game, or during a full-screen video.</value>
+  </data>
+  <data name="PageNote_Tasks_Search" xml:space="preserve">
+    <value>The search at the bottom of the page finds unneeded installers and previous versions of drivers. Only what you check is removed.</value>
   </data>
   <data name="TaskSchedulerPage_OpenTaskScheduler.Content" xml:space="preserve">
     <value>Open Task Scheduler</value>
+  </data>
+  <data name="SettingScheduledTask_Run.Content" xml:space="preserve">
+    <value>Run</value>
+  </data>
+  <data name="SettingScheduledTask_QuietHours.Message" xml:space="preserve">
+    <value>The Do not disturb mode is on, and the task waits until it is turned off. Turn it off in the notification settings: the task goes on within 10 minutes.</value>
+  </data>
+  <data name="SettingScheduledTask_OpenQuietHours.Content" xml:space="preserve">
+    <value>Open notification settings</value>
+  </data>
+  <data name="TaskStatus_Running" xml:space="preserve">
+    <value>Running…</value>
+  </data>
+  <data name="TaskStatus_NeverRun" xml:space="preserve">
+    <value>It has not run yet.</value>
+  </data>
+  <data name="TaskStatus_LastRun" xml:space="preserve">
+    <value>Last run: {0}.</value>
+  </data>
+  <data name="TaskStatus_NextRun" xml:space="preserve">
+    <value>Next run: {0}.</value>
+  </data>
+  <data name="TaskStatus_NextReminder" xml:space="preserve">
+    <value>Next reminder: {0}.</value>
+  </data>
+  <data name="TaskStatus_Freed" xml:space="preserve">
+    <value>Freed {0}.</value>
+  </data>
+  <data name="TaskStatus_Done" xml:space="preserve">
+    <value>Done.</value>
+  </data>
+  <data name="TaskStatus_NotStarted" xml:space="preserve">
+    <value>The task could not be started: the task or its file was removed or changed. Create the task again.</value>
+  </data>
+  <data name="TaskStatus_Gigabytes" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="TaskStatus_Megabytes" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Panel_CreatedTasks.Message" xml:space="preserve">
+    <value>The cleanup tasks are created. Run the first cleanup now, without waiting for the schedule.</value>
+  </data>
+  <data name="Button_RunCreatedTasks.Content" xml:space="preserve">
+    <value>Run</value>
+  </data>
+  <data name="TaskSchedulerPage_Scheduled.Text" xml:space="preserve">
+    <value>On a schedule</value>
+  </data>
+  <data name="TaskSchedulerPage_Search.Text" xml:space="preserve">
+    <value>Find and remove</value>
+  </data>
+  <data name="CleanupSearch_Find" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="CleanupSearch_FindAgain" xml:space="preserve">
+    <value>Search again</value>
+  </data>
+  <data name="CleanupSearch_Searching" xml:space="preserve">
+    <value>Searching…</value>
+  </data>
+  <data name="CleanupSearch_SelectAll.Content" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="CleanupSearch_Selected" xml:space="preserve">
+    <value>Selected: {0} ({1})</value>
+  </data>
+  <data name="CleanupSearch_NothingSelected" xml:space="preserve">
+    <value>Nothing is selected</value>
+  </data>
+  <data name="CleanupSearch_More" xml:space="preserve">
+    <value>Show the rest: {0} ({1})</value>
+  </data>
+  <data name="CleanupSearch_Move.Content" xml:space="preserve">
+    <value>Move to a folder…</value>
+  </data>
+  <data name="CleanupSearch_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="CleanupSearch_DeleteSize" xml:space="preserve">
+    <value>Delete {0}</value>
+  </data>
+  <data name="CleanupSearch_AcceptRisk" xml:space="preserve">
+    <value>I understand the risk and choose to delete</value>
+  </data>
+  <data name="CleanupSearch_AcceptMoveRisk" xml:space="preserve">
+    <value>I understand the risk and choose to move</value>
+  </data>
+  <data name="CleanupSearch_MoveNow" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="Dialog_CleanupDelete_Title" xml:space="preserve">
+    <value>Delete what is selected?</value>
+  </data>
+  <data name="Dialog_CleanupMove_Title" xml:space="preserve">
+    <value>Move what is selected?</value>
+  </data>
+  <data name="CleanupSearch_Installer_Title" xml:space="preserve">
+    <value>Unused installer files</value>
+  </data>
+  <data name="CleanupSearch_Installer_Description" xml:space="preserve">
+    <value>The .msi and .msp files in the {0} folder that removed programs have left behind. The search deletes nothing.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Found" xml:space="preserve">
+    <value>Files found: {0} ({1}). Files left alone: {2}, installed programs need them.</value>
+  </data>
+  <data name="CleanupSearch_Installer_NothingFound" xml:space="preserve">
+    <value>No unused files: installed programs need every file in the folder (files: {0}, {1}).</value>
+  </data>
+  <data name="CleanupSearch_Installer_Failed" xml:space="preserve">
+    <value>Windows Installer has not reported all the files it needs, so nothing is offered for removal. Search again later.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Busy" xml:space="preserve">
+    <value>A program is being installed, updated or removed now. Try again when it is done.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveInside" xml:space="preserve">
+    <value>This folder is inside {0}. Choose another one.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveFailed" xml:space="preserve">
+    <value>The chosen folder cannot be written to. Choose another one.</value>
+  </data>
+  <data name="CleanupSearch_Installer_NothingRemoved" xml:space="preserve">
+    <value>Nothing is removed: the files are in use, have changed since the search, or are needed again. Search again.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Deleted" xml:space="preserve">
+    <value>Files deleted: {0}, freed {1}.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Moved" xml:space="preserve">
+    <value>Files moved: {0} ({1}) to the folder {2}.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Skipped" xml:space="preserve">
+    <value>Files skipped: {0}, they are in use, have changed since the search, or are needed again.</value>
+  </data>
+  <data name="CleanupSearch_Installer_DeleteQuestion" xml:space="preserve">
+    <value>The files will be deleted for good: {0} ({1}). If in doubt, move them to another folder instead: a file can be put back from there.</value>
+  </data>
+  <data name="CleanupSearch_Installer_Risk" xml:space="preserve">
+    <value>The list has only the files that Windows Installer does not list for any program. If a program still needs such a file when it is updated, repaired or removed, the program will have to be installed again.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveQuestion" xml:space="preserve">
+    <value>The files will be moved from the {3} folder to the folder {2}: {0} ({1}). A file can be put back from there.</value>
+  </data>
+  <data name="CleanupSearch_Installer_MoveRisk" xml:space="preserve">
+    <value>The list has only the files that Windows Installer does not list for any program. If a program still needs such a file when it is updated, repaired or removed, put the file back by hand.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Title" xml:space="preserve">
+    <value>Old drivers</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Description" xml:space="preserve">
+    <value>The previous versions of drivers that Windows keeps after an update and that no device uses. The search deletes nothing.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Item" xml:space="preserve">
+    <value>Version {0} of {1}, a newer one is there: {2} · {3} ({4})</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Found" xml:space="preserve">
+    <value>Old packages found: {0} ({1}). Packages left alone: {2}, they are the latest versions and the drivers in use.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_NothingFound" xml:space="preserve">
+    <value>No old drivers: the store has only the latest versions and the drivers in use (packages: {0}).</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Failed" xml:space="preserve">
+    <value>Windows has not reported which drivers the store has and which of them are in use, so nothing is offered for removal. Search again later.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_MoveInside" xml:space="preserve">
+    <value>This folder is inside the Windows folder. Choose another one.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_NothingRemoved" xml:space="preserve">
+    <value>Nothing is removed: the drivers are in use again, their copies could not be saved, or Windows has refused to delete them. Search again.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Deleted" xml:space="preserve">
+    <value>Packages deleted: {0}, freed {1}.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Moved" xml:space="preserve">
+    <value>Packages deleted: {0} ({1}), their copies are saved to the folder {2}. A driver can be put back from its copy with the command pnputil /add-driver.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Skipped" xml:space="preserve">
+    <value>Packages skipped: {0}, they are in use again, their copies could not be saved, or Windows has refused to delete them.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_DeleteQuestion" xml:space="preserve">
+    <value>The driver packages will be deleted from the Windows driver store for good: {0} ({1}). A driver cannot be rolled back to such a version afterwards. If in doubt, move them to another folder instead: copies stay there.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_Risk" xml:space="preserve">
+    <value>The list has only the packages that no device uses and that have a newer version. If the new driver turns out to be faulty, the previous one will have to be downloaded from the manufacturer of the device.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_MoveQuestion" xml:space="preserve">
+    <value>The driver packages will be deleted from the Windows driver store, and their copies will be saved to the folder {2}: {0} ({1}). A driver can be put back from its copy with the command pnputil /add-driver.</value>
+  </data>
+  <data name="CleanupSearch_Drivers_MoveRisk" xml:space="preserve">
+    <value>The list has only the packages that no device uses and that have a newer version. If the new driver turns out to be faulty, the previous one will have to be put back from its copy by hand.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Title" xml:space="preserve">
+    <value>Driver installer leftovers</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Description" xml:space="preserve">
+    <value>The unpacked and downloaded installers of NVIDIA, AMD and Intel drivers that stay on the disk after the installation. The search deletes nothing.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Installer" xml:space="preserve">
+    <value>Unpacked {0} installer</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Download" xml:space="preserve">
+    <value>Downloaded {0} driver installers</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Found" xml:space="preserve">
+    <value>Folders found: {0} ({1}). The folders that installed programs point to are left alone.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_NothingFound" xml:space="preserve">
+    <value>No leftovers.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Failed" xml:space="preserve">
+    <value>The list of installed programs could not be read, so nothing is offered for removal. Search again later.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_NothingRemoved" xml:space="preserve">
+    <value>Nothing is removed: the files are in use, or installed programs need the folders again. Search again.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Deleted" xml:space="preserve">
+    <value>Folders deleted: {0}, freed {1}.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Skipped" xml:space="preserve">
+    <value>Folders skipped: {0}, their files are in use, or the folders are needed again.</value>
+  </data>
+  <data name="CleanupSearch_Graphics_DeleteQuestion" xml:space="preserve">
+    <value>The folders will be deleted for good: {0} ({1}).</value>
+  </data>
+  <data name="CleanupSearch_Graphics_Risk" xml:space="preserve">
+    <value>The list has only the folders that no program, service, startup entry or scheduled task points to. If such a folder is still needed, the driver or the program will have to be installed again.</value>
   </data>
   <data name="UIModel_CleanupTask_Title" xml:space="preserve">
     <value>Create Windows Cleanup scheduled task</value>
   </data>
   <data name="UIModel_CleanupTask_Description" xml:space="preserve">
-    <value>Create the `Windows Cleanup` task and the `Windows Cleanup Notification` task, which shows a pop-up notification, in the Sophia folder of Task Scheduler to clean up unused files and Windows updates. Every 30 days a native notification prompts you to run the cleanup, and another one appears when it completes.</value>
+    <value>Two tasks appear in the Sophia folder of Task Scheduler. `Windows Cleanup Notification` shows a notification every 30 days and offers to start the cleanup. `Windows Cleanup` deletes unused files and old Windows updates.</value>
   </data>
   <data name="TaskScheduler_WindowsCleanup_Description" xml:space="preserve">
     <value>Cleaning up unused Windows files and updates using the built-in Disk Cleanup app. The scheduled task can run only if the user "{0}" is signed in.</value>
@@ -1781,7 +2253,8 @@
     <value>Create SoftwareDistribution scheduled task</value>
   </data>
   <data name="UIModel_SoftwareDistributionTask_Description" xml:space="preserve">
-    <value>Create the `SoftwareDistribution` task in the Sophia folder of Task Scheduler to clean up the `%SystemRoot%\SoftwareDistribution\Download` folder, where Windows update installation files are downloaded. The task waits until the Windows Update service has finished running. It runs every 90 days and shows a native Windows notification when it completes.</value>
+    <value>The `SoftwareDistribution` task appears in the Sophia folder of Task Scheduler. Every 90 days it cleans up the `%SystemRoot%\SoftwareDistribution\Download` folder, where Windows downloads its updates, and shows a notification.
+If Windows Update is working, the task waits until it has finished.</value>
   </data>
   <data name="TaskScheduler_SoftwareDistribution_Description" xml:space="preserve">
     <value>Cleaning up the Windows update cache folder "{1}". The scheduled task can run only if the user "{0}" is signed in.</value>
@@ -1793,7 +2266,7 @@
     <value>Create Temp scheduled task</value>
   </data>
   <data name="UIModel_TempTask_Description" xml:space="preserve">
-    <value>Create the `Temp` task in the Sophia folder of Task Scheduler to clean up the `%TEMP%` folder. Only files older than one day are deleted. The task runs every 60 days and shows a native Windows notification when it completes.</value>
+    <value>The `Temp` task appears in the Sophia folder of Task Scheduler. Every 60 days it deletes files older than one day from the `%TEMP%` folder and shows a notification.</value>
   </data>
   <data name="TaskScheduler_TempTask_Description" xml:space="preserve">
     <value>Cleaning up the temporary folder "{1}" (%TEMP%). The scheduled task can run only if the user "{0}" is signed in.</value>
@@ -1820,7 +2293,7 @@
     <value>Enable sandboxing for Microsoft Defender</value>
   </data>
   <data name="UIModel_DefenderSandbox_Description" xml:space="preserve">
-    <value>Running Microsoft Defender in a sandbox ensures that in the unlikely event of a compromise, malicious actions are limited to the isolated environment, protecting the rest of the system from harm. A restart is required.</value>
+    <value>Microsoft Defender will run in an isolated environment. If it is ever compromised, the rest of the system stays safe. A restart is required.</value>
   </data>
   <data name="UIModel_EventViewerCustomView_Title" xml:space="preserve">
     <value>Create the `Process Creation` custom view in Event Viewer</value>
@@ -1844,13 +2317,14 @@
     <value>Mark files that have been downloaded from the Internet as unsafe</value>
   </data>
   <data name="UIModel_SaveZoneInformation_Description" xml:space="preserve">
-    <value>Attachment Manager is included in Windows to protect your PC from unsafe files downloaded from the Internet. If Attachment Manager identifies an attachment that might be unsafe, it prevents (blocks) you from opening the file or warns you before you open it. The metadata is saved as an Alternate Data Stream (ADS). If you wish to unblock a downloaded file manually, right-click it, select Properties, and click `Unblock`.</value>
+    <value>Attachment Manager of Windows marks the files downloaded from the Internet: it warns you before they are opened or blocks the unsafe ones.
+To unblock one file manually, right-click it, select `Properties`, and click `Unblock`.</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Title" xml:space="preserve">
     <value>Configure DNS using DNS-over-HTTPS</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Description" xml:space="preserve">
-    <value>DNS-over-HTTPS encrypts DNS queries, so others on the network cannot see which sites you open or replace the answers. The DNS servers of the selected provider are set for the network adapter currently in use. [Learn more about the DNS-over-HTTPS client in Windows](https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support)</value>
+    <value>DNS-over-HTTPS encrypts DNS queries, so others on the network cannot read them or replace the answers. The DNS servers of the selected provider are set for the network adapter currently in use. [Learn more about the DNS-over-HTTPS client in Windows](https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support)</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Title_1" xml:space="preserve">
     <value>Cloudflare DNS</value>
@@ -1895,7 +2369,8 @@
     <value>Configure UAC behavior</value>
   </data>
   <data name="UIModel_AdminApprovalMode_Description" xml:space="preserve">
-    <value>When User Account Control (UAC) is enabled, Windows prompts for consent or prompts for credentials of a valid local administrator account before starting a program or task that requires a full administrator access token. This prompt ensures that no malicious software can be silently installed or run. With `Never notify`, apps can make changes to your computer without asking you, so this protection is turned off. Not recommended.</value>
+    <value>User Account Control (UAC) asks for permission before a program gets administrator rights. This way, malicious software cannot be silently installed or run.
+With `Never notify`, this protection is off. Not recommended.</value>
   </data>
   <data name="UIModel_AdminApprovalMode_Title_1" xml:space="preserve">
     <value>Notify me only when apps try to make changes to my computer</value>
@@ -1937,7 +2412,7 @@
     <value>Wisely</value>
   </data>
   <data name="SettingsPage_ReportBug.Text" xml:space="preserve">
-    <value>Found a bug? Let us know!</value>
+    <value>Have a question or found a bug? Let us know!</value>
   </data>
   <data name="App_Website.Text" xml:space="preserve">
     <value>Website</value>
@@ -2014,6 +2489,9 @@
   <data name="Dialog_Restore_Text" xml:space="preserve">
     <value>Windows will restart at once and return the system files, the registry, the installed programs and the drivers to the state they had when the restore point was created. Your personal files are not changed. Save your work in other programs first.</value>
   </data>
+  <data name="Dialog_Restore_Apps" xml:space="preserve">
+    <value>After the restore, Microsoft Store apps such as Terminal or Paint may fail to open at the first try. Open them once more: that is how Windows itself behaves.</value>
+  </data>
   <data name="Dialog_Restore_Restart" xml:space="preserve">
     <value>Restore and restart</value>
   </data>
@@ -2053,6 +2531,54 @@
   <data name="SettingsPage_HideChanges.Content" xml:space="preserve">
     <value>Do not show the list of changes after an update</value>
   </data>
+  <data name="SettingsPage_PageNotes.Header" xml:space="preserve">
+    <value>Page notes</value>
+  </data>
+  <data name="SettingsPage_PageNotes.Description" xml:space="preserve">
+    <value>The windows that explain how the settings, the list of UWP apps and the Windows maintenance work when a page is opened for the first time.</value>
+  </data>
+  <data name="SettingsPage_ShowPageNotes.Content" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="SystemPage_UpdateRepair.Header" xml:space="preserve">
+    <value>Windows Update repair</value>
+  </data>
+  <data name="SystemPage_UpdateRepair.Description" xml:space="preserve">
+    <value>Repair Windows Update if it does not find updates or cannot install them.</value>
+  </data>
+  <data name="SystemPage_UpdateRepairButton.Content" xml:space="preserve">
+    <value>Repair</value>
+  </data>
+  <data name="SettingsPage_Insider.Header" xml:space="preserve">
+    <value>Windows Insider Program</value>
+  </data>
+  <data name="SettingsPage_Insider.Description" xml:space="preserve">
+    <value>Repair joining the program if its page in Windows Settings is missing or does not let you join.</value>
+  </data>
+  <data name="Button_OpenWindowsInsider.Content" xml:space="preserve">
+    <value>Open the page of the program</value>
+  </data>
+  <data name="Button_RepairInsider.Content" xml:space="preserve">
+    <value>Repair</value>
+  </data>
+  <data name="Dialog_Insider_Title" xml:space="preserve">
+    <value>Repair joining the Windows Insider Program?</value>
+  </data>
+  <data name="Dialog_Insider_Text" xml:space="preserve">
+    <value>The app removes the policies that turn preview builds off or pin the Windows version, turns on optional diagnostic data and the telemetry service (DiagTrack), and resets the Windows Insider settings of this device.</value>
+  </data>
+  <data name="Dialog_Insider_Leaves" xml:space="preserve">
+    <value>A device that is in the program leaves it: join again in Windows Settings. The settings you have selected in the app but not applied are dropped.</value>
+  </data>
+  <data name="SettingsPage_InsiderRepaired.Message" xml:space="preserve">
+    <value>Joining the Windows Insider Program is repaired. Open the page of the program and join. If the page has not changed, restart the PC.</value>
+  </data>
+  <data name="SettingsPage_InsiderNotRepaired.Message" xml:space="preserve">
+    <value>Joining the Windows Insider Program could not be repaired completely. See the log file for details.</value>
+  </data>
+  <data name="Panel_Status_RepairingInsider" xml:space="preserve">
+    <value>Repairing joining the Windows Insider Program</value>
+  </data>
   <data name="SettingsPage_Reset.Header" xml:space="preserve">
     <value>Windows default settings</value>
   </data>
@@ -2062,6 +2588,45 @@
   <data name="Button_ResetToDefaults.Content" xml:space="preserve">
     <value>Reset</value>
   </data>
+  <data name="SettingsPage_LastApply.Header" xml:space="preserve">
+    <value>Undo the last applied settings</value>
+  </data>
+  <data name="SettingsPage_LastApply_Text" xml:space="preserve">
+    <value>{0}. Applied: {1}, can be returned: {2}. The values Windows had before are chosen. Uninstalled apps, installs, and actions are not undone.</value>
+  </data>
+  <data name="Button_UndoLastApply.Content" xml:space="preserve">
+    <value>Choose</value>
+  </data>
+  <data name="Preset_LastApply.Text" xml:space="preserve">
+    <value>Previous values</value>
+  </data>
+  <data name="Preset_Report_ProOnly" xml:space="preserve">
+    <value>In the free edition, a Pro setting can only go back to the Windows default</value>
+  </data>
+  <data name="Dialog_SystemStop_Title" xml:space="preserve">
+    <value>Windows stopped after the settings were applied</value>
+  </data>
+  <data name="Dialog_SystemStop_StopError" xml:space="preserve">
+    <value>The settings were applied on {0}. After that, Windows stopped with the error {1} (a blue screen) and restarted.</value>
+  </data>
+  <data name="Dialog_SystemStop_PowerLoss" xml:space="preserve">
+    <value>The settings were applied on {0}. After that, Windows shut down unexpectedly: it stopped responding and was turned off with the power button, or the power was lost.</value>
+  </data>
+  <data name="Dialog_SystemStop_Count" xml:space="preserve">
+    <value>Stops like this since the settings were applied: {0}.</value>
+  </data>
+  <data name="Dialog_SystemStop_Unfinished" xml:space="preserve">
+    <value>The applying was interrupted: some of the settings may not have been applied.</value>
+  </data>
+  <data name="Dialog_SystemStop_Advice" xml:space="preserve">
+    <value>The settings may be the cause, or a driver or a Windows update. If Windows stops again, choose the previous values and apply them, or return Windows to a restore point on the {0} page.</value>
+  </data>
+  <data name="Dialog_SystemStop_AdviceNoUndo" xml:space="preserve">
+    <value>The settings may be the cause, or a driver or a Windows update. If Windows stops again, return it to a restore point on the {0} page.</value>
+  </data>
+  <data name="Dialog_SystemStop_Undo" xml:space="preserve">
+    <value>Choose the previous values</value>
+  </data>
   <data name="Dialog_Reset_Title" xml:space="preserve">
     <value>Reset the settings to Windows defaults?</value>
   </data>
@@ -2069,7 +2634,7 @@
     <value>Settings that differ from a clean Windows: {0}. They will get their default values.</value>
   </data>
   <data name="Dialog_Reset_Kept" xml:space="preserve">
-    <value>Uninstalled UWP apps, installed components, default apps, the power plan, the input method, and the locations of user folders stay as they are.</value>
+    <value>Uninstalled UWP apps, installed components, and default apps stay as they are. OneDrive is installed if it is not on this PC. The user folders get their default locations, the files in them are not moved.</value>
   </data>
   <data name="Dialog_Reset_Nothing" xml:space="preserve">
     <value>All settings already have the values of a clean Windows.</value>
@@ -2091,9 +2656,6 @@
   </data>
   <data name="AppTeam_Tester.Text" xml:space="preserve">
     <value>QA &amp; QC: Yevhenii "lowlif3" Zabronskyi, Dmitry Nefedov</value>
-  </data>
-  <data name="AppTeam_Supporter.Text" xml:space="preserve">
-    <value>Financial &amp; Moral Support: David "BenchTweakGaming" Nguyen</value>
   </data>
   <data name="AppTeam_Promoter.Text" xml:space="preserve">
     <value>Product promotion: Pavel "Negative" Shovkun</value>
@@ -2196,6 +2758,9 @@
   </data>
   <data name="Panel_Status_RestartingToRestore" xml:space="preserve">
     <value>Windows is restarting to restore the system</value>
+  </data>
+  <data name="Panel_Status_RestorePending" xml:space="preserve">
+    <value>Windows has not restarted. Restart it to restore the system.</value>
   </data>
   <data name="Panel_RestorePointFailure.Message" xml:space="preserve">
     <value>The restore point could not be created, so the settings were not applied. See the log file for details.</value>
@@ -2305,11 +2870,14 @@
   <data name="UIModel_Notice_SetByAnotherSetting" xml:space="preserve">
     <value>The value is set by "{0}", which you have chosen. Take that choice back to change this setting.</value>
   </data>
+  <data name="UIModel_Notice_ReturnedByUndo" xml:space="preserve">
+    <value>The value is what Windows had before "{0}" was applied. Take that choice back to change this setting.</value>
+  </data>
   <data name="UIModel_Exception_ActiveNetworkAdapterNotFound" xml:space="preserve">
     <value>Couldn't determine the network adapter currently in use: no active network connection was found. Connect to a network.</value>
   </data>
   <data name="UIModel_Exception_DnsServerNotResponding" xml:space="preserve">
-    <value>The DNS-over-HTTPS server of "{0}" isn't responding. The default DNS servers were restored.</value>
+    <value>The DNS-over-HTTPS server of "{0}" isn't responding. The DNS servers that worked before were restored.</value>
   </data>
   <data name="Panel_ProPage.Title" xml:space="preserve">
     <value>SophiApp Pro</value>
@@ -2345,7 +2913,7 @@
     <value>Pro edition</value>
   </data>
   <data name="License_Details_Free" xml:space="preserve">
-    <value>The System, UWP | Gaming and Task Scheduler pages, presets, and the command line are part of the Pro edition.</value>
+    <value>The System, UWP apps, Gaming and Windows maintenance pages, presets, and the command line are part of the Pro edition.</value>
   </data>
   <data name="License_Details_Pro" xml:space="preserve">
     <value>Updates until {0}. The versions released by that day keep the Pro edition for good.</value>
@@ -2361,6 +2929,12 @@
   </data>
   <data name="License_Details_Damaged" xml:space="preserve">
     <value>The license file on this PC cannot be read. Enter the key again or restore the purchase.</value>
+  </data>
+  <data name="License_Details_UnknownKey" xml:space="preserve">
+    <value>This version of the app cannot check the signature of the license file. When the app starts with an Internet connection, it takes a new file from the license server by itself. If that does not help, install the latest version of the app.</value>
+  </data>
+  <data name="License_Details_DeviceUnknown" xml:space="preserve">
+    <value>Windows did not give the hardware numbers of this PC, so the license file was not checked. Restart the app.</value>
   </data>
   <data name="License_Outcome_Done" xml:space="preserve">
     <value>Done.</value>
@@ -2383,14 +2957,21 @@
   <data name="License_Outcome_ServerError" xml:space="preserve">
     <value>The license server gave an answer the app does not understand. Try again later, or update the app.</value>
   </data>
+  <data name="License_Outcome_UnknownKey" xml:space="preserve">
+    <value>This version of the app cannot check the signature of the license from the server. Install the latest version of the app and try again.</value>
+  </data>
   <data name="License_Outcome_NotSaved" xml:space="preserve">
     <value>The license file could not be written to the folder of the app. Move the app to a folder you can write to.</value>
   </data>
   <data name="License_Outcome_NotAvailable" xml:space="preserve">
     <value>A license cannot be activated in this build of the app yet.</value>
   </data>
+  <data name="License_Outcome_DeviceUnknown" xml:space="preserve">
+    <value>Windows did not give the hardware numbers of this PC, so the app has no code of the PC for the license. Restart the app and try again.</value>
+  </data>
   <data name="License_Notice_Activated" xml:space="preserve">
-    <value>The Pro edition is activated. Thank you for the purchase! The license is the License.json file beside the app: put new versions of the app into the same folder. Pro works without the Internet too, but a month after the payment, and then at least once every 90 days, start the app with an Internet connection so that it can check the license.</value>
+    <value>The Pro edition is activated. Thank you for the purchase! Put new versions of the app into the same folder: the license is there in the License.json file.
+Pro works without the Internet too, but a month after the payment, and then at least once every 90 days, start the app with an Internet connection to check the license.</value>
   </data>
   <data name="License_Notice_Released" xml:space="preserve">
     <value>The license is removed from this PC. Its key can be activated on another one.</value>
@@ -2413,11 +2994,17 @@
   <data name="License_Upgrade_Presets" xml:space="preserve">
     <value>Presets belong to the Pro edition: the ready-made ones, your own from a file, and saving the current settings to a file.</value>
   </data>
+  <data name="License_Upgrade_Cleanup" xml:space="preserve">
+    <value>Removing what is found belongs to the Pro edition. The search and its list work in every edition.</value>
+  </data>
+  <data name="License_Upgrade_GameConfig" xml:space="preserve">
+    <value>Fixing the configuration belongs to the Pro edition. The check and its list work in every edition.</value>
+  </data>
   <data name="License_Upgrade_Has" xml:space="preserve">
-    <value>The Pro edition has the System, UWP | Gaming and Task Scheduler pages, presets, and applying presets from the command line.</value>
+    <value>The Pro edition has the System, UWP apps, Gaming and Windows maintenance pages, presets, and applying presets from the command line.</value>
   </data>
   <data name="License_Upgrade_Terms" xml:space="preserve">
-    <value>One purchase, no subscription. One license is for one PC; for several PCs you buy several licenses and get one key for all of them. The license comes with a year of updates, and every version released in that year keeps the Pro edition for good.</value>
+    <value>One purchase, no subscription. One license is for one PC; for several PCs you get one key for all of them. The license comes with a year of updates. The versions released in that year keep the Pro edition for good.</value>
   </data>
   <data name="License_Upgrade_Reset" xml:space="preserve">
     <value>The free edition can always return these settings to the Windows defaults: one by one on their pages, or all at once in the app settings.</value>
@@ -2432,13 +3019,13 @@
     <value>Enter the key from the letter you got after the purchase. An Internet connection is required.</value>
   </data>
   <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
-    <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
+    <value>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</value>
   </data>
   <data name="License_Key_Box.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>License key</value>
   </data>
   <data name="License_Key_Sent.Text" xml:space="preserve">
-    <value>To activate the license, the app sends the key, its version, and a code of this PC to the license server. The code is a hash of hardware numbers: they cannot be read back from it. Nothing else is sent.</value>
+    <value>To activate the license, the app sends the key, its version, and two codes of this PC to the license server. The codes are hashes of hardware numbers: they cannot be read back from them. Nothing else is sent.</value>
   </data>
   <data name="License_Key_Restore.Content" xml:space="preserve">
     <value>This PC had a license before: restore it without the key</value>
@@ -2495,7 +3082,7 @@
     <value>The key is lost: send a new one by e-mail</value>
   </data>
   <data name="License_Key_LostText.Text" xml:space="preserve">
-    <value>Enter the address you gave when you bought the license. Only the address goes to the license server. A new key comes to this address, and the old one stops working. The PCs that are already activated keep working.</value>
+    <value>Enter the address you gave when you bought the license. Only the address goes to the license server. A new key comes to this address. The old one works until you activate a PC with the new one. The PCs that are already activated keep working.</value>
   </data>
   <data name="License_Key_Email.PlaceholderText" xml:space="preserve">
     <value>name@example.com</value>
@@ -2515,7 +3102,6 @@
   <data name="License_Details_CheckDue" xml:space="preserve">
     <value>It is time to check the license with the license server, and the server could not be reached. Until it is, the app works as the free edition. Connect to the Internet and restart the app: the license comes back by itself.</value>
   </data>
-
   <data name="Dialog_ReleaseLicense_Title" xml:space="preserve">
     <value>Remove the license from this PC?</value>
   </data>
@@ -2526,7 +3112,7 @@
     <value>Presets are part of the Pro edition, and this PC has no license for this version. Nothing is applied. Activate a license in the app settings or with the -LicenseKey argument. The Default preset, which returns the settings to the Windows defaults, works without a license.</value>
   </data>
   <data name="CommandLine_PresetPro" xml:space="preserve">
-    <value>Presets need the Pro edition; without a license only the Default preset is applied, and the exit code for any other is {0}.</value>
+    <value>Presets need the Pro edition. Without a license only the Default preset works; with any other the app returns exit code {0}.</value>
   </data>
   <data name="OsRequirements_NewAppVersionFound_Licensed" xml:space="preserve">
     <value>Your license covers the new version: it has the Pro edition on this PC as well.</value>
@@ -2538,7 +3124,8 @@
     <value>The updates of your license ended on {0}. If the new version was released later, it works as the free edition with this license.</value>
   </data>
   <data name="OsRequirements_NewAppVersionNotCovered_2.Text" xml:space="preserve">
-    <value>The version you have keeps the Pro edition for good. Select "Stay with this version" to go on with it. To have the Pro edition in the new version, buy another year of updates and enter the new key in the app settings: in this version or in the new one.</value>
+    <value>The version you have stays Pro forever. Select "Stay with this version" to keep using it.
+To have Pro in the new version too, buy another year of updates. The key stays the same.</value>
   </data>
   <data name="OsRequirements_NewAppVersionKept" xml:space="preserve">
     <value>SophiApp for Windows {0} is available. Your license does not cover it, so you stay with this version. Another year of updates is bought in the app settings.</value>
@@ -2562,20 +3149,19 @@
     <value>SophiApp for Windows {0} is available, and it was released after your updates ended. This version keeps the Pro edition; the new one needs another year of updates.</value>
   </data>
   <data name="License_Upgrade_Checks" xml:space="preserve">
-    <value>Both editions check Windows at the start in the same way, and a license does not turn the checks off. A key takes a PC only after the app has started on it, so run the free edition first on every PC you buy a license for. If Windows is damaged later, the app does not start until Windows is repaired, and the license stays with that PC.</value>
+    <value>Before you buy, run the free edition on every PC you need a license for: both editions check Windows in the same way. If Windows is damaged later, the app does not start until Windows is repaired, and the license stays with that PC.</value>
   </data>
   <data name="CommandLine_LicenseKeyPlaceholder" xml:space="preserve">
     <value>key</value>
   </data>
   <data name="CommandLine_LicenseKey" xml:space="preserve">
-    <value>Activates a license on this PC with the key from the e-mail of the purchase. One key works on as many PCs as the license is bought for, and each PC takes one place. An Internet connection is required.</value>
-
+    <value>Activates a license on this PC. The key is in the purchase email and works on as many PCs as the license was bought for. An Internet connection is required.</value>
   </data>
   <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
-    <value>The key is used after the startup checks are passed: a PC the app cannot start on takes no place. The presets of the same command line are applied after that.</value>
+    <value>The key is sent only after the startup checks, so a PC the app cannot run on does not use up a license. Presets in the same command are applied after the activation.</value>
   </data>
   <data name="CommandLine_LicenseKeyClose" xml:space="preserve">
-    <value>With {0} and without presets the app closes as soon as the key is dealt with. The exit code is 0 if the license is activated, and {1} if it is not; the log tells why.</value>
+    <value>With {0} and no presets, the app closes right after the key is checked. Exit code: 0 if the license was activated, {1} if not; the reason is in the log.</value>
   </data>
   <data name="License_Upgrade_EnterKey" xml:space="preserve">
     <value>Enter a key</value>
@@ -2594,6 +3180,47 @@
   </data>
   <data name="Button_Close.Content" xml:space="preserve">
     <value>Close</value>
+  </data>
+  <data name="SettingsPage_Trademarks.Text" xml:space="preserve">
+    <value>Team Sophia is not affiliated with the companies whose products the app names. The names and logos are used only to identify these products.
+
+Microsoft, Windows, Azure, Copilot, DirectX, Microsoft 365, Microsoft Edge, .NET, OneDrive, PowerShell, Visual Studio, Windows Subsystem for Linux (WSL), Xbox, and their logos are trademarks of the Microsoft group of companies.
+GitHub and the GitHub logo are trademarks of GitHub, Inc.
+LinkedIn and the LinkedIn logo are trademarks of LinkedIn Corporation.
+AMD, Radeon, FidelityFX, and the AMD logo are trademarks of Advanced Micro Devices, Inc.
+Intel and the Intel logo are trademarks of Intel Corporation or its subsidiaries.
+NVIDIA, G-SYNC, and the NVIDIA logo are trademarks of NVIDIA Corporation.
+Qualcomm is a trademark of Qualcomm Incorporated.
+Realtek is a trademark of Realtek Semiconductor Corp.
+Counter-Strike and Steam are trademarks of Valve Corporation.
+Easy Anti-Cheat is a trademark of Epic Games, Inc.
+Adobe, Acrobat, and the Acrobat logo are trademarks of Adobe Inc.
+Firefox, Thunderbird, and their logos are trademarks of the Mozilla Foundation.
+Brave and the Brave logo are trademarks of Brave Software, Inc.
+Google and the Google logo are trademarks of Google LLC.
+Cloudflare and the Cloudflare logo are trademarks of Cloudflare, Inc.
+OpenDNS and the OpenDNS logo are trademarks of Cisco Technology, Inc.
+AdGuard and the AdGuard logo are trademarks of Adguard Software Limited.
+Quad9 and the Quad9 logo are trademarks of the Quad9 Foundation.
+Discord and the Discord logo are trademarks of Discord Inc.
+Telegram and the Telegram logo are trademarks of Telegram FZ-LLC.
+Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
+Ubuntu and the Ubuntu logo are trademarks of Canonical Ltd.
+Debian and the Debian logo are trademarks of Software in the Public Interest, Inc.
+Fedora and the Fedora logo are trademarks of Red Hat, Inc.
+SUSE, openSUSE, and their logos are trademarks of SUSE LLC or its affiliates.
+AlmaLinux and the AlmaLinux logo are trademarks of the AlmaLinux OS Foundation.
+Arch Linux and the Arch Linux logo are trademarks of Levente Polyák and Judd Vinet.
+Kali Linux and the Kali Linux logo are trademarks of OffSec Services Limited.
+Wi-Fi® is a registered trademark of Wi-Fi Alliance.
+
+The other names and logos are trademarks of their owners.</value>
+  </data>
+  <data name="SettingsPage_TrademarksCard.Header" xml:space="preserve">
+    <value>Trademarks</value>
+  </data>
+  <data name="SettingsPage_TrademarksCard.Description" xml:space="preserve">
+    <value>Who owns the names and logos in the app</value>
   </data>
   <data name="SettingsPage_Legal.Header" xml:space="preserve">
     <value>Legal</value>
@@ -2658,9 +3285,6 @@
   <data name="DiagnosticTask_MapsToastTask" xml:space="preserve">
     <value>Shows notifications related to maps.</value>
   </data>
-  <data name="DiagnosticTask_MapsUpdateTask" xml:space="preserve">
-    <value>Checks for updates to the maps downloaded for offline use. If the task is turned off, Windows does not notify you of updated maps.</value>
-  </data>
   <data name="PowerPlan_Balanced" xml:space="preserve">
     <value>Balanced</value>
   </data>
@@ -2672,5 +3296,472 @@
   </data>
   <data name="PowerPlan_UltimatePerformance" xml:space="preserve">
     <value>Ultimate Performance</value>
+  </data>
+  <data name="NavigationItem_Gaming.Content" xml:space="preserve">
+    <value>Gaming</value>
+  </data>
+  <data name="Preset_CS2.Text" xml:space="preserve">
+    <value>Counter-Strike 2</value>
+  </data>
+  <data name="PresetsDialog_CS2.Text" xml:space="preserve">
+    <value>The settings of Windows for this game: the graphics card, Game Mode, the mouse, and less work in the background.</value>
+  </data>
+  <data name="SettingsGroup_AllGames" xml:space="preserve">
+    <value>All games</value>
+  </data>
+  <data name="SettingsGroup_CS2" xml:space="preserve">
+    <value>Counter-Strike 2</value>
+  </data>
+  <data name="UIModel_CS2GraphicsCard_Title" xml:space="preserve">
+    <value>Run Counter-Strike 2 on the high-performance graphics card</value>
+  </data>
+  <data name="UIModel_CS2GraphicsCard_Description" xml:space="preserve">
+    <value>It matters on a PC with two graphics cards, most often a laptop: Windows will not start the game on the weaker one. On a PC with one graphics card nothing changes.</value>
+  </data>
+  <data name="UIModel_CS2FullscreenOptimizations_Title" xml:space="preserve">
+    <value>Use fullscreen optimizations for Counter-Strike 2</value>
+  </data>
+  <data name="UIModel_CS2FullscreenOptimizations_Description" xml:space="preserve">
+    <value>With the optimizations, Windows switches between a fullscreen game and other windows faster. Turn them off only if the game stutters in fullscreen: on most PCs there is no difference.</value>
+  </data>
+  <data name="GameConfig_Title.Text" xml:space="preserve">
+    <value>Check of the game configuration</value>
+  </data>
+  <data name="GameConfig_Description.Text" xml:space="preserve">
+    <value>Looks in autoexec.cfg and in the files it runs for commands that Counter-Strike 2 does not have: old ones from CS:GO and typing errors. Nothing is changed until you confirm it.</value>
+  </data>
+  <data name="GameConfig_Check" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="GameConfig_CheckAgain" xml:space="preserve">
+    <value>Check again</value>
+  </data>
+  <data name="GameConfig_Found" xml:space="preserve">
+    <value>Commands the game does not have: {0}. Files checked: {1}.</value>
+  </data>
+  <data name="GameConfig_NothingFound" xml:space="preserve">
+    <value>No such commands. Files checked: {0}.</value>
+  </data>
+  <data name="GameConfig_NoFile" xml:space="preserve">
+    <value>There is no autoexec.cfg in the folder of the game, so there is nothing to check.</value>
+  </data>
+  <data name="GameConfig_NotInstalled" xml:space="preserve">
+    <value>Counter-Strike 2 is not found on this PC.</value>
+  </data>
+  <data name="GameConfig_Place" xml:space="preserve">
+    <value>{0}, line {1}</value>
+  </data>
+  <data name="GameConfig_Changed" xml:space="preserve">
+    <value>The file has changed since the check, so nothing is fixed. Check it again.</value>
+  </data>
+  <data name="GameConfig_Dialog.Text" xml:space="preserve">
+    <value>Configuration check</value>
+  </data>
+  <data name="GameConfig_Hint.Text" xml:space="preserve">
+    <value>The selected commands will be deleted or replaced with new ones. A copy of the file will stay beside it.</value>
+  </data>
+  <data name="GameConfig_All.Content" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="GameConfig_Summary" xml:space="preserve">
+    <value>Replace: {0} · Delete: {1} · Unknown: {2}</value>
+  </data>
+  <data name="GameConfig_Apply" xml:space="preserve">
+    <value>Fix ({0})</value>
+  </data>
+  <data name="GameConfig_Cancel" xml:space="preserve">
+    <value>Change nothing</value>
+  </data>
+  <data name="GameConfig_Replace" xml:space="preserve">
+    <value>Replace with {0}</value>
+  </data>
+  <data name="GameConfig_Delete" xml:space="preserve">
+    <value>Delete: Counter-Strike 2 has no such command</value>
+  </data>
+  <data name="GameConfig_Double" xml:space="preserve">
+    <value>Delete: the new command {0} is already in the configuration</value>
+  </data>
+  <data name="GameConfig_NoValue" xml:space="preserve">
+    <value>Delete: it is {0} now, set its value yourself</value>
+  </data>
+  <data name="GameConfig_Unknown" xml:space="preserve">
+    <value>The game does not know this command. It may be a typing error</value>
+  </data>
+  <data name="GameConfig_Done" xml:space="preserve">
+    <value>Commands deleted: {0}, replaced: {1}. The file as it was: {2}.</value>
+  </data>
+  <data name="GameConfig_NotRead" xml:space="preserve">
+    <value>The files of the configuration could not be read. They may be open in another app.</value>
+  </data>
+  <data name="GameConfig_NotWritten" xml:space="preserve">
+    <value>The file could not be changed: it is read-only or open in another app.</value>
+  </data>
+  <data name="GameLaunch_Title.Text" xml:space="preserve">
+    <value>Launch options</value>
+  </data>
+  <data name="GameLaunch_Description.Text" xml:space="preserve">
+    <value>Choose the options, copy the line and paste it in Steam: right-click the game, then Properties &gt; General &gt; Launch options. None of them raises FPS by itself.</value>
+  </data>
+  <data name="GameLaunch_Fullscreen" xml:space="preserve">
+    <value>Starts the game in fullscreen mode.</value>
+  </data>
+  <data name="GameLaunch_Console" xml:space="preserve">
+    <value>Turns on the developer console.</value>
+  </data>
+  <data name="GameLaunch_FpsMax" xml:space="preserve">
+    <value>Removes the frame rate limit. Leave it out if you limit the frame rate yourself, for example for G-SYNC.</value>
+  </data>
+  <data name="GameLaunch_Exec" xml:space="preserve">
+    <value>Runs your autoexec.cfg when the game starts.</value>
+  </data>
+  <data name="GameLaunch_Copy.Content" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="GameLaunch_Useless.Text" xml:space="preserve">
+    <value>The options -tickrate 128, +mat_queue_mode 2, +cl_forcepreload 1 and +cl_updaterate 128 from guides do not work in Counter-Strike 2.
+Do not add -threads: with it, FPS is often lower. Do not add -allow_third_party_software either: it turns off the trusted mode of the game.</value>
+  </data>
+  <data name="UIModel_GameMode_Title" xml:space="preserve">
+    <value>Turn on Game Mode</value>
+  </data>
+  <data name="UIModel_GameMode_Description" xml:space="preserve">
+    <value>While a game runs, Windows gives it more of the PC than the background programs, does not install drivers through Windows Update, and does not ask to restart. It makes the frame rate steadier rather than higher.</value>
+  </data>
+  <data name="UIModel_Transparency_Title" xml:space="preserve">
+    <value>Transparency effects</value>
+  </data>
+  <data name="UIModel_Transparency_Description" xml:space="preserve">
+    <value>Windows shows what is behind the taskbar, Start, and some windows through them. On a PC with a weak graphics card it is better to turn this off.</value>
+  </data>
+  <data name="UIModel_WindowAnimation_Title" xml:space="preserve">
+    <value>Animate windows and controls</value>
+  </data>
+  <data name="UIModel_WindowAnimation_Description" xml:space="preserve">
+    <value>Windows, menus, and buttons appear and disappear smoothly. Without the animation a slow PC answers faster.</value>
+  </data>
+  <data name="GameTips_Title.Text" xml:space="preserve">
+    <value>If the game is short of FPS</value>
+  </data>
+  <data name="GameTips_Description.Text" xml:space="preserve">
+    <value>The settings of the game itself raise the average FPS most: lower the resolution, the anti-aliasing, and the shadow quality, and turn on FidelityFX Super Resolution.
+Other things help against stutters: close the programs you do not need, remove them from startup, and turn off the background recording of games in Steam.</value>
+  </data>
+  <data name="GameTips_Startup.Content" xml:space="preserve">
+    <value>Open startup apps</value>
+  </data>
+  <data name="SettingsGroup_GameChecks" xml:space="preserve">
+    <value>Check of the PC</value>
+  </data>
+  <data name="UIModel_WindowedGamesOptimizations_Title" xml:space="preserve">
+    <value>Turn on optimizations for windowed games</value>
+  </data>
+  <data name="UIModel_WindowedGamesOptimizations_Description" xml:space="preserve">
+    <value>Games on DirectX 10 and 11 that run in a window or a borderless window show their frames in the newer way, and the latency gets lower. Fullscreen games are not affected. The game has to be started again.</value>
+  </data>
+  <data name="UIModel_Exception_WindowedGamesOptimizations_AutoHDR" xml:space="preserve">
+    <value>Auto HDR is on: it needs these optimizations, and Windows does not let them be turned off.</value>
+  </data>
+  <data name="GamePc_Title.Text" xml:space="preserve">
+    <value>Check of the monitor, the memory and the graphics card</value>
+  </data>
+  <data name="GamePc_Description.Text" xml:space="preserve">
+    <value>Shows what makes the PC slower in games than it can be: a low refresh rate of the monitor, memory without its XMP or EXPO profile or in a single channel, a monitor connected to the wrong graphics card. It changes nothing.</value>
+  </data>
+  <data name="GamePc_Found" xml:space="preserve">
+    <value>Can be improved: {0}.</value>
+  </data>
+  <data name="GamePc_NothingFound" xml:space="preserve">
+    <value>No problems found.</value>
+  </data>
+  <data name="GamePc_Partly" xml:space="preserve">
+    <value>Not everything could be checked: see the list below.</value>
+  </data>
+  <data name="GamePc_NotChecked" xml:space="preserve">
+    <value>The PC could not be checked. See the log file for details.</value>
+  </data>
+  <data name="GamePc_DisplaysNotChecked_Title" xml:space="preserve">
+    <value>The monitors could not be checked</value>
+  </data>
+  <data name="GamePc_DisplaysNotChecked_Text" xml:space="preserve">
+    <value>Windows did not give the information. See the log file for details.</value>
+  </data>
+  <data name="GamePc_MemoryNotChecked_Title" xml:space="preserve">
+    <value>The memory could not be checked</value>
+  </data>
+  <data name="GamePc_MemoryNotChecked_Text" xml:space="preserve">
+    <value>Windows did not give the information. See the log file for details.</value>
+  </data>
+  <data name="GamePc_CardsNotChecked_Title" xml:space="preserve">
+    <value>The graphics cards could not be checked</value>
+  </data>
+  <data name="GamePc_CardsNotChecked_Text" xml:space="preserve">
+    <value>Windows did not give the information. See the log file for details.</value>
+  </data>
+  <data name="GamePc_Settings.Content" xml:space="preserve">
+    <value>Open Settings</value>
+  </data>
+  <data name="GamePc_Remote_Title" xml:space="preserve">
+    <value>The refresh rate cannot be checked</value>
+  </data>
+  <data name="GamePc_Remote_Text" xml:space="preserve">
+    <value>You are connected to this PC remotely. Run the check at the PC itself.</value>
+  </data>
+  <data name="GamePc_Display_Title" xml:space="preserve">
+    <value>The monitor works at {2} Hz and can do {3} Hz</value>
+  </data>
+  <data name="GamePc_Display_Text" xml:space="preserve">
+    <value>The resolution is {0} × {1}. Choose {3} Hz in the advanced display settings: now you do not see the extra frames.</value>
+  </data>
+  <data name="GamePc_DisplayGood_Title" xml:space="preserve">
+    <value>The monitor works at {2} Hz</value>
+  </data>
+  <data name="GamePc_DisplayGood_Text" xml:space="preserve">
+    <value>Windows offers no higher rate for the resolution {0} × {1}. If the monitor is made for a higher one, check the cable and the menu of the monitor.</value>
+  </data>
+  <data name="GamePc_MemoryUnknown_Title" xml:space="preserve">
+    <value>The memory cannot be checked</value>
+  </data>
+  <data name="GamePc_MemoryUnknown_Text" xml:space="preserve">
+    <value>It is soldered to the board, or the PC does not tell enough about it.</value>
+  </data>
+  <data name="GamePc_Speed_Title" xml:space="preserve">
+    <value>The memory works at {0} MT/s and is made for {1} MT/s</value>
+  </data>
+  <data name="GamePc_Speed_Text" xml:space="preserve">
+    <value>Turn on the XMP (Intel) or EXPO (AMD) profile in the BIOS. In CS2, the speed of the memory matters for FPS. If the PC becomes unstable after that, turn the profile off.</value>
+  </data>
+  <data name="GamePc_SpeedLaptop_Title" xml:space="preserve">
+    <value>The memory works at {0} MT/s and is made for {1} MT/s</value>
+  </data>
+  <data name="GamePc_SpeedLaptop_Text" xml:space="preserve">
+    <value>In laptops, the processor or the BIOS usually limits the speed, and it cannot be changed.</value>
+  </data>
+  <data name="GamePc_SpeedGood_Title" xml:space="preserve">
+    <value>The memory works at its full speed: {0} MT/s</value>
+  </data>
+  <data name="GamePc_SpeedGood_Text" xml:space="preserve">
+    <value>It is the speed the modules are made for.</value>
+  </data>
+  <data name="GamePc_SpeedTold_Title" xml:space="preserve">
+    <value>The memory works at {0} MT/s</value>
+  </data>
+  <data name="GamePc_SpeedTold_Text" xml:space="preserve">
+    <value>Compare it with the speed on the package or the label of the modules. If that is higher, turn on the XMP or EXPO profile in the BIOS.</value>
+  </data>
+  <data name="GamePc_OneModule_Title" xml:space="preserve">
+    <value>There is one memory module</value>
+  </data>
+  <data name="GamePc_OneModule_Text" xml:space="preserve">
+    <value>The memory works in a single channel, which is half of the speed it could have. Two equal modules raise FPS, most of all with integrated graphics.</value>
+  </data>
+  <data name="GamePc_OneChannel_Title" xml:space="preserve">
+    <value>The memory modules are in one channel</value>
+  </data>
+  <data name="GamePc_OneChannel_Text" xml:space="preserve">
+    <value>Modules: {0}, but the second channel is empty, and the memory works at half of the speed it could have. Move the modules as the manual of the board says: most often it is the second and the fourth slot from the processor.</value>
+  </data>
+  <data name="GamePc_FirstSlots_Title" xml:space="preserve">
+    <value>The memory modules are in different channels, but not in the best slots</value>
+  </data>
+  <data name="GamePc_FirstSlots_Text" xml:space="preserve">
+    <value>Two channels work. But on boards with four slots, the second and the fourth one from the processor are usually advised for two modules: the XMP or EXPO profile is more stable there. See the manual of the board.</value>
+  </data>
+  <data name="GamePc_ChannelsGood_Title" xml:space="preserve">
+    <value>The memory modules are in different channels</value>
+  </data>
+  <data name="GamePc_ChannelsGood_Text" xml:space="preserve">
+    <value>Modules: {0}. This is what the BIOS tells. CPU-Z can show whether the dual-channel mode is on.</value>
+  </data>
+  <data name="GamePc_ChannelsUnknown_Title" xml:space="preserve">
+    <value>The memory channels could not be told</value>
+  </data>
+  <data name="GamePc_ChannelsUnknown_Text" xml:space="preserve">
+    <value>Modules: {0}, but the BIOS does not tell their channels. CPU-Z can show the mode.</value>
+  </data>
+  <data name="GamePc_NoCard_Title" xml:space="preserve">
+    <value>No graphics card with a driver is found</value>
+  </data>
+  <data name="GamePc_NoCard_Text" xml:space="preserve">
+    <value>Windows uses the basic driver, and games hardly run on it. Install the driver from the website of the maker of the card.</value>
+  </data>
+  <data name="GamePc_WrongPort_Title" xml:space="preserve">
+    <value>The monitor is not connected to {0}</value>
+  </data>
+  <data name="GamePc_WrongPort_Text" xml:space="preserve">
+    <value>The picture goes through "{1}". Plug the cable into the graphics card: now the finished frames are copied through the other one, and a part of FPS is lost.</value>
+  </data>
+  <data name="GamePc_WrongCard_Title" xml:space="preserve">
+    <value>Counter-Strike 2 may not run on {0}</value>
+  </data>
+  <data name="GamePc_WrongCard_Text" xml:space="preserve">
+    <value>The PC has several graphics cards, and the most powerful one is not chosen for the game. Turn on "Run Counter-Strike 2 on the high-performance graphics card" below.</value>
+  </data>
+  <data name="GamePc_CardGood_Title" xml:space="preserve">
+    <value>Graphics card: {0}</value>
+  </data>
+  <data name="GamePc_CardGood_Text" xml:space="preserve">
+    <value>No problems with the connection of the monitor or the choice of the card.</value>
+  </data>
+  <data name="GameTweaks_Title.Text" xml:space="preserve">
+    <value>Search for harmful and useless tweaks</value>
+  </data>
+  <data name="GameTweaks_Description.Text" xml:space="preserve">
+    <value>Looks for the settings that other optimizers and guides change for FPS, but that really make the PC slower, weaken its protection or do nothing. Nothing is changed until you confirm it.</value>
+  </data>
+  <data name="GameTweaks_Found" xml:space="preserve">
+    <value>Settings found: {0}.</value>
+  </data>
+  <data name="GameTweaks_NothingFound" xml:space="preserve">
+    <value>No harmful or useless tweaks found.</value>
+  </data>
+  <data name="GameTweaks_Dialog.Text" xml:space="preserve">
+    <value>Harmful and useless tweaks</value>
+  </data>
+  <data name="GameTweaks_Question.Text" xml:space="preserve">
+    <value>Return the selected settings to their default values? The items that are not selected are not always harmful or most likely change nothing, so select them yourself.</value>
+  </data>
+  <data name="GameTweaks_Restore" xml:space="preserve">
+    <value>Return ({0})</value>
+  </data>
+  <data name="GameTweaks_Done" xml:space="preserve">
+    <value>Returned to the default values: {0}. Restart the PC for the changes to take effect.</value>
+  </data>
+  <data name="GameTweaks_Failed" xml:space="preserve">
+    <value>Could not be returned: {0}. Another program may manage the setting.</value>
+  </data>
+  <data name="GameTweaks_NotRead" xml:space="preserve">
+    <value>The settings of Windows could not be read.</value>
+  </data>
+  <data name="GameTweaks_NotReturned" xml:space="preserve">
+    <value>The default values could not be returned. Run the check again: it shows what is left.</value>
+  </data>
+  <data name="GameTweak_BootTimer_Title" xml:space="preserve">
+    <value>The system timer is changed in the boot options</value>
+  </data>
+  <data name="GameTweak_BootTimer_Text" xml:space="preserve">
+    <value>Microsoft means this option only for debugging. With it, the timer may work slower and games may stutter.</value>
+  </data>
+  <data name="GameTweak_PageFile_Title" xml:space="preserve">
+    <value>The page file is off</value>
+  </data>
+  <data name="GameTweak_PageFile_Text" xml:space="preserve">
+    <value>When the memory runs out, the game crashes, even on a PC with much memory. Windows will manage the size of the file again.</value>
+  </data>
+  <data name="GameTweak_Mitigations_Title" xml:space="preserve">
+    <value>The protection of the processor from Spectre and Meltdown is off</value>
+  </data>
+  <data name="GameTweak_Mitigations_Text" xml:space="preserve">
+    <value>Malicious code can read the memory of other programs, such as the passwords in a browser. On new processors there is almost no gain in FPS.</value>
+  </data>
+  <data name="GameTweak_SystemCache_Title" xml:space="preserve">
+    <value>The memory is given to the file cache</value>
+  </data>
+  <data name="GameTweak_SystemCache_Text" xml:space="preserve">
+    <value>It is a mode for file servers: games and programs get less memory.</value>
+  </data>
+  <data name="GameTweak_GraphicsRecovery_Title" xml:space="preserve">
+    <value>The recovery of the graphics driver is off</value>
+  </data>
+  <data name="GameTweak_GraphicsRecovery_Text" xml:space="preserve">
+    <value>If the graphics card hangs, Windows does not restart the driver, and the PC has to be turned off with its button. It does not raise FPS.</value>
+  </data>
+  <data name="GameTweak_Multimedia_Title" xml:space="preserve">
+    <value>The multimedia scheduler is off</value>
+  </data>
+  <data name="GameTweak_Multimedia_Text" xml:space="preserve">
+    <value>With the value 100, sound and video lose their priority: crackling and stutters are possible.</value>
+  </data>
+  <data name="GameTweak_InputQueue_Title" xml:space="preserve">
+    <value>The input queue of the mouse or the keyboard is shortened</value>
+  </data>
+  <data name="GameTweak_InputQueue_Text" xml:space="preserve">
+    <value>The latency does not get lower, but movements and key presses are lost under load.</value>
+  </data>
+  <data name="GameTweak_GamePriority_Title" xml:space="preserve">
+    <value>A permanent priority is set for cs2.exe</value>
+  </data>
+  <data name="GameTweak_GamePriority_Text" xml:space="preserve">
+    <value>The game can take processor time from the drivers, the sound and the network, and stutters begin. The measurements show no gain in FPS.</value>
+  </data>
+  <data name="GameTweak_NetworkThrottling_Title" xml:space="preserve">
+    <value>The limit of network packets is removed</value>
+  </data>
+  <data name="GameTweak_NetworkThrottling_Text" xml:space="preserve">
+    <value>CS2 sends little data and does not reach the limit, so the ping stays the same. But the sound may break up while files are downloaded.</value>
+  </data>
+  <data name="GameTweak_Overlays_Title" xml:space="preserve">
+    <value>Hardware overlays (MPO) are off</value>
+  </data>
+  <data name="GameTweak_Overlays_Text" xml:space="preserve">
+    <value>It is a cure for screen flicker with some drivers. If there was no flicker, return it: the latency in a borderless window gets lower.</value>
+  </data>
+  <data name="GameTweak_SysMain_Title" xml:space="preserve">
+    <value>The SysMain service is off</value>
+  </data>
+  <data name="GameTweak_SysMain_Text" xml:space="preserve">
+    <value>It loads the programs you often use into the memory in advance and compresses the memory. Without it they open slower, and FPS does not grow.</value>
+  </data>
+  <data name="GameTweak_ProcessorSharing_Title" xml:space="preserve">
+    <value>The sharing of processor time is changed</value>
+  </data>
+  <data name="GameTweak_ProcessorSharing_Text" xml:space="preserve">
+    <value>Most likely placebo. Guides promise a steadier FPS, but the measurements do not confirm it: Windows gives the active window more time anyway.</value>
+  </data>
+  <data name="GameTweak_ProcessorReserve_Title" xml:space="preserve">
+    <value>The processor reserve for background programs is lowered</value>
+  </data>
+  <data name="GameTweak_ProcessorReserve_Text" xml:space="preserve">
+    <value>Most likely placebo: the measurements show no gain in FPS. Instead of values below 10, Windows uses its usual 20 anyway.</value>
+  </data>
+  <data name="GameTweak_GamesTask_Title" xml:space="preserve">
+    <value>The priority of games in the multimedia scheduler is changed</value>
+  </data>
+  <data name="GameTweak_GamesTask_Text" xml:space="preserve">
+    <value>Most likely placebo. It works only for the programs that use this scheduler themselves, and the measurements show no gain in FPS.</value>
+  </data>
+  <data name="GameTweak_GlobalTimer_Title" xml:space="preserve">
+    <value>The precise timer is on for all programs</value>
+  </data>
+  <data name="GameTweak_GlobalTimer_Text" xml:space="preserve">
+    <value>Most likely placebo. Games ask for a precise timer themselves, so FPS does not grow. But a laptop may run out of battery sooner.</value>
+  </data>
+  <data name="GameLaunchCheck_Title.Text" xml:space="preserve">
+    <value>Check of the launch options</value>
+  </data>
+  <data name="GameLaunchCheck_Description.Text" xml:space="preserve">
+    <value>Looks for what is harmful or useless in the launch options of CS2 in Steam. It changes nothing in Steam: paste the finished line there yourself. If you have just changed the options, close Steam first, or the old line is checked.</value>
+  </data>
+  <data name="GameLaunchCheck_NoSteam" xml:space="preserve">
+    <value>Steam is not found on this PC.</value>
+  </data>
+  <data name="GameLaunchCheck_Empty" xml:space="preserve">
+    <value>No launch options are set, so there is nothing to remove.</value>
+  </data>
+  <data name="GameLaunchCheck_NotRead" xml:space="preserve">
+    <value>The settings of Steam could not be read.</value>
+  </data>
+  <data name="GameLaunchCheck_Good" xml:space="preserve">
+    <value>Nothing harmful or useless. Now in Steam: {0}</value>
+  </data>
+  <data name="GameLaunchCheck_Found" xml:space="preserve">
+    <value>Better removed: {1}. Now in Steam: {0}</value>
+  </data>
+  <data name="GameLaunchCheck_Clean.Text" xml:space="preserve">
+    <value>The line without them. Paste it in Steam instead of the old one:</value>
+  </data>
+  <data name="GameLaunchCheck_NothingLeft" xml:space="preserve">
+    <value>Nothing is left: clear the field in Steam.</value>
+  </data>
+  <data name="GameLaunchCheck_Trust" xml:space="preserve">
+    <value>Weakens the protection of the game: servers with VAC may not let you in</value>
+  </data>
+  <data name="GameLaunchCheck_Threads" xml:space="preserve">
+    <value>The game chooses the number of threads itself. With this option, FPS is often lower</value>
+  </data>
+  <data name="GameLaunchCheck_NoEffect" xml:space="preserve">
+    <value>Does not help in Counter-Strike 2</value>
+  </data>
+  <data name="GameLaunchCheck_OldCommand" xml:space="preserve">
+    <value>Counter-Strike 2 has no such command</value>
   </data>
 </root>

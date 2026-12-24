@@ -142,7 +142,7 @@
     <value>Сначала создается точка восстановления, если вы не отключили вопрос о ней в параметрах программы.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
-    <value>Если программа уже открыта, пресеты применяются в ней.</value>
+    <value>Если программа уже открыта, пресеты применяются в ней. Код выхода: 1, если открытая программа их не приняла.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
     <value>Создает точку восстановления перед применением пресетов.</value>
@@ -1320,6 +1320,9 @@
   <data name="UIModel_Exception_ApplyFailed" xml:space="preserve">
     <value>Не удалось применить параметр. Подробности смотрите в файле журнала.</value>
   </data>
+  <data name="UIModel_Exception_NotSignedByMicrosoft" xml:space="preserve">
+    <value>У файла {0} нет действительной подписи Microsoft, поэтому он не запущен.</value>
+  </data>
   <data name="UIModel_PowerPlan_Title" xml:space="preserve">
     <value>Выбрать схему управления питанием</value>
   </data>
@@ -2035,7 +2038,7 @@
     <value>Параметров, отличающихся от чистой Windows: {0}. Им будут возвращены значения по умолчанию.</value>
   </data>
   <data name="Dialog_Reset_Kept" xml:space="preserve">
-    <value>Удаленные UWP-приложения, установленные компоненты, приложения по умолчанию, схема электропитания, метод ввода и расположение пользовательских папок останутся как есть.</value>
+    <value>Удаленные UWP-приложения, установленные компоненты и приложения по умолчанию останутся как есть. Пользовательские папки получат расположение по умолчанию, файлы в них не переносятся.</value>
   </data>
   <data name="Dialog_Reset_Nothing" xml:space="preserve">
     <value>У всех параметров уже значения чистой Windows.</value>
@@ -2163,6 +2166,9 @@
   <data name="Panel_Status_RestartingToRestore" xml:space="preserve">
     <value>Windows перезагружается для восстановления системы</value>
   </data>
+  <data name="Panel_Status_RestorePending" xml:space="preserve">
+    <value>Windows не перезагрузилась. Перезагрузите ее, чтобы восстановить систему.</value>
+  </data>
   <data name="Panel_RestorePointFailure.Message" xml:space="preserve">
     <value>Не удалось создать точку восстановления, поэтому параметры не применены. Подробности смотрите в файле журнала.</value>
   </data>
@@ -2271,11 +2277,14 @@
   <data name="UIModel_Notice_SetByAnotherSetting" xml:space="preserve">
     <value>Значение задает выбранный вами параметр "{0}". Отмените его выбор, чтобы изменить этот параметр.</value>
   </data>
+  <data name="UIModel_Notice_ReturnedByUndo" xml:space="preserve">
+    <value>Значение такое же, каким было до применения параметра "{0}". Отмените его выбор, чтобы изменить этот параметр.</value>
+  </data>
   <data name="UIModel_Exception_ActiveNetworkAdapterNotFound" xml:space="preserve">
     <value>Не удалось определить используемый сетевой адаптер: активное сетевое подключение не найдено. Подключитесь к сети.</value>
   </data>
   <data name="UIModel_Exception_DnsServerNotResponding" xml:space="preserve">
-    <value>Сервер DNS-over-HTTPS "{0}" не отвечает. Восстановлены DNS-серверы по умолчанию.</value>
+    <value>Сервер DNS-over-HTTPS "{0}" не отвечает. Возвращены DNS-серверы, которые работали до этого.</value>
   </data>
   <data name="Panel_ProPage.Title" xml:space="preserve">
     <value>SophiApp Pro</value>
@@ -2328,6 +2337,9 @@
   <data name="License_Details_Damaged" xml:space="preserve">
     <value>Файл лицензии на этом ПК не читается. Введите ключ заново или восстановите покупку.</value>
   </data>
+  <data name="License_Details_DeviceUnknown" xml:space="preserve">
+    <value>Windows не сообщила номера оборудования этого ПК, поэтому файл лицензии не проверен. Перезапустите программу.</value>
+  </data>
   <data name="License_Outcome_Done" xml:space="preserve">
     <value>Готово.</value>
   </data>
@@ -2354,6 +2366,9 @@
   </data>
   <data name="License_Outcome_NotAvailable" xml:space="preserve">
     <value>В этой сборке программы активировать лицензию пока нельзя.</value>
+  </data>
+  <data name="License_Outcome_DeviceUnknown" xml:space="preserve">
+    <value>Windows не сообщила номера оборудования этого ПК, поэтому у программы нет кода ПК для лицензии. Перезапустите программу и повторите попытку.</value>
   </data>
   <data name="License_Notice_Activated" xml:space="preserve">
     <value>Редакция Pro активирована. Спасибо за покупку! Лицензия лежит в файле License.json рядом с программой: новые версии программы кладите в эту же папку.</value>

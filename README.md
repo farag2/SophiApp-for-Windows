@@ -104,7 +104,7 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 ## Key features
 
 * `SophiApp for Windows` takes care of your Windows stability: it checks Windows every time it starts and warns you if it detects a problem
-* More than 110 settings to configure Windows using Microsoft's officially documented ways without harming the system
+* More than 110 settings to configure Windows with its own tools: settings, policies, and the registry. System files are not changed
   * The app shows the current state of every setting on your PC
   * Every setting can be returned to the Windows default: one by one, or all at once
 * Nothing is changed until you select `Apply`, and the app offers to create a restore point first

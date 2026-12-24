@@ -142,7 +142,7 @@
     <value>A restore point is created first, unless you have turned off the question about it in the app settings.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
-    <value>If the app is already open, the presets are applied in it.</value>
+    <value>If the app is already open, the presets are applied in it. Exit code: 1 if the open app did not take them.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
     <value>Creates a restore point before applying the presets.</value>
@@ -1320,6 +1320,9 @@
   <data name="UIModel_Exception_ApplyFailed" xml:space="preserve">
     <value>The setting could not be applied. See the log file for details.</value>
   </data>
+  <data name="UIModel_Exception_NotSignedByMicrosoft" xml:space="preserve">
+    <value>The file {0} has no valid signature of Microsoft, so it was not run.</value>
+  </data>
   <data name="UIModel_PowerPlan_Title" xml:space="preserve">
     <value>Choose a power plan</value>
   </data>
@@ -2035,7 +2038,7 @@
     <value>Settings that differ from a clean Windows: {0}. They will get their default values.</value>
   </data>
   <data name="Dialog_Reset_Kept" xml:space="preserve">
-    <value>Uninstalled UWP apps, installed components, default apps, the power plan, the input method, and the locations of user folders stay as they are.</value>
+    <value>Uninstalled UWP apps, installed components, and default apps stay as they are. The user folders get their default locations, the files in them are not moved.</value>
   </data>
   <data name="Dialog_Reset_Nothing" xml:space="preserve">
     <value>All settings already have the values of a clean Windows.</value>
@@ -2163,6 +2166,9 @@
   <data name="Panel_Status_RestartingToRestore" xml:space="preserve">
     <value>Windows is restarting to restore the system</value>
   </data>
+  <data name="Panel_Status_RestorePending" xml:space="preserve">
+    <value>Windows has not restarted. Restart it to restore the system.</value>
+  </data>
   <data name="Panel_RestorePointFailure.Message" xml:space="preserve">
     <value>The restore point could not be created, so the settings were not applied. See the log file for details.</value>
   </data>
@@ -2271,11 +2277,14 @@
   <data name="UIModel_Notice_SetByAnotherSetting" xml:space="preserve">
     <value>The value is set by "{0}", which you have chosen. Take that choice back to change this setting.</value>
   </data>
+  <data name="UIModel_Notice_ReturnedByUndo" xml:space="preserve">
+    <value>The value is what Windows had before "{0}" was applied. Take that choice back to change this setting.</value>
+  </data>
   <data name="UIModel_Exception_ActiveNetworkAdapterNotFound" xml:space="preserve">
     <value>Couldn't determine the network adapter currently in use: no active network connection was found. Connect to a network.</value>
   </data>
   <data name="UIModel_Exception_DnsServerNotResponding" xml:space="preserve">
-    <value>The DNS-over-HTTPS server of "{0}" isn't responding. The default DNS servers were restored.</value>
+    <value>The DNS-over-HTTPS server of "{0}" isn't responding. The DNS servers that worked before were restored.</value>
   </data>
   <data name="Panel_ProPage.Title" xml:space="preserve">
     <value>SophiApp Pro</value>
@@ -2328,6 +2337,9 @@
   <data name="License_Details_Damaged" xml:space="preserve">
     <value>The license file on this PC cannot be read. Enter the key again or restore the purchase.</value>
   </data>
+  <data name="License_Details_DeviceUnknown" xml:space="preserve">
+    <value>Windows did not give the hardware numbers of this PC, so the license file was not checked. Restart the app.</value>
+  </data>
   <data name="License_Outcome_Done" xml:space="preserve">
     <value>Done.</value>
   </data>
@@ -2354,6 +2366,9 @@
   </data>
   <data name="License_Outcome_NotAvailable" xml:space="preserve">
     <value>A license cannot be activated in this build of the app yet.</value>
+  </data>
+  <data name="License_Outcome_DeviceUnknown" xml:space="preserve">
+    <value>Windows did not give the hardware numbers of this PC, so the app has no code of the PC for the license. Restart the app and try again.</value>
   </data>
   <data name="License_Notice_Activated" xml:space="preserve">
     <value>The Pro edition is activated. Thank you for the purchase! The license is the License.json file beside the app: put new versions of the app into the same folder.</value>

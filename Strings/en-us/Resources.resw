@@ -130,55 +130,58 @@
     <value>name or file</value>
   </data>
   <data name="CommandLine_Preset" xml:space="preserve">
-    <value>Applies presets right after the start, without questions, one over another.</value>
+    <value>Applies the presets one after another right after the start, without asking anything.</value>
   </data>
   <data name="CommandLine_PresetNames" xml:space="preserve">
-    <value>Presets that come with the app: {0}, {1}, {2} (the values of a clean Windows).</value>
+    <value>Ready-made presets: {0}, {1}, and {2} (the Windows defaults).</value>
   </data>
   <data name="CommandLine_PresetFile" xml:space="preserve">
-    <value>Your own preset is a JSON file made in the app: Presets &gt; Export the current settings as a preset.</value>
+    <value>Your own preset is a JSON file. You can save one in the app: Presets &gt; Export the current settings as a preset.</value>
   </data>
   <data name="CommandLine_RestorePoint" xml:space="preserve">
-    <value>A restore point is created first, unless the question about it is turned off in the app settings.</value>
+    <value>A restore point is created first, unless you have turned off the question about it in the app settings.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
     <value>If the app is already open, the presets are applied in it.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
-    <value>A restore point is created before the presets are applied.</value>
+    <value>Creates a restore point before applying the presets.</value>
   </data>
   <data name="CommandLine_RestorePointSkip" xml:space="preserve">
-    <value>The presets are applied without a restore point.</value>
+    <value>Applies the presets without a restore point.</value>
   </data>
   <data name="CommandLine_Close" xml:space="preserve">
-    <value>Closes the app when the presets are applied. The exit code is 0 if everything was applied, and 1 if a preset could not be read or a setting could not be applied.</value>
+    <value>Closes the app after the presets are applied. Exit code: 0 if everything was applied, 1 if a preset could not be read or a setting could not be applied.</value>
   </data>
   <data name="CommandLine_CloseStays" xml:space="preserve">
-    <value>The app stays open if its start is stopped by a check that cannot be passed by, such as a pending restart.</value>
+    <value>The app stays open if a check that cannot be skipped stops it from starting. For example, Windows is waiting for a restart.</value>
   </data>
   <data name="CommandLine_Answers" xml:space="preserve">
-    <value>The questions the app asks while it starts can be answered here, so nobody is needed at the PC:</value>
+    <value>The app may ask questions when it starts. To keep it from waiting for you, answer them in advance:</value>
   </data>
   <data name="CommandLine_BitLocker" xml:space="preserve">
-    <value>The system drive is encrypted, although BitLocker is turned off: the drive is decrypted.</value>
+    <value>Decrypts the system drive if it is encrypted although BitLocker is turned off.</value>
   </data>
   <data name="CommandLine_BitLockerSkip" xml:space="preserve">
-    <value>The system drive is encrypted, although BitLocker is turned off: the drive is left as it is.</value>
+    <value>Leaves the system drive as it is if it is encrypted although BitLocker is turned off.</value>
   </data>
   <data name="CommandLine_SecureBoot" xml:space="preserve">
-    <value>Secure Boot is turned off: the app goes on.</value>
+    <value>Continues if Secure Boot is turned off.</value>
   </data>
   <data name="CommandLine_UefiCertificates" xml:space="preserve">
-    <value>The Secure Boot certificates are to be updated: the app goes on.</value>
+    <value>Continues if the Secure Boot certificates need an update.</value>
+  </data>
+  <data name="CommandLine_WriteFilter" xml:space="preserve">
+    <value>Continues if the Unified Write Filter (UWF) protects the system drive.</value>
   </data>
   <data name="CommandLine_LegacyBoot" xml:space="preserve">
-    <value>Windows starts in Legacy BIOS mode instead of UEFI mode: the app goes on.</value>
+    <value>Continues if Windows starts in Legacy BIOS mode instead of UEFI mode.</value>
   </data>
   <data name="CommandLine_Internet" xml:space="preserve">
-    <value>The sites the app reads its data from cannot be reached: the app goes on without that data.</value>
+    <value>Continues if the sites the app gets its data from are unavailable. The app will work without that data.</value>
   </data>
   <data name="CommandLine_Terms" xml:space="preserve">
-    <value>You have read the license agreement and the privacy policy of the app and accept them, so the welcome page is not shown.</value>
+    <value>Confirms that you have read and accept the license agreement and the privacy policy. The welcome page is not shown.</value>
   </data>
   <data name="CommandLine_Help" xml:space="preserve">
     <value>Shows this help.</value>
@@ -187,7 +190,7 @@
     <value>Examples:</value>
   </data>
   <data name="CommandLine_NoRights" xml:space="preserve">
-    <value>SophiApp for Windows needs administrator rights. The app is not started: the request for them was declined.</value>
+    <value>SophiApp for Windows needs administrator rights. The request was declined, so the app did not start.</value>
   </data>
   <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Language</value>
@@ -253,13 +256,25 @@
     <value>not passed</value>
   </data>
   <data name="OsRequirements_GetWindowsComponentStability" xml:space="preserve">
-    <value>Checking Windows component stability…</value>
+    <value>Checking Windows components…</value>
   </data>
   <data name="OsRequirements_WindowsComponentStabilityDisrupted" xml:space="preserve">
-    <value>An instability issue has been detected in the "{0}" component.</value>
+    <value>The "{0}" component is missing or damaged.</value>
   </data>
   <data name="OsRequirements_ReinstallWindows.Text" xml:space="preserve">
-    <value>SophiApp for Windows does not work on a damaged Windows. Reinstall Windows from an original Microsoft image, then start the app again.</value>
+    <value>SophiApp for Windows does not work on a damaged copy of Windows. Reinstall Windows from an original Microsoft image, then start the app again.</value>
+  </data>
+  <data name="Button_OpenWindowsUpdate.Content" xml:space="preserve">
+    <value>Open Windows Update</value>
+  </data>
+  <data name="Button_OpenNetworkSettings.Content" xml:space="preserve">
+    <value>Open network settings</value>
+  </data>
+  <data name="Button_OpenHostsFolder.Content" xml:space="preserve">
+    <value>Open the hosts file folder</value>
+  </data>
+  <data name="HelpLink" xml:space="preserve">
+    <value>More about this message</value>
   </data>
   <data name="Button_DownloadWindows.Content" xml:space="preserve">
     <value>Download Windows 11</value>
@@ -310,7 +325,7 @@
     <value>Checking for harmful tweakers…</value>
   </data>
   <data name="OsRequirements_HarmfulTweakerFound" xml:space="preserve">
-    <value>Windows stability may have been compromised by using {0}.</value>
+    <value>Traces of {0} were found. This tweaker may have damaged Windows.</value>
   </data>
   <data name="OsRequirements_Malware_GhostToolbox" xml:space="preserve">
     <value>Ghost Toolbox</value>
@@ -352,13 +367,13 @@
     <value>RemoveWindowsAI</value>
   </data>
   <data name="OsRequirements_GetUWPComponents" xml:space="preserve">
-    <value>Checking UWP components status…</value>
+    <value>Checking UWP components…</value>
   </data>
   <data name="OsRequirements_UWPComponentsMissing" xml:space="preserve">
     <value>The "{0}" UWP component is missing.</value>
   </data>
   <data name="OsRequirements_GetDefenderComponents" xml:space="preserve">
-    <value>Checking Microsoft Defender components status…</value>
+    <value>Checking Microsoft Defender components…</value>
   </data>
   <data name="OsRequirements_DefenderComponentsMissing" xml:space="preserve">
     <value>The "{0}" component of Microsoft Defender is missing.</value>
@@ -370,7 +385,7 @@
     <value>{0} (turned off)</value>
   </data>
   <data name="OsRequirements_GetControlledFolderAccess" xml:space="preserve">
-    <value>Checking Controlled Folder access status…</value>
+    <value>Checking controlled folder access…</value>
   </data>
   <data name="OsRequirements_DisableControlledFolderAccessPanel_1.Text" xml:space="preserve">
     <value>Controlled folder access is turned on: it can block the changes SophiApp for Windows makes.</value>
@@ -382,7 +397,7 @@
     <value>Open Controlled folder access settings</value>
   </data>
   <data name="OsRequirements_GetRebootPending" xml:space="preserve">
-    <value>Checking pending reboot status…</value>
+    <value>Checking whether Windows is waiting for a restart…</value>
   </data>
   <data name="OsRequirements_RebootPendingUpdates.Text" xml:space="preserve">
     <value>Windows Update installed updates and is waiting for a restart to finish installing them. Restart your PC and start SophiApp for Windows again.</value>
@@ -424,7 +439,7 @@
     <value>Could not connect to these sites:</value>
   </data>
   <data name="OsRequirements_Obstacle_Title" xml:space="preserve">
-    <value>What can be in the way:</value>
+    <value>What may be blocking the connection:</value>
   </data>
   <data name="OsRequirements_Obstacle_Pac" xml:space="preserve">
     <value>• a proxy auto-configuration script (PAC) is set in Windows: {0}</value>
@@ -433,7 +448,7 @@
     <value>• a proxy server is turned on in Windows: {0}</value>
   </data>
   <data name="OsRequirements_Obstacle_Hosts" xml:space="preserve">
-    <value>• the hosts file has records for: {0}</value>
+    <value>• the hosts file has entries for: {0}</value>
   </data>
   <data name="OsRequirements_ExternalDataUnavailable_2.Text" xml:space="preserve">
     <value>To fix it, check your Internet connection, VPN, proxy, firewall, and the hosts file, then start SophiApp for Windows again.</value>
@@ -466,7 +481,7 @@
     <value>Continue</value>
   </data>
   <data name="OsRequirements_GetSystemDriveEncryptedBitLocker" xml:space="preserve">
-    <value>Checking BitLocker system drive encryption status…</value>
+    <value>Checking BitLocker encryption of the system drive…</value>
   </data>
   <data name="OsRequirements_SystemDriveEncryptedBitLockerDisabled_1.Text" xml:space="preserve">
     <value>The system drive is encrypted, although BitLocker is turned off.</value>
@@ -487,7 +502,7 @@
     <value>Windows could not start decrypting the drive. Restart your PC and try again, turn BitLocker off in its settings, or continue without decrypting.</value>
   </data>
   <data name="OsRequirements_GetUEFICertificates" xml:space="preserve">
-    <value>Checking UEFI certificate expiration status…</value>
+    <value>Checking whether the UEFI certificates have expired…</value>
   </data>
   <data name="OsRequirements_UpdateUEFICertificates_1.Text" xml:space="preserve">
     <value>The "Microsoft Windows Production PCA 2011" Secure Boot certificate expired in October 2026.</value>
@@ -496,16 +511,25 @@
     <value>Your device has not yet received the updated "Windows UEFI CA 2023" certificates.</value>
   </data>
   <data name="OsRequirements_UpdateUEFICertificates_3.Text" xml:space="preserve">
-    <value>You can install them manually by the guide, or continue without them.</value>
+    <value>You can install them manually by following the guide, or continue without them.</value>
   </data>
   <data name="Button_UpdateUEFICertificates.Content" xml:space="preserve">
     <value>Open guide</value>
   </data>
   <data name="OsRequirements_EnableSecureBoot.Text" xml:space="preserve">
-    <value>Secure Boot is turned off. Turn it on in the UEFI settings of your PC as the guide tells, or continue without it.</value>
+    <value>Secure Boot is turned off. Follow the guide to turn it on in the UEFI settings of your PC, or continue without it.</value>
   </data>
   <data name="Button_EnableSecureBoot.Content" xml:space="preserve">
     <value>Open guide</value>
+  </data>
+  <data name="OsRequirements_GetWriteFilter" xml:space="preserve">
+    <value>Checking the write filter…</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_1.Text" xml:space="preserve">
+    <value>The Unified Write Filter (UWF) protects the system drive. After a restart, Windows drops all changes, including the settings this app applies.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_2.Text" xml:space="preserve">
+    <value>To keep the changes, run “uwfmgr filter disable” in Command Prompt as administrator and restart your PC. Apply the settings, then run “uwfmgr filter enable” and restart your PC again. Or continue as is.</value>
   </data>
   <data name="OsRequirements_GetFirmwareType" xml:space="preserve">
     <value>Checking the boot mode of Windows…</value>
@@ -514,7 +538,7 @@
     <value>Windows starts in Legacy BIOS mode, not in UEFI mode. Secure Boot cannot work in this mode, and Windows 11 needs UEFI with Secure Boot.</value>
   </data>
   <data name="OsRequirements_LegacyBoot_2.Text" xml:space="preserve">
-    <value>To start Windows in UEFI mode, convert the system drive from MBR to GPT with the MBR2GPT tool as the guide tells, then turn on UEFI mode and turn off CSM (Legacy support) in the settings of your PC. Or continue as is.</value>
+    <value>To start Windows in UEFI mode, follow the guide to convert the system drive from MBR to GPT with the MBR2GPT tool, then turn on UEFI mode and turn off CSM (Legacy support) in the settings of your PC. Or continue as is.</value>
   </data>
   <data name="Button_ConvertToGpt.Content" xml:space="preserve">
     <value>Open guide</value>
@@ -637,7 +661,7 @@
     <value>Check boxes and lists show the current state of Windows. Changes take effect after you select **Apply**.</value>
   </data>
   <data name="PageNote_Policies" xml:space="preserve">
-    <value>SophiApp for Windows keeps the use of policies to a minimum. The settings that do create policies also show them in the Local Group Policy Editor snap-in (`gpedit.msc`), if it is available in your Windows edition.</value>
+    <value>SophiApp for Windows tries to do without policies. The ones it does set are also shown in the Local Group Policy Editor (`gpedit.msc`), if your Windows edition has it.</value>
   </data>
   <data name="Page_DiagTrackMissing.Message" xml:space="preserve">
     <value>The "DiagTrack" service (Connected User Experiences and Telemetry) was not found, so the telemetry service setting is unavailable. The service is a part of Windows: most likely this Windows has been modified.</value>
@@ -694,7 +718,7 @@
     <value>The error reporting feature enables users to notify Microsoft of application faults, kernel faults, unresponsive applications, and other application-specific problems. Microsoft can use the error reporting feature to provide customers with troubleshooting information, solutions, or updates for their specific problems.</value>
   </data>
   <data name="UIModel_Exception_ErrorReportingServiceNotFound" xml:space="preserve">
-    <value>An instability issue has been detected in the "Windows Error Reporting Service" component. Reinstall Windows using only a genuine ISO image.</value>
+    <value>The Windows Error Reporting Service was not found. Reinstall Windows from an original Microsoft image.</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Title" xml:space="preserve">
     <value>Recommended troubleshooting</value>
@@ -1548,6 +1572,9 @@
   <data name="UIModel_Exception_PackageNotInstalled" xml:space="preserve">
     <value>The "{0}" app is not installed.</value>
   </data>
+  <data name="UIModel_Exception_StoreAppNotInstalled" xml:space="preserve">
+    <value>The Microsoft Store version of the "{0}" app is not installed.</value>
+  </data>
   <data name="UIModel_Autoplay_Title" xml:space="preserve">
     <value>Use AutoPlay for all media and devices</value>
   </data>
@@ -1597,7 +1624,7 @@
     <value>UWP apps</value>
   </data>
   <data name="PageNote_UwpApps" xml:space="preserve">
-    <value>Check the UWP apps to uninstall and select Apply. The list is not prepared in advance: it is built in real time with the apps' native icons and localized names taken from Windows.</value>
+    <value>Check the UWP apps to uninstall and select Apply. The list shows what is installed on this PC, with the icons and names taken from Windows.</value>
   </data>
   <data name="UwpPage_ForAllUsers.Header" xml:space="preserve">
     <value>Show packages for all users</value>
@@ -1651,7 +1678,7 @@
     <value>Windows cleanup tasks</value>
   </data>
   <data name="PageNote_Tasks" xml:space="preserve">
-    <value>The scheduled tasks below are sufficient to keep Windows clean. There is no need to constantly clean other system folders, as is often advised on the Internet. The tasks respect the **Do not disturb** mode: their notifications won't pop up while you are playing a game, watching a video in full screen, or when the mode is turned on.</value>
+    <value>These tasks are enough to keep unneeded files from piling up in Windows. You do not have to keep cleaning other system folders, as is often advised on the Internet. The tasks respect the **Do not disturb** mode: no notifications appear while it is on, while you play a game, or while you watch a video in full screen.</value>
   </data>
   <data name="TaskSchedulerPage_OpenTaskScheduler.Content" xml:space="preserve">
     <value>Open Task Scheduler</value>
@@ -1660,7 +1687,7 @@
     <value>Create Windows Cleanup scheduled task</value>
   </data>
   <data name="UIModel_CleanupTask_Description" xml:space="preserve">
-    <value>Create the `Windows Cleanup` task and the `Windows Cleanup Notification` task, which shows a pop-up notification, in the Sophia folder of Task Scheduler to clean up unused files and Windows updates. Every 30 days a native notification prompts you to run the cleanup, and another one appears when it completes.</value>
+    <value>Two tasks appear in the Sophia folder of Task Scheduler. `Windows Cleanup Notification` shows a notification every 30 days and offers to start the cleanup. `Windows Cleanup` deletes unused files and old Windows updates.</value>
   </data>
   <data name="TaskScheduler_WindowsCleanup_Description" xml:space="preserve">
     <value>Cleaning up unused Windows files and updates using the built-in Disk Cleanup app. The scheduled task can run only if the user "{0}" is signed in.</value>
@@ -1681,7 +1708,7 @@
     <value>Create SoftwareDistribution scheduled task</value>
   </data>
   <data name="UIModel_SoftwareDistributionTask_Description" xml:space="preserve">
-    <value>Create the `SoftwareDistribution` task in the Sophia folder of Task Scheduler to clean up the `%SystemRoot%\SoftwareDistribution\Download` folder, where Windows update installation files are downloaded. The task waits until the Windows Update service has finished running. It runs every 90 days and shows a native Windows notification when it completes.</value>
+    <value>The `SoftwareDistribution` task appears in the Sophia folder of Task Scheduler. Every 90 days it cleans up the `%SystemRoot%\SoftwareDistribution\Download` folder, where Windows downloads its updates. The task waits until the Windows Update service has finished and shows a notification after the cleanup.</value>
   </data>
   <data name="TaskScheduler_SoftwareDistribution_Description" xml:space="preserve">
     <value>Cleaning up the Windows update cache folder "{1}". The scheduled task can run only if the user "{0}" is signed in.</value>
@@ -1693,7 +1720,7 @@
     <value>Create Temp scheduled task</value>
   </data>
   <data name="UIModel_TempTask_Description" xml:space="preserve">
-    <value>Create the `Temp` task in the Sophia folder of Task Scheduler to clean up the `%TEMP%` folder. Only files older than one day are deleted. The task runs every 60 days and shows a native Windows notification when it completes.</value>
+    <value>The `Temp` task appears in the Sophia folder of Task Scheduler. Every 60 days it deletes files older than one day from the `%TEMP%` folder and shows a notification.</value>
   </data>
   <data name="TaskScheduler_TempTask_Description" xml:space="preserve">
     <value>Cleaning up the temporary folder "{1}" (%TEMP%). The scheduled task can run only if the user "{0}" is signed in.</value>
@@ -1720,7 +1747,7 @@
     <value>Enable sandboxing for Microsoft Defender</value>
   </data>
   <data name="UIModel_DefenderSandbox_Description" xml:space="preserve">
-    <value>Running Microsoft Defender in a sandbox ensures that in the unlikely event of a compromise, malicious actions are limited to the isolated environment, protecting the rest of the system from harm. A restart is required.</value>
+    <value>Microsoft Defender will run in an isolated environment. If it is ever compromised, the rest of the system stays safe. A restart is required.</value>
   </data>
   <data name="UIModel_EventViewerCustomView_Title" xml:space="preserve">
     <value>Create the `Process Creation` custom view in Event Viewer</value>
@@ -1750,7 +1777,7 @@
     <value>Configure DNS using DNS-over-HTTPS</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Description" xml:space="preserve">
-    <value>DNS-over-HTTPS encrypts DNS queries, so others on the network cannot see which sites you open or replace the answers. The DNS servers of the selected provider are set for the network adapter currently in use. [Learn more about the DNS-over-HTTPS client in Windows](https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support)</value>
+    <value>DNS-over-HTTPS encrypts DNS queries, so others on the network cannot read them or replace the answers. The DNS servers of the selected provider are set for the network adapter currently in use. [Learn more about the DNS-over-HTTPS client in Windows](https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support)</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Title_1" xml:space="preserve">
     <value>Cloudflare DNS</value>
@@ -1961,6 +1988,45 @@
   </data>
   <data name="Button_ResetToDefaults.Content" xml:space="preserve">
     <value>Reset</value>
+  </data>
+  <data name="SettingsPage_LastApply.Header" xml:space="preserve">
+    <value>Undo the last applied settings</value>
+  </data>
+  <data name="SettingsPage_LastApply_Text" xml:space="preserve">
+    <value>{0}. Applied: {1}, can be returned: {2}. The values Windows had before are chosen. Uninstalled apps, installs, and actions are not undone.</value>
+  </data>
+  <data name="Button_UndoLastApply.Content" xml:space="preserve">
+    <value>Choose</value>
+  </data>
+  <data name="Preset_LastApply.Text" xml:space="preserve">
+    <value>Previous values</value>
+  </data>
+  <data name="Preset_Report_ProOnly" xml:space="preserve">
+    <value>In the free edition, a Pro setting can only go back to the Windows default</value>
+  </data>
+  <data name="Dialog_SystemStop_Title" xml:space="preserve">
+    <value>Windows stopped after the settings were applied</value>
+  </data>
+  <data name="Dialog_SystemStop_StopError" xml:space="preserve">
+    <value>The settings were applied on {0}. After that, Windows stopped with the error {1} (a blue screen) and restarted.</value>
+  </data>
+  <data name="Dialog_SystemStop_PowerLoss" xml:space="preserve">
+    <value>The settings were applied on {0}. After that, Windows shut down unexpectedly: it stopped responding and was turned off with the power button, or the power was lost.</value>
+  </data>
+  <data name="Dialog_SystemStop_Count" xml:space="preserve">
+    <value>Stops like this since the settings were applied: {0}.</value>
+  </data>
+  <data name="Dialog_SystemStop_Unfinished" xml:space="preserve">
+    <value>The applying was interrupted: some of the settings may not have been applied.</value>
+  </data>
+  <data name="Dialog_SystemStop_Advice" xml:space="preserve">
+    <value>The settings may be the cause, or a driver or a Windows update. If Windows stops again, choose the previous values and apply them, or return Windows to a restore point on the {0} page.</value>
+  </data>
+  <data name="Dialog_SystemStop_AdviceNoUndo" xml:space="preserve">
+    <value>The settings may be the cause, or a driver or a Windows update. If Windows stops again, return it to a restore point on the {0} page.</value>
+  </data>
+  <data name="Dialog_SystemStop_Undo" xml:space="preserve">
+    <value>Choose the previous values</value>
   </data>
   <data name="Dialog_Reset_Title" xml:space="preserve">
     <value>Reset the settings to Windows defaults?</value>
@@ -2332,7 +2398,7 @@
     <value>Enter the key from the letter you got after the purchase.</value>
   </data>
   <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
-    <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
+    <value>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</value>
   </data>
   <data name="License_Key_Box.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>License key</value>
@@ -2356,7 +2422,7 @@
     <value>Presets are part of the Pro edition, and this PC has no license for this version. Nothing is applied. Activate a license in the app settings or with the -LicenseKey argument. The Default preset, which returns the settings to the Windows defaults, works without a license.</value>
   </data>
   <data name="CommandLine_PresetPro" xml:space="preserve">
-    <value>Presets need the Pro edition; without a license only the Default preset is applied, and the exit code for any other is {0}.</value>
+    <value>Presets need the Pro edition. Without a license only the Default preset works; with any other the app returns exit code {0}.</value>
   </data>
   <data name="OsRequirements_NewAppVersionFound_Licensed" xml:space="preserve">
     <value>Your license covers the new version: it has the Pro edition on this PC as well.</value>
@@ -2368,7 +2434,7 @@
     <value>The updates of your license ended on {0}. If the new version was released later, it works as the free edition with this license.</value>
   </data>
   <data name="OsRequirements_NewAppVersionNotCovered_2.Text" xml:space="preserve">
-    <value>The version you have keeps the Pro edition for good. Select "Stay with this version" to go on with it. To have the Pro edition in the new version, buy another year of updates and enter the new key in the app settings: in this version or in the new one.</value>
+    <value>The version you have stays Pro forever. Select "Stay with this version" to keep using it. To have Pro in the new version too, buy another year of updates: the key stays the same, and the app extends the updates by itself.</value>
   </data>
   <data name="OsRequirements_NewAppVersionKept" xml:space="preserve">
     <value>SophiApp for Windows {0} is available. Your license does not cover it, so you stay with this version. Another year of updates is bought in the app settings.</value>
@@ -2398,13 +2464,13 @@
     <value>key</value>
   </data>
   <data name="CommandLine_LicenseKey" xml:space="preserve">
-    <value>Activates a license on this PC with the key from the e-mail of the purchase. One key works on as many PCs as the license is bought for, and each PC takes one place.</value>
+    <value>Activates a license on this PC. The key is in the purchase email and works on as many PCs as the license was bought for.</value>
   </data>
   <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
-    <value>The key is used after the startup checks are passed: a PC the app cannot start on takes no place. The presets of the same command line are applied after that.</value>
+    <value>The key is sent only after the startup checks, so a PC the app cannot run on does not use up a license. Presets in the same command are applied after the activation.</value>
   </data>
   <data name="CommandLine_LicenseKeyClose" xml:space="preserve">
-    <value>With {0} and without presets the app closes as soon as the key is dealt with. The exit code is 0 if the license is activated, and {1} if it is not; the log tells why.</value>
+    <value>With {0} and no presets, the app closes right after the key is checked. Exit code: 0 if the license was activated, {1} if not; the reason is in the log.</value>
   </data>
   <data name="License_Upgrade_EnterKey" xml:space="preserve">
     <value>Enter a key</value>

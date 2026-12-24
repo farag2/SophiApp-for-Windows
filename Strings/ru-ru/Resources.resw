@@ -130,55 +130,58 @@
     <value>имя или файл</value>
   </data>
   <data name="CommandLine_Preset" xml:space="preserve">
-    <value>Применяет пресеты сразу после запуска, без вопросов, один поверх другого.</value>
+    <value>Применяет пресеты по очереди сразу после запуска, без вопросов.</value>
   </data>
   <data name="CommandLine_PresetNames" xml:space="preserve">
-    <value>Пресеты самой программы: {0}, {1}, {2} (значения чистой Windows).</value>
+    <value>Готовые пресеты: {0}, {1} и {2} (значения Windows по умолчанию).</value>
   </data>
   <data name="CommandLine_PresetFile" xml:space="preserve">
-    <value>Свой пресет — это файл JSON, созданный в программе: Пресеты &gt; Экспортировать текущие параметры как пресет.</value>
+    <value>Свой пресет — это файл JSON. Его можно сохранить в программе: Пресеты &gt; Экспортировать текущие параметры как пресет.</value>
   </data>
   <data name="CommandLine_RestorePoint" xml:space="preserve">
-    <value>Сначала создается точка восстановления, если вопрос о ней не отключен в параметрах программы.</value>
+    <value>Сначала создается точка восстановления, если вы не отключили вопрос о ней в параметрах программы.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
     <value>Если программа уже открыта, пресеты применяются в ней.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
-    <value>Перед применением пресетов создается точка восстановления.</value>
+    <value>Создает точку восстановления перед применением пресетов.</value>
   </data>
   <data name="CommandLine_RestorePointSkip" xml:space="preserve">
-    <value>Пресеты применяются без точки восстановления.</value>
+    <value>Применяет пресеты без точки восстановления.</value>
   </data>
   <data name="CommandLine_Close" xml:space="preserve">
-    <value>Закрывает программу после применения пресетов. Код завершения 0 — применено все, 1 — пресет не удалось прочитать или параметр не удалось применить.</value>
+    <value>Закрывает программу после применения пресетов. Код завершения: 0 — все применено, 1 — не удалось прочитать пресет или применить параметр.</value>
   </data>
   <data name="CommandLine_CloseStays" xml:space="preserve">
-    <value>Программа остается открытой, если запуск остановила проверка, которую нельзя пропустить, например ожидание перезагрузки.</value>
+    <value>Программа не закроется, если запуск остановила проверка, которую нельзя пропустить. Например, Windows ждет перезагрузки.</value>
   </data>
   <data name="CommandLine_Answers" xml:space="preserve">
-    <value>На вопросы, которые программа задает при запуске, можно ответить здесь, и тогда у ПК никто не нужен:</value>
+    <value>При запуске программа может задать вопросы. Чтобы она не ждала вашего ответа, укажите его заранее:</value>
   </data>
   <data name="CommandLine_BitLocker" xml:space="preserve">
-    <value>Системный диск зашифрован, хотя BitLocker отключен: диск расшифровывается.</value>
+    <value>Расшифровывает системный диск, если он зашифрован, хотя BitLocker отключен.</value>
   </data>
   <data name="CommandLine_BitLockerSkip" xml:space="preserve">
-    <value>Системный диск зашифрован, хотя BitLocker отключен: диск остается как есть.</value>
+    <value>Оставляет системный диск как есть, если он зашифрован, хотя BitLocker отключен.</value>
   </data>
   <data name="CommandLine_SecureBoot" xml:space="preserve">
-    <value>Secure Boot отключен: программа продолжает работу.</value>
+    <value>Продолжает запуск, если Secure Boot отключен.</value>
   </data>
   <data name="CommandLine_UefiCertificates" xml:space="preserve">
-    <value>Сертификаты Secure Boot требуют обновления: программа продолжает работу.</value>
+    <value>Продолжает запуск, если сертификаты Secure Boot нужно обновить.</value>
+  </data>
+  <data name="CommandLine_WriteFilter" xml:space="preserve">
+    <value>Продолжает запуск, если системный диск защищен объединенным фильтром записи (UWF).</value>
   </data>
   <data name="CommandLine_LegacyBoot" xml:space="preserve">
-    <value>Windows загружается в режиме Legacy BIOS вместо UEFI: программа продолжает работу.</value>
+    <value>Продолжает запуск, если Windows загружается в режиме Legacy BIOS, а не UEFI.</value>
   </data>
   <data name="CommandLine_Internet" xml:space="preserve">
-    <value>Сайты, с которых программа получает данные, недоступны: программа продолжает работу без этих данных.</value>
+    <value>Продолжает запуск, если сайты, с которых программа получает данные, недоступны. Программа будет работать без этих данных.</value>
   </data>
   <data name="CommandLine_Terms" xml:space="preserve">
-    <value>Вы прочитали лицензионное соглашение и политику конфиденциальности программы и принимаете их, страница приветствия не показывается.</value>
+    <value>Подтверждает, что вы прочитали и принимаете лицензионное соглашение и политику конфиденциальности. Страница приветствия не показывается.</value>
   </data>
   <data name="CommandLine_Help" xml:space="preserve">
     <value>Показывает эту справку.</value>
@@ -187,7 +190,7 @@
     <value>Примеры:</value>
   </data>
   <data name="CommandLine_NoRights" xml:space="preserve">
-    <value>SophiApp for Windows нужны права администратора. Программа не запущена: запрос прав отклонен.</value>
+    <value>SophiApp for Windows нужны права администратора. Запрос отклонен, поэтому программа не запущена.</value>
   </data>
   <data name="LanguageSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Язык</value>
@@ -253,13 +256,25 @@
     <value>не пройдено</value>
   </data>
   <data name="OsRequirements_GetWindowsComponentStability" xml:space="preserve">
-    <value>Проверка стабильности компонентов Windows…</value>
+    <value>Проверка компонентов Windows…</value>
   </data>
   <data name="OsRequirements_WindowsComponentStabilityDisrupted" xml:space="preserve">
-    <value>Обнаружено нарушение стабильности работы компонента "{0}".</value>
+    <value>Компонент "{0}" отсутствует или поврежден.</value>
   </data>
   <data name="OsRequirements_ReinstallWindows.Text" xml:space="preserve">
     <value>SophiApp for Windows не работает в поврежденной Windows. Переустановите Windows с оригинального образа Microsoft и запустите программу заново.</value>
+  </data>
+  <data name="Button_OpenWindowsUpdate.Content" xml:space="preserve">
+    <value>Открыть Центр обновления Windows</value>
+  </data>
+  <data name="Button_OpenNetworkSettings.Content" xml:space="preserve">
+    <value>Открыть параметры сети</value>
+  </data>
+  <data name="Button_OpenHostsFolder.Content" xml:space="preserve">
+    <value>Открыть папку с файлом hosts</value>
+  </data>
+  <data name="HelpLink" xml:space="preserve">
+    <value>Подробнее об этом сообщении</value>
   </data>
   <data name="Button_DownloadWindows.Content" xml:space="preserve">
     <value>Скачать Windows 11</value>
@@ -310,7 +325,7 @@
     <value>Поиск вредоносных твикеров…</value>
   </data>
   <data name="OsRequirements_HarmfulTweakerFound" xml:space="preserve">
-    <value>Стабильность Windows могла быть нарушена использованием {0}.</value>
+    <value>Найдены следы {0}. Этот твикер мог повредить Windows.</value>
   </data>
   <data name="OsRequirements_Malware_GhostToolbox" xml:space="preserve">
     <value>Ghost Toolbox</value>
@@ -352,16 +367,16 @@
     <value>RemoveWindowsAI</value>
   </data>
   <data name="OsRequirements_GetUWPComponents" xml:space="preserve">
-    <value>Проверка состояния UWP-компонентов…</value>
+    <value>Проверка UWP-компонентов…</value>
   </data>
   <data name="OsRequirements_UWPComponentsMissing" xml:space="preserve">
     <value>Отсутствует UWP-компонент "{0}".</value>
   </data>
   <data name="OsRequirements_GetDefenderComponents" xml:space="preserve">
-    <value>Проверка состояния компонентов Microsoft Defender…</value>
+    <value>Проверка компонентов Microsoft Defender…</value>
   </data>
   <data name="OsRequirements_DefenderComponentsMissing" xml:space="preserve">
-    <value>Отсутствует компонент "{0}" для Microsoft Defender.</value>
+    <value>Отсутствует компонент Microsoft Defender: "{0}".</value>
   </data>
   <data name="OsRequirements_GetThirdPartyAntiviruses" xml:space="preserve">
     <value>Поиск сторонних антивирусов…</value>
@@ -370,7 +385,7 @@
     <value>{0} (выключен)</value>
   </data>
   <data name="OsRequirements_GetControlledFolderAccess" xml:space="preserve">
-    <value>Проверка состояния контролируемого доступа к папкам…</value>
+    <value>Проверка контролируемого доступа к папкам…</value>
   </data>
   <data name="OsRequirements_DisableControlledFolderAccessPanel_1.Text" xml:space="preserve">
     <value>Включен контролируемый доступ к папкам: он может блокировать изменения, которые вносит SophiApp for Windows.</value>
@@ -382,7 +397,7 @@
     <value>Открыть параметры контролируемого доступа к папкам</value>
   </data>
   <data name="OsRequirements_GetRebootPending" xml:space="preserve">
-    <value>Проверка, ожидает ли компьютер перезагрузки…</value>
+    <value>Проверка, не ждет ли Windows перезагрузки…</value>
   </data>
   <data name="OsRequirements_RebootPendingUpdates.Text" xml:space="preserve">
     <value>Центр обновления Windows установил обновления и ждет перезагрузки, чтобы завершить их установку. Перезагрузите компьютер и запустите SophiApp for Windows заново.</value>
@@ -506,6 +521,15 @@
   </data>
   <data name="Button_EnableSecureBoot.Content" xml:space="preserve">
     <value>Открыть руководство</value>
+  </data>
+  <data name="OsRequirements_GetWriteFilter" xml:space="preserve">
+    <value>Проверка фильтра записи…</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_1.Text" xml:space="preserve">
+    <value>Системный диск защищен объединенным фильтром записи (UWF). После перезагрузки Windows отменит все изменения, в том числе параметры, которые применит программа.</value>
+  </data>
+  <data name="OsRequirements_WriteFilter_2.Text" xml:space="preserve">
+    <value>Чтобы изменения сохранились, выполните в командной строке от имени администратора «uwfmgr filter disable» и перезагрузите ПК. Примените параметры, затем выполните «uwfmgr filter enable» и перезагрузите ПК снова. Или продолжите как есть.</value>
   </data>
   <data name="OsRequirements_GetFirmwareType" xml:space="preserve">
     <value>Проверка режима загрузки Windows…</value>
@@ -637,7 +661,7 @@
     <value>Флажки и списки показывают текущее состояние Windows. Изменения вступают в силу после нажатия кнопки **Применить**.</value>
   </data>
   <data name="PageNote_Policies" xml:space="preserve">
-    <value>SophiApp for Windows сводит использование политик к минимуму. Параметры, которые все же создают политики, отображают их также в оснастке Редактора локальной групповой политики (`gpedit.msc`), если она доступна в вашей редакции Windows.</value>
+    <value>SophiApp for Windows старается обходиться без политик. Те, что она все же задает, видны и в Редакторе локальной групповой политики (`gpedit.msc`), если он есть в вашей редакции Windows.</value>
   </data>
   <data name="Page_DiagTrackMissing.Message" xml:space="preserve">
     <value>Служба "DiagTrack" (Функциональные возможности для подключенных пользователей и телеметрия) не найдена, поэтому параметр службы телеметрии недоступен. Эта служба входит в состав Windows: скорее всего, эта Windows была изменена.</value>
@@ -694,7 +718,7 @@
     <value>Отчеты об ошибках позволяют сообщать в Microsoft о сбоях приложений и ядра, зависших приложениях и других проблемах приложений. Microsoft может использовать отчеты, чтобы предоставлять сведения для устранения неполадок, решения или обновления для конкретных проблем.</value>
   </data>
   <data name="UIModel_Exception_ErrorReportingServiceNotFound" xml:space="preserve">
-    <value>Обнаружено нарушение стабильности работы компонента "Служба регистрации ошибок Windows". Переустановите Windows, используя только подлинный ISO-образ.</value>
+    <value>Служба регистрации ошибок Windows не найдена. Переустановите Windows с оригинального образа Microsoft.</value>
   </data>
   <data name="UIModel_RecommendedTroubleshooting_Title" xml:space="preserve">
     <value>Рекомендуемое устранение неполадок</value>
@@ -1191,9 +1215,6 @@
   <data name="UIModel_Recall_Description" xml:space="preserve">
     <value>Функция `Недавнее` (Recall) делает снимки экрана и позволяет искать по ним с помощью ИИ. Работает только на компьютерах Copilot+ с ИИ-ускорителем (NPU). Кнопка `Удалить` убирает компонент Recall из Windows, `Восстановить` возвращает его; для восстановления может понадобиться соединение с интернетом.</value>
   </data>
-  <data name="UIModel_Notice_NoAIAccelerator" xml:space="preserve">
-    <value>Ваш ПК не имеет встроенного ИИ-ускорителя (NPU), поэтому функция "Недавнее" (Recall) на нем не работает. Удалить компонент при этом можно.</value>
-  </data>
   <data name="UIModel_Exception_Recall_Missing" xml:space="preserve">
     <value>В этой версии Windows нет компонента Recall.</value>
   </data>
@@ -1551,6 +1572,9 @@
   <data name="UIModel_Exception_PackageNotInstalled" xml:space="preserve">
     <value>Приложение "{0}" не установлено.</value>
   </data>
+  <data name="UIModel_Exception_StoreAppNotInstalled" xml:space="preserve">
+    <value>Версия приложения "{0}" из Microsoft Store не установлена.</value>
+  </data>
   <data name="UIModel_Autoplay_Title" xml:space="preserve">
     <value>Использовать автозапуск для всех носителей и устройств</value>
   </data>
@@ -1600,7 +1624,7 @@
     <value>UWP-приложения</value>
   </data>
   <data name="PageNote_UwpApps" xml:space="preserve">
-    <value>Отметьте UWP-приложения, которые нужно удалить, и нажмите «Применить». Список не подготовлен заранее: он строится в реальном времени с собственными значками приложений и локализованными названиями, взятыми из Windows.</value>
+    <value>Отметьте UWP-приложения, которые нужно удалить, и нажмите «Применить». В списке то, что установлено на этом ПК: значки и названия программа берет из Windows.</value>
   </data>
   <data name="UwpPage_ForAllUsers.Header" xml:space="preserve">
     <value>Показывать пакеты для всех пользователей</value>
@@ -1654,7 +1678,7 @@
     <value>Задания очистки Windows</value>
   </data>
   <data name="PageNote_Tasks" xml:space="preserve">
-    <value>Запланированных заданий, приведенных ниже, вполне достаточно для поддержания чистоты Windows. Нет необходимости постоянно очищать другие системные папки, как часто советуют в интернете. Задания учитывают режим **Не беспокоить**: их уведомления не появятся, пока вы играете, смотрите видео во весь экран или когда этот режим включен.</value>
+    <value>Этих заданий достаточно, чтобы в Windows не копились лишние файлы. Постоянно очищать другие системные папки, как часто советуют в интернете, не нужно. Задания учитывают режим **Не беспокоить**: пока он включен, вы играете или смотрите видео во весь экран, уведомления не появятся.</value>
   </data>
   <data name="TaskSchedulerPage_OpenTaskScheduler.Content" xml:space="preserve">
     <value>Открыть Планировщик заданий</value>
@@ -1663,7 +1687,7 @@
     <value>Создать запланированное задание `Windows Cleanup`</value>
   </data>
   <data name="UIModel_CleanupTask_Description" xml:space="preserve">
-    <value>Создать в папке Sophia Планировщика заданий задание `Windows Cleanup` и задание `Windows Cleanup Notification`, показывающее всплывающее уведомление, для очистки неиспользуемых файлов и обновлений Windows. Каждые 30 дней стандартное уведомление предлагает запустить очистку, а по ее завершении появляется еще одно.</value>
+    <value>В папке Sophia Планировщика заданий появятся два задания. `Windows Cleanup Notification` каждые 30 дней показывает уведомление с предложением начать очистку. `Windows Cleanup` удаляет неиспользуемые файлы и старые обновления Windows.</value>
   </data>
   <data name="TaskScheduler_WindowsCleanup_Description" xml:space="preserve">
     <value>Очистка неиспользуемых файлов и обновлений Windows с помощью встроенной программы "Очистка диска". Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
@@ -1684,7 +1708,7 @@
     <value>Создать запланированное задание `SoftwareDistribution`</value>
   </data>
   <data name="UIModel_SoftwareDistributionTask_Description" xml:space="preserve">
-    <value>Создать в папке Sophia Планировщика заданий задание `SoftwareDistribution` для очистки папки `%SystemRoot%\SoftwareDistribution\Download`, куда скачиваются файлы установки обновлений Windows. Задание ждет завершения работы службы Центра обновления Windows. Оно выполняется каждые 90 дней и по завершении показывает стандартное уведомление Windows.</value>
+    <value>Задание `SoftwareDistribution` появится в папке Sophia Планировщика заданий. Каждые 90 дней оно очищает папку `%SystemRoot%\SoftwareDistribution\Download`, куда Windows скачивает обновления. Задание ждет, пока служба Центра обновления Windows закончит работу, а после очистки показывает уведомление.</value>
   </data>
   <data name="TaskScheduler_SoftwareDistribution_Description" xml:space="preserve">
     <value>Очистка папки кэша обновлений Windows "{1}". Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
@@ -1696,7 +1720,7 @@
     <value>Создать запланированное задание `Temp`</value>
   </data>
   <data name="UIModel_TempTask_Description" xml:space="preserve">
-    <value>Создать в папке Sophia Планировщика заданий задание `Temp` для очистки папки `%TEMP%`. Удаляются только файлы старше одного дня. Задание выполняется каждые 60 дней и по завершении показывает стандартное уведомление Windows.</value>
+    <value>Задание `Temp` появится в папке Sophia Планировщика заданий. Каждые 60 дней оно удаляет из папки `%TEMP%` файлы старше одного дня и показывает уведомление.</value>
   </data>
   <data name="TaskScheduler_TempTask_Description" xml:space="preserve">
     <value>Очистка временной папки "{1}" (%TEMP%). Задание может быть запущено, только если пользователь "{0}" вошел в систему.</value>
@@ -1723,7 +1747,7 @@
     <value>Включить песочницу для Microsoft Defender</value>
   </data>
   <data name="UIModel_DefenderSandbox_Description" xml:space="preserve">
-    <value>Запуск Microsoft Defender в песочнице гарантирует, что в маловероятном случае взлома вредоносные действия останутся в изолированной среде и не затронут остальную систему. Необходима перезагрузка.</value>
+    <value>Microsoft Defender будет работать в изолированной среде. Если его взломают, остальная система не пострадает. Необходима перезагрузка.</value>
   </data>
   <data name="UIModel_EventViewerCustomView_Title" xml:space="preserve">
     <value>Создать настраиваемое представление `Создание процесса` в Просмотре событий</value>
@@ -1753,7 +1777,7 @@
     <value>Настроить DNS с использованием DNS-over-HTTPS</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Description" xml:space="preserve">
-    <value>DNS-over-HTTPS шифрует DNS-запросы, поэтому другие участники сети не могут увидеть, какие сайты вы открываете, или подменить ответы. DNS-серверы выбранного поставщика назначаются используемому сейчас сетевому адаптеру. [Подробнее о клиенте DNS-over-HTTPS в Windows](https://learn.microsoft.com/ru-ru/windows-server/networking/dns/doh-client-support)</value>
+    <value>DNS-over-HTTPS шифрует DNS-запросы, поэтому другие участники сети не могут их прочитать или подменить ответы. DNS-серверы выбранного поставщика назначаются используемому сейчас сетевому адаптеру. [Подробнее о клиенте DNS-over-HTTPS в Windows](https://learn.microsoft.com/ru-ru/windows-server/networking/dns/doh-client-support)</value>
   </data>
   <data name="UIModel_DNSoverHTTPS_Title_1" xml:space="preserve">
     <value>Cloudflare DNS</value>
@@ -1964,6 +1988,45 @@
   </data>
   <data name="Button_ResetToDefaults.Content" xml:space="preserve">
     <value>Сбросить</value>
+  </data>
+  <data name="SettingsPage_LastApply.Header" xml:space="preserve">
+    <value>Отменить последнее применение</value>
+  </data>
+  <data name="SettingsPage_LastApply_Text" xml:space="preserve">
+    <value>{0}. Применено: {1}, можно вернуть: {2}. Будут выбраны значения, которые были до этого. Удаленные приложения, установки и действия не отменяются.</value>
+  </data>
+  <data name="Button_UndoLastApply.Content" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="Preset_LastApply.Text" xml:space="preserve">
+    <value>Прежние значения</value>
+  </data>
+  <data name="Preset_Report_ProOnly" xml:space="preserve">
+    <value>В бесплатной редакции параметру Pro можно вернуть только значение Windows по умолчанию</value>
+  </data>
+  <data name="Dialog_SystemStop_Title" xml:space="preserve">
+    <value>Windows остановилась после применения параметров</value>
+  </data>
+  <data name="Dialog_SystemStop_StopError" xml:space="preserve">
+    <value>Параметры были применены {0}. После этого Windows остановилась с ошибкой {1} (синий экран) и перезагрузилась.</value>
+  </data>
+  <data name="Dialog_SystemStop_PowerLoss" xml:space="preserve">
+    <value>Параметры были применены {0}. После этого Windows неожиданно выключилась: она зависла и была выключена кнопкой питания, или пропало питание.</value>
+  </data>
+  <data name="Dialog_SystemStop_Count" xml:space="preserve">
+    <value>Таких остановок после применения: {0}.</value>
+  </data>
+  <data name="Dialog_SystemStop_Unfinished" xml:space="preserve">
+    <value>Применение тогда прервалось: часть параметров могла не примениться.</value>
+  </data>
+  <data name="Dialog_SystemStop_Advice" xml:space="preserve">
+    <value>Причиной могут быть эти параметры, а также драйвер или обновление Windows. Если Windows остановится снова, выберите прежние значения и примените их или верните Windows к точке восстановления на странице «{0}».</value>
+  </data>
+  <data name="Dialog_SystemStop_AdviceNoUndo" xml:space="preserve">
+    <value>Причиной могут быть эти параметры, а также драйвер или обновление Windows. Если Windows остановится снова, верните ее к точке восстановления на странице «{0}».</value>
+  </data>
+  <data name="Dialog_SystemStop_Undo" xml:space="preserve">
+    <value>Выбрать прежние значения</value>
   </data>
   <data name="Dialog_Reset_Title" xml:space="preserve">
     <value>Сбросить параметры к значениям Windows по умолчанию?</value>
@@ -2335,7 +2398,7 @@
     <value>Введите ключ из письма, полученного после покупки.</value>
   </data>
   <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
-    <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
+    <value>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</value>
   </data>
   <data name="License_Key_Box.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Ключ лицензии</value>
@@ -2359,7 +2422,7 @@
     <value>Пресеты входят в редакцию Pro, а на этом ПК нет лицензии для этой версии. Ничего не применено. Активируйте лицензию в настройках программы или аргументом -LicenseKey. Пресет Default, который возвращает параметры к значениям Windows по умолчанию, работает без лицензии.</value>
   </data>
   <data name="CommandLine_PresetPro" xml:space="preserve">
-    <value>Для пресетов нужна редакция Pro; без лицензии применяется только пресет Default, а для любого другого код выхода равен {0}.</value>
+    <value>Для пресетов нужна редакция Pro. Без лицензии работает только пресет Default, с любым другим программа вернет код завершения {0}.</value>
   </data>
   <data name="OsRequirements_NewAppVersionFound_Licensed" xml:space="preserve">
     <value>Ваша лицензия действует и для новой версии: на этом ПК она тоже будет работать в редакции Pro.</value>
@@ -2371,7 +2434,7 @@
     <value>Обновления по вашей лицензии закончились {0}. Если новая версия выпущена позже, с этой лицензией она работает как бесплатная.</value>
   </data>
   <data name="OsRequirements_NewAppVersionNotCovered_2.Text" xml:space="preserve">
-    <value>Версия, которая у вас сейчас, остается в редакции Pro навсегда. Нажмите «Остаться на этой версии», чтобы продолжить работу в ней. Чтобы новая версия тоже работала в редакции Pro, купите еще год обновлений и введите новый ключ в настройках программы: в этой версии или в новой.</value>
+    <value>Версия, которая у вас сейчас, остается в редакции Pro навсегда. Нажмите «Остаться на этой версии», чтобы продолжить работу в ней. Чтобы новая версия тоже работала в редакции Pro, купите еще год обновлений: ключ останется прежним, а новый срок программа получит сама.</value>
   </data>
   <data name="OsRequirements_NewAppVersionKept" xml:space="preserve">
     <value>Доступна SophiApp for Windows {0}. Ваша лицензия на нее не действует, поэтому вы остаетесь на этой версии. Еще год обновлений можно купить в настройках программы.</value>
@@ -2401,13 +2464,13 @@
     <value>ключ</value>
   </data>
   <data name="CommandLine_LicenseKey" xml:space="preserve">
-    <value>Активирует лицензию на этом ПК ключом из письма о покупке. Один ключ работает на стольких ПК, на сколько куплена лицензия, и каждый ПК занимает одно место.</value>
+    <value>Активирует лицензию на этом ПК. Ключ указан в письме о покупке и работает на стольких ПК, на сколько куплена лицензия.</value>
   </data>
   <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
-    <value>Ключ используется после того, как пройдены проверки при запуске: ПК, на котором программа не запускается, места не занимает. Пресеты той же командной строки применяются после этого.</value>
+    <value>Ключ отправляется только после проверок при запуске, поэтому ПК, на котором программа не работает, лицензию не займет. Если указаны и пресеты, они применяются после активации.</value>
   </data>
   <data name="CommandLine_LicenseKeyClose" xml:space="preserve">
-    <value>С {0} и без пресетов программа закрывается, как только ключ обработан. Код завершения 0 — лицензия активирована, {1} — нет; причина записана в журнале.</value>
+    <value>Если указать {0} без пресетов, программа закроется сразу после проверки ключа. Код завершения: 0 — лицензия активирована, {1} — не активирована, причина указана в журнале.</value>
   </data>
   <data name="License_Upgrade_EnterKey" xml:space="preserve">
     <value>Ввести ключ</value>

@@ -207,6 +207,7 @@ The app applies presets and answers its own startup questions from the command l
 | `-SecureBootSkip` | Secure Boot is turned off: the app goes on |
 | `-UEFICertificatesSkip` | The Secure Boot certificates are to be updated: the app goes on |
 | `-LegacyBootSkip` | Windows starts in Legacy BIOS mode instead of UEFI mode: the app goes on |
+| `-WriteFilterSkip` | The Unified Write Filter (UWF) drops all changes at the restart: the app goes on |
 | `-InternetSkip` | The sites the app reads its data from cannot be reached: the app goes on without that data |
 
 Exit codes with `-Close`: `0` everything was applied, `1` a preset could not be read or a setting could not be applied, `2` a preset needs the Pro edition, `3` the license was not activated.

@@ -142,7 +142,7 @@
     <value>A restore point is created first, unless you have turned off the question about it in the app settings.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
-    <value>If the app is already open, the presets are applied in it. Exit code: 1 if the open app did not take them.</value>
+    <value>If the app is already open, the presets are applied in it. If it has choices that are not applied yet, the presets are only chosen and wait until you select Apply. Exit code: 1 if the open app did not take them.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
     <value>Creates a restore point before applying the presets.</value>
@@ -266,6 +266,12 @@
   </data>
   <data name="Button_OpenWindowsUpdate.Content" xml:space="preserve">
     <value>Open Windows Update</value>
+  </data>
+  <data name="Button_RepairWindowsUpdate.Content" xml:space="preserve">
+    <value>Repair Windows Update</value>
+  </data>
+  <data name="Button_BackToChecks.Content" xml:space="preserve">
+    <value>Back</value>
   </data>
   <data name="Button_OpenNetworkSettings.Content" xml:space="preserve">
     <value>Open network settings</value>
@@ -431,6 +437,105 @@
   </data>
   <data name="OsRequirements_RunWinUpdate.Text" xml:space="preserve">
     <value>Windows Update has been opened: install the updates, restart your PC, and start SophiApp for Windows again.</value>
+  </data>
+  <data name="UpdateRepairPage_Title.Text" xml:space="preserve">
+    <value>Windows Update repair</value>
+  </data>
+  <data name="UpdateRepairPage_Intro.Text" xml:space="preserve">
+    <value>If Windows does not find updates or cannot install them, select Repair. The app looks at what usually stands in the way and repairs what it finds:</value>
+  </data>
+  <data name="UpdateRepairPage_Consequences.Message" xml:space="preserve">
+    <value>The update history in Windows Settings is cleared, and the updates that are already downloaded are downloaded again. A pause of updates is lifted. Policies set by your organization come back by themselves. Restoring a damaged component store can take a long time.</value>
+  </data>
+  <data name="UpdateRepair_Step_Policies" xml:space="preserve">
+    <value>Policies that keep updates away</value>
+  </data>
+  <data name="UpdateRepair_Step_Pause" xml:space="preserve">
+    <value>Pause of updates</value>
+  </data>
+  <data name="UpdateRepair_Step_Services" xml:space="preserve">
+    <value>Update services</value>
+  </data>
+  <data name="UpdateRepair_Step_Tasks" xml:space="preserve">
+    <value>Update tasks of Task Scheduler</value>
+  </data>
+  <data name="UpdateRepair_Step_Programs" xml:space="preserve">
+    <value>Update programs kept from starting</value>
+  </data>
+  <data name="UpdateRepair_Step_Hosts" xml:space="preserve">
+    <value>Update servers in the hosts file</value>
+  </data>
+  <data name="UpdateRepair_Step_Cache" xml:space="preserve">
+    <value>Update cache</value>
+  </data>
+  <data name="UpdateRepair_Step_Components" xml:space="preserve">
+    <value>Windows component store</value>
+  </data>
+  <data name="UpdateRepair_Step_Scan" xml:space="preserve">
+    <value>Search for updates</value>
+  </data>
+  <data name="UpdateRepair_PolicyRemoved" xml:space="preserve">
+    <value>The policy {0} is removed</value>
+  </data>
+  <data name="UpdateRepair_PauseLifted" xml:space="preserve">
+    <value>The pause of updates is lifted</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabled" xml:space="preserve">
+    <value>The service {0} is enabled</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabledAfterRestart" xml:space="preserve">
+    <value>The service {0} is enabled: it works after a restart</value>
+  </data>
+  <data name="UpdateRepair_ServiceNotEnabled" xml:space="preserve">
+    <value>The service {0} is disabled, and Windows does not let enable it.</value>
+  </data>
+  <data name="UpdateRepair_ServiceMissing" xml:space="preserve">
+    <value>Windows does not have the service {0}. Only installing Windows over itself from its image brings it back.</value>
+  </data>
+  <data name="UpdateRepair_TaskEnabled" xml:space="preserve">
+    <value>The task {0} is enabled</value>
+  </data>
+  <data name="UpdateRepair_TaskNotEnabled" xml:space="preserve">
+    <value>The task {0} is disabled, and Windows does not let enable it.</value>
+  </data>
+  <data name="UpdateRepair_ProgramUnblocked" xml:space="preserve">
+    <value>{0} is allowed to start again</value>
+  </data>
+  <data name="UpdateRepair_HostsCleaned" xml:space="preserve">
+    <value>Lines turned into comments: {0}</value>
+  </data>
+  <data name="UpdateRepair_HostsNotCleaned" xml:space="preserve">
+    <value>The hosts file sends update servers to a wrong address, and it could not be changed. An antivirus may guard it.</value>
+  </data>
+  <data name="UpdateRepair_CacheCleared" xml:space="preserve">
+    <value>The update cache is cleared</value>
+  </data>
+  <data name="UpdateRepair_CacheNotCleared" xml:space="preserve">
+    <value>The update cache could not be cleared: its files are in use. Restart your PC and repair again.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsRestored" xml:space="preserve">
+    <value>The component store is restored</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRestored" xml:space="preserve">
+    <value>The component store is damaged, and DISM could not restore it (code {0}). Installing Windows over itself from its image repairs it.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRepairable" xml:space="preserve">
+    <value>The component store is damaged and cannot be restored. Installing Windows over itself from its image repairs it.</value>
+  </data>
+  <data name="UpdateRepair_MeteredConnection" xml:space="preserve">
+    <value>The network is set as a metered connection: Windows may not download updates over it. Turn that off in the network settings.</value>
+  </data>
+  <data name="UpdateRepair_LittleFreeSpace" xml:space="preserve">
+    <value>Drive {0} has {1} GB free: updates may not have enough space.</value>
+  </data>
+  <data name="UpdateRepair_StepFailed" xml:space="preserve">
+    <value>The step was not finished: {0}</value>
+  </data>
+  <data name="UpdateRepair_Summary_Done" xml:space="preserve">
+    <value>The repair is over, and the search for updates is started. Open Windows Update and install the updates. If none are found, restart your PC and check again.</value>
+  </data>
+  <data name="UpdateRepair_Summary_Partial" xml:space="preserve">
+    <value>Not everything could be repaired: see the notes above. Open Windows Update and check for updates. If they still do not install, install Windows over itself from its image: your files and apps are kept.</value>
   </data>
   <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
     <value>Getting data from the Internet…</value>
@@ -1944,6 +2049,9 @@
   <data name="Dialog_Restore_Text" xml:space="preserve">
     <value>Windows will restart at once and return the system files, the registry, the installed programs and the drivers to the state they had when the restore point was created. Your personal files are not changed. Save your work in other programs first.</value>
   </data>
+  <data name="Dialog_Restore_Apps" xml:space="preserve">
+    <value>After the restore, Microsoft Store apps such as Terminal or Paint may fail to open at the first try. Open them once more: that is how Windows itself behaves.</value>
+  </data>
   <data name="Dialog_Restore_Restart" xml:space="preserve">
     <value>Restore and restart</value>
   </data>
@@ -1982,6 +2090,36 @@
   </data>
   <data name="SettingsPage_HideChanges.Content" xml:space="preserve">
     <value>Do not show the list of changes after an update</value>
+  </data>
+  <data name="SettingsPage_Insider.Header" xml:space="preserve">
+    <value>Windows Insider Program</value>
+  </data>
+  <data name="SettingsPage_Insider.Description" xml:space="preserve">
+    <value>Repair joining the program if its page in Windows Settings is missing or does not let you join.</value>
+  </data>
+  <data name="Button_OpenWindowsInsider.Content" xml:space="preserve">
+    <value>Open the page of the program</value>
+  </data>
+  <data name="Button_RepairInsider.Content" xml:space="preserve">
+    <value>Repair</value>
+  </data>
+  <data name="Dialog_Insider_Title" xml:space="preserve">
+    <value>Repair joining the Windows Insider Program?</value>
+  </data>
+  <data name="Dialog_Insider_Text" xml:space="preserve">
+    <value>The app removes the policies that turn preview builds off or pin the feature update version, sets diagnostic data to optional, turns on the Connected User Experiences and Telemetry service (DiagTrack), and resets the Windows Insider settings of this device.</value>
+  </data>
+  <data name="Dialog_Insider_Leaves" xml:space="preserve">
+    <value>A device that is in the program leaves it: join again in Windows Settings. The settings you have selected in the app but not applied are dropped.</value>
+  </data>
+  <data name="SettingsPage_InsiderRepaired.Message" xml:space="preserve">
+    <value>Joining the Windows Insider Program is repaired. Open the page of the program and join. If the page has not changed, restart the PC.</value>
+  </data>
+  <data name="SettingsPage_InsiderNotRepaired.Message" xml:space="preserve">
+    <value>Joining the Windows Insider Program could not be repaired completely. See the log file for details.</value>
+  </data>
+  <data name="Panel_Status_RepairingInsider" xml:space="preserve">
+    <value>Repairing joining the Windows Insider Program</value>
   </data>
   <data name="SettingsPage_Reset.Header" xml:space="preserve">
     <value>Windows default settings</value>
@@ -2038,7 +2176,7 @@
     <value>Settings that differ from a clean Windows: {0}. They will get their default values.</value>
   </data>
   <data name="Dialog_Reset_Kept" xml:space="preserve">
-    <value>Uninstalled UWP apps, installed components, and default apps stay as they are. The user folders get their default locations, the files in them are not moved.</value>
+    <value>Uninstalled UWP apps, installed components, and default apps stay as they are. OneDrive is installed if it is not on this PC. The user folders get their default locations, the files in them are not moved.</value>
   </data>
   <data name="Dialog_Reset_Nothing" xml:space="preserve">
     <value>All settings already have the values of a clean Windows.</value>

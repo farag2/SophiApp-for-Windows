@@ -142,7 +142,7 @@
     <value>Сначала создается точка восстановления, если вы не отключили вопрос о ней в параметрах программы.</value>
   </data>
   <data name="CommandLine_SecondCopy" xml:space="preserve">
-    <value>Если программа уже открыта, пресеты применяются в ней. Код выхода: 1, если открытая программа их не приняла.</value>
+    <value>Если программа уже открыта, пресеты применяются в ней. Если в ней есть выбранные, но не примененные параметры, пресеты только выбираются и ждут нажатия «Применить». Код завершения: 1, если открытая программа их не приняла.</value>
   </data>
   <data name="CommandLine_RestorePointKey" xml:space="preserve">
     <value>Создает точку восстановления перед применением пресетов.</value>
@@ -266,6 +266,12 @@
   </data>
   <data name="Button_OpenWindowsUpdate.Content" xml:space="preserve">
     <value>Открыть Центр обновления Windows</value>
+  </data>
+  <data name="Button_RepairWindowsUpdate.Content" xml:space="preserve">
+    <value>Починить обновления Windows</value>
+  </data>
+  <data name="Button_BackToChecks.Content" xml:space="preserve">
+    <value>Назад</value>
   </data>
   <data name="Button_OpenNetworkSettings.Content" xml:space="preserve">
     <value>Открыть параметры сети</value>
@@ -431,6 +437,105 @@
   </data>
   <data name="OsRequirements_RunWinUpdate.Text" xml:space="preserve">
     <value>Центр обновления Windows открыт: установите обновления, перезагрузите компьютер и запустите SophiApp for Windows заново.</value>
+  </data>
+  <data name="UpdateRepairPage_Title.Text" xml:space="preserve">
+    <value>Починка обновлений Windows</value>
+  </data>
+  <data name="UpdateRepairPage_Intro.Text" xml:space="preserve">
+    <value>Если Windows не находит обновления или не может их установить, нажмите «Починить». Программа проверит то, что обычно этому мешает, и исправит найденное:</value>
+  </data>
+  <data name="UpdateRepairPage_Consequences.Message" xml:space="preserve">
+    <value>Журнал обновлений в параметрах Windows очистится, а уже скачанные обновления скачаются заново. Приостановка обновлений будет снята. Политики, заданные вашей организацией, вернутся сами. Восстановление поврежденного хранилища компонентов может занять много времени.</value>
+  </data>
+  <data name="UpdateRepair_Step_Policies" xml:space="preserve">
+    <value>Политики, которые мешают обновлениям</value>
+  </data>
+  <data name="UpdateRepair_Step_Pause" xml:space="preserve">
+    <value>Приостановка обновлений</value>
+  </data>
+  <data name="UpdateRepair_Step_Services" xml:space="preserve">
+    <value>Службы обновления</value>
+  </data>
+  <data name="UpdateRepair_Step_Tasks" xml:space="preserve">
+    <value>Задания обновления в планировщике заданий</value>
+  </data>
+  <data name="UpdateRepair_Step_Programs" xml:space="preserve">
+    <value>Запрет запуска программ обновления</value>
+  </data>
+  <data name="UpdateRepair_Step_Hosts" xml:space="preserve">
+    <value>Серверы обновлений в файле hosts</value>
+  </data>
+  <data name="UpdateRepair_Step_Cache" xml:space="preserve">
+    <value>Кэш обновлений</value>
+  </data>
+  <data name="UpdateRepair_Step_Components" xml:space="preserve">
+    <value>Хранилище компонентов Windows</value>
+  </data>
+  <data name="UpdateRepair_Step_Scan" xml:space="preserve">
+    <value>Поиск обновлений</value>
+  </data>
+  <data name="UpdateRepair_PolicyRemoved" xml:space="preserve">
+    <value>Удалена политика {0}</value>
+  </data>
+  <data name="UpdateRepair_PauseLifted" xml:space="preserve">
+    <value>Приостановка обновлений снята</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabled" xml:space="preserve">
+    <value>Включена служба {0}</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabledAfterRestart" xml:space="preserve">
+    <value>Включена служба {0}: она заработает после перезагрузки</value>
+  </data>
+  <data name="UpdateRepair_ServiceNotEnabled" xml:space="preserve">
+    <value>Служба {0} отключена, и Windows не дает ее включить.</value>
+  </data>
+  <data name="UpdateRepair_ServiceMissing" xml:space="preserve">
+    <value>В Windows нет службы {0}. Вернуть ее может только установка Windows поверх с образа.</value>
+  </data>
+  <data name="UpdateRepair_TaskEnabled" xml:space="preserve">
+    <value>Включено задание {0}</value>
+  </data>
+  <data name="UpdateRepair_TaskNotEnabled" xml:space="preserve">
+    <value>Задание {0} отключено, и Windows не дает его включить.</value>
+  </data>
+  <data name="UpdateRepair_ProgramUnblocked" xml:space="preserve">
+    <value>Снят запрет запуска {0}</value>
+  </data>
+  <data name="UpdateRepair_HostsCleaned" xml:space="preserve">
+    <value>Закомментировано строк: {0}</value>
+  </data>
+  <data name="UpdateRepair_HostsNotCleaned" xml:space="preserve">
+    <value>Файл hosts направляет серверы обновлений по неверному адресу, а изменить его не удалось. Возможно, его охраняет антивирус.</value>
+  </data>
+  <data name="UpdateRepair_CacheCleared" xml:space="preserve">
+    <value>Кэш обновлений очищен</value>
+  </data>
+  <data name="UpdateRepair_CacheNotCleared" xml:space="preserve">
+    <value>Кэш обновлений очистить не удалось: его файлы заняты. Перезагрузите компьютер и повторите починку.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsRestored" xml:space="preserve">
+    <value>Хранилище компонентов восстановлено</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRestored" xml:space="preserve">
+    <value>Хранилище компонентов повреждено, и DISM не смог его восстановить (код {0}). Его исправит установка Windows поверх с образа.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRepairable" xml:space="preserve">
+    <value>Хранилище компонентов повреждено и не восстанавливается. Его исправит установка Windows поверх с образа.</value>
+  </data>
+  <data name="UpdateRepair_MeteredConnection" xml:space="preserve">
+    <value>Сеть помечена как лимитное подключение: по нему Windows может не скачивать обновления. Снимите эту отметку в параметрах сети.</value>
+  </data>
+  <data name="UpdateRepair_LittleFreeSpace" xml:space="preserve">
+    <value>На диске {0} свободно {1} ГБ: обновлениям может не хватить места.</value>
+  </data>
+  <data name="UpdateRepair_StepFailed" xml:space="preserve">
+    <value>Шаг не выполнен: {0}</value>
+  </data>
+  <data name="UpdateRepair_Summary_Done" xml:space="preserve">
+    <value>Починка закончена, поиск обновлений запущен. Откройте Центр обновления Windows и установите обновления. Если они не находятся, перезагрузите компьютер и проверьте еще раз.</value>
+  </data>
+  <data name="UpdateRepair_Summary_Partial" xml:space="preserve">
+    <value>Исправить удалось не все: смотрите пометки выше. Откройте Центр обновления Windows и проверьте наличие обновлений. Если они все равно не устанавливаются, установите Windows поверх с образа: файлы и программы сохранятся.</value>
   </data>
   <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
     <value>Получение данных из интернета…</value>
@@ -1944,6 +2049,9 @@
   <data name="Dialog_Restore_Text" xml:space="preserve">
     <value>Windows сразу перезагрузится и вернет системные файлы, реестр, установленные программы и драйверы в состояние на момент создания точки. Личные файлы не изменяются. Сначала сохраните работу в других программах.</value>
   </data>
+  <data name="Dialog_Restore_Apps" xml:space="preserve">
+    <value>После восстановления приложения из Microsoft Store, например Терминал или Paint, могут не открыться с первого раза. Запустите их еще раз: так ведет себя сама Windows.</value>
+  </data>
   <data name="Dialog_Restore_Restart" xml:space="preserve">
     <value>Восстановить и перезагрузить</value>
   </data>
@@ -1982,6 +2090,36 @@
   </data>
   <data name="SettingsPage_HideChanges.Content" xml:space="preserve">
     <value>Не показывать список изменений после обновления</value>
+  </data>
+  <data name="SettingsPage_Insider.Header" xml:space="preserve">
+    <value>Программа предварительной оценки Windows</value>
+  </data>
+  <data name="SettingsPage_Insider.Description" xml:space="preserve">
+    <value>Починить вход в программу, если ее страницы нет в параметрах Windows или она не дает присоединиться.</value>
+  </data>
+  <data name="Button_OpenWindowsInsider.Content" xml:space="preserve">
+    <value>Открыть страницу программы</value>
+  </data>
+  <data name="Button_RepairInsider.Content" xml:space="preserve">
+    <value>Починить</value>
+  </data>
+  <data name="Dialog_Insider_Title" xml:space="preserve">
+    <value>Починить вход в Программу предварительной оценки Windows?</value>
+  </data>
+  <data name="Dialog_Insider_Text" xml:space="preserve">
+    <value>Программа удалит политики, которые отключают предварительные сборки или закрепляют версию обновления компонентов, включит необязательные диагностические данные и службу «Функциональные возможности для подключенных пользователей и телеметрия» (DiagTrack) и сбросит параметры программы предварительной оценки на этом устройстве.</value>
+  </data>
+  <data name="Dialog_Insider_Leaves" xml:space="preserve">
+    <value>Устройство, которое участвует в программе, выйдет из нее: присоединитесь заново в параметрах Windows. Параметры, выбранные в программе, но не примененные, будут сброшены.</value>
+  </data>
+  <data name="SettingsPage_InsiderRepaired.Message" xml:space="preserve">
+    <value>Вход в Программу предварительной оценки Windows починен. Откройте страницу программы и присоединитесь. Если страница не изменилась, перезагрузите компьютер.</value>
+  </data>
+  <data name="SettingsPage_InsiderNotRepaired.Message" xml:space="preserve">
+    <value>Не удалось полностью починить вход в Программу предварительной оценки Windows. Подробности смотрите в файле журнала.</value>
+  </data>
+  <data name="Panel_Status_RepairingInsider" xml:space="preserve">
+    <value>Починка входа в Программу предварительной оценки Windows</value>
   </data>
   <data name="SettingsPage_Reset.Header" xml:space="preserve">
     <value>Параметры Windows по умолчанию</value>
@@ -2038,7 +2176,7 @@
     <value>Параметров, отличающихся от чистой Windows: {0}. Им будут возвращены значения по умолчанию.</value>
   </data>
   <data name="Dialog_Reset_Kept" xml:space="preserve">
-    <value>Удаленные UWP-приложения, установленные компоненты и приложения по умолчанию останутся как есть. Пользовательские папки получат расположение по умолчанию, файлы в них не переносятся.</value>
+    <value>Удаленные UWP-приложения, установленные компоненты и приложения по умолчанию останутся как есть. OneDrive будет установлен, если его нет на этом ПК. Пользовательские папки получат расположение по умолчанию, файлы в них не переносятся.</value>
   </data>
   <data name="Dialog_Reset_Nothing" xml:space="preserve">
     <value>У всех параметров уже значения чистой Windows.</value>

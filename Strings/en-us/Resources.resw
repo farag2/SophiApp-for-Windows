@@ -417,6 +417,106 @@
   <data name="OsRequirements_RunWinUpdate.Text" xml:space="preserve">
     <value>Windows Update has been opened: install the updates, restart your PC, and start SophiApp for Windows again.</value>
   </data>
+  <data name="UpdateRepairPage_Title.Text" xml:space="preserve">
+    <value>Windows Update repair</value>
+  </data>
+  <data name="UpdateRepairPage_Intro.Text" xml:space="preserve">
+    <value>If Windows does not find updates or cannot install them, select Repair (an Internet connection is required). The app looks at what usually stands in the way and repairs what it finds:</value>
+  </data>
+  <data name="UpdateRepairPage_Consequences.Message" xml:space="preserve">
+    <value>The update history in Windows Settings is cleared, and the updates that are already downloaded are downloaded again. A pause of updates is lifted. Policies set by your organization come back by themselves. Restoring a damaged component store can take a long time.</value>
+  </data>
+  <data name="UpdateRepair_Step_Policies" xml:space="preserve">
+    <value>Policies that keep updates away</value>
+  </data>
+  <data name="UpdateRepair_Step_Pause" xml:space="preserve">
+    <value>Pause of updates</value>
+  </data>
+  <data name="UpdateRepair_Step_Services" xml:space="preserve">
+    <value>Update services</value>
+  </data>
+  <data name="UpdateRepair_Step_Tasks" xml:space="preserve">
+    <value>Update tasks of Task Scheduler</value>
+  </data>
+  <data name="UpdateRepair_Step_Programs" xml:space="preserve">
+    <value>Update programs kept from starting</value>
+  </data>
+  <data name="UpdateRepair_Step_Hosts" xml:space="preserve">
+    <value>Update servers in the hosts file</value>
+  </data>
+  <data name="UpdateRepair_Step_Cache" xml:space="preserve">
+    <value>Update cache</value>
+  </data>
+  <data name="UpdateRepair_Step_Components" xml:space="preserve">
+    <value>Windows component store</value>
+  </data>
+  <data name="UpdateRepair_Step_Scan" xml:space="preserve">
+    <value>Search for updates</value>
+  </data>
+  <data name="UpdateRepair_PolicyRemoved" xml:space="preserve">
+    <value>The policy {0} is removed</value>
+  </data>
+  <data name="UpdateRepair_PauseLifted" xml:space="preserve">
+    <value>The pause of updates is lifted</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabled" xml:space="preserve">
+    <value>The service {0} is enabled</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabledAfterRestart" xml:space="preserve">
+    <value>The service {0} is enabled: it works after a restart</value>
+  </data>
+  <data name="UpdateRepair_ServiceNotEnabled" xml:space="preserve">
+    <value>The service {0} is disabled, and Windows does not let enable it.</value>
+  </data>
+  <data name="UpdateRepair_ServiceMissing" xml:space="preserve">
+    <value>Windows does not have the service {0}. Only installing Windows over itself from its image brings it back.</value>
+  </data>
+  <data name="UpdateRepair_TaskEnabled" xml:space="preserve">
+    <value>The task {0} is enabled</value>
+  </data>
+  <data name="UpdateRepair_TaskNotEnabled" xml:space="preserve">
+    <value>The task {0} is disabled, and Windows does not let enable it.</value>
+  </data>
+  <data name="UpdateRepair_ProgramUnblocked" xml:space="preserve">
+    <value>{0} is allowed to start again</value>
+  </data>
+  <data name="UpdateRepair_HostsCleaned" xml:space="preserve">
+    <value>Lines turned into comments: {0}</value>
+  </data>
+  <data name="UpdateRepair_HostsNotCleaned" xml:space="preserve">
+    <value>The hosts file sends update servers to a wrong address, and it could not be changed. An antivirus may guard it.</value>
+  </data>
+  <data name="UpdateRepair_CacheCleared" xml:space="preserve">
+    <value>The update cache is cleared</value>
+  </data>
+  <data name="UpdateRepair_CacheNotCleared" xml:space="preserve">
+    <value>The update cache could not be cleared: its files are in use. Restart your PC and repair again.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsRestored" xml:space="preserve">
+    <value>The component store is restored</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRestored" xml:space="preserve">
+    <value>The component store is damaged, and DISM could not restore it (code {0}). Installing Windows over itself from its image repairs it.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRepairable" xml:space="preserve">
+    <value>The component store is damaged and cannot be restored. Installing Windows over itself from its image repairs it.</value>
+  </data>
+  <data name="UpdateRepair_MeteredConnection" xml:space="preserve">
+    <value>The network is set as a metered connection: Windows may not download updates over it. Turn that off in the network settings.</value>
+  </data>
+  <data name="UpdateRepair_LittleFreeSpace" xml:space="preserve">
+    <value>Drive {0} has {1} GB free: updates may not have enough space.</value>
+  </data>
+  <data name="UpdateRepair_StepFailed" xml:space="preserve">
+    <value>This step could not be completed (code {0}). The reason is in the log.</value>
+  </data>
+  <data name="UpdateRepair_Summary_Done" xml:space="preserve">
+    <value>The repair is over, and the search for updates is started. Open Windows Update and install the updates. If none are found, restart your PC and check again.</value>
+  </data>
+  <data name="UpdateRepair_Summary_Partial" xml:space="preserve">
+    <value>Not everything could be repaired: see the notes above. Open Windows Update and check for updates. If they still do not install, install Windows over itself from its image: your files and apps are kept.</value>
+  </data>
+
   <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
     <value>Getting data from the Internet…</value>
   </data>
@@ -1936,7 +2036,7 @@
     <value>You have the latest version of SophiApp for Windows.</value>
   </data>
   <data name="Settings_Updates_Failed" xml:space="preserve">
-    <value>Could not check for a new version: GitHub did not answer. Check your internet connection and try again.</value>
+    <value>Could not check for a new version: GitHub did not answer. Check your Internet connection and try again.</value>
   </data>
   <data name="Button_CheckForUpdates.Content" xml:space="preserve">
     <value>Check</value>
@@ -2236,7 +2336,7 @@
     <value>Use the license on another PC</value>
   </data>
   <data name="SettingsPage_ReleaseLicense.Description" xml:space="preserve">
-    <value>The license leaves this PC, and its key can be activated on another one.</value>
+    <value>The license leaves this PC, and its key can be activated on another one. An Internet connection is required.</value>
   </data>
   <data name="License_Edition_Free" xml:space="preserve">
     <value>Free edition</value>
@@ -2266,7 +2366,7 @@
     <value>Done.</value>
   </data>
   <data name="License_Outcome_WrongKey" xml:space="preserve">
-    <value>There is no such key. Check that it is entered as in the letter you got after the purchase.</value>
+    <value>There is no such key. Check that it is entered without mistakes. If you got a new key, the old one no longer works.</value>
   </data>
   <data name="License_Outcome_DeviceLimit" xml:space="preserve">
     <value>The key is already in use on as many PCs as the license is bought for. Remove the license from one of them in the app settings, or contact the support.</value>
@@ -2290,7 +2390,7 @@
     <value>A license cannot be activated in this build of the app yet.</value>
   </data>
   <data name="License_Notice_Activated" xml:space="preserve">
-    <value>The Pro edition is activated. Thank you for the purchase! The license is the License.json file beside the app: put new versions of the app into the same folder.</value>
+    <value>The Pro edition is activated. Thank you for the purchase! The license is the License.json file beside the app: put new versions of the app into the same folder. Pro works without the Internet too, but a month after the payment, and then at least once every 90 days, start the app with an Internet connection so that it can check the license.</value>
   </data>
   <data name="License_Notice_Released" xml:space="preserve">
     <value>The license is removed from this PC. Its key can be activated on another one.</value>
@@ -2329,7 +2429,7 @@
     <value>License key</value>
   </data>
   <data name="License_Key_Text.Text" xml:space="preserve">
-    <value>Enter the key from the letter you got after the purchase.</value>
+    <value>Enter the key from the letter you got after the purchase. An Internet connection is required.</value>
   </data>
   <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
     <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
@@ -2346,6 +2446,76 @@
   <data name="License_Key_Activate" xml:space="preserve">
     <value>Activate</value>
   </data>
+  <data name="SettingsPage_NewLicenseKey.Header" xml:space="preserve">
+    <value>The license key is lost</value>
+  </data>
+  <data name="SettingsPage_NewLicenseKey.Description" xml:space="preserve">
+    <value>The license server gives this PC a new key, and the old one stops working. You need the key to move the license to another PC. An Internet connection is required.</value>
+  </data>
+  <data name="Button_NewLicenseKey.Content" xml:space="preserve">
+    <value>Get a new key</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Title" xml:space="preserve">
+    <value>Get a new license key?</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Text" xml:space="preserve">
+    <value>The old key stops working. This PC stays activated. The app shows the new key once.</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Done_Title" xml:space="preserve">
+    <value>New license key</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Done_Text" xml:space="preserve">
+    <value>Keep the key: the app shows it once, and the license server stores only its hash. The old key no longer works.</value>
+  </data>
+  <data name="Button_CopyKey" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Button_KeyCopied" xml:space="preserve">
+    <value>Copied</value>
+  </data>
+  <data name="License_Outcome_DeviceNotProved" xml:space="preserve">
+    <value>The license server could not make sure that this is the PC the license is activated on. Ask for a new key by e-mail in the license key window, or write to the support.</value>
+  </data>
+  <data name="License_Outcome_KeyForSeveralDevices" xml:space="preserve">
+    <value>This license is bought for several PCs, so a new key goes only to the e-mail address of the buyer: select "Enter a license key", then "The key is lost".</value>
+  </data>
+  <data name="License_Outcome_KeyTooOften" xml:space="preserve">
+    <value>A new key of this license was given within the last day. Try again later.</value>
+  </data>
+  <data name="License_Key_Places.Text" xml:space="preserve">
+    <value>The license has no free place. If the PC it is activated on is no longer at hand, give its place to this PC. The app on that PC becomes the free edition at its next start.</value>
+  </data>
+  <data name="License_Key_Place" xml:space="preserve">
+    <value>PC {0}: activated on {1}, app version {2}</value>
+  </data>
+  <data name="License_Key_Replace" xml:space="preserve">
+    <value>Give the place to this PC</value>
+  </data>
+  <data name="License_Key_Lost.Content" xml:space="preserve">
+    <value>The key is lost: send a new one by e-mail</value>
+  </data>
+  <data name="License_Key_LostText.Text" xml:space="preserve">
+    <value>Enter the address you gave when you bought the license. Only the address goes to the license server. A new key comes to this address, and the old one stops working. The PCs that are already activated keep working.</value>
+  </data>
+  <data name="License_Key_Email.PlaceholderText" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+  <data name="License_Key_Email.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>E-mail address</value>
+  </data>
+  <data name="License_Key_SendKey.Content" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="License_Key_LostSent" xml:space="preserve">
+    <value>If a license was bought with this address, an e-mail with a new key is on its way. Check the spam folder too. An address is sent a key at most once a day.</value>
+  </data>
+  <data name="License_Outcome_DeviceChanges" xml:space="preserve">
+    <value>Within the last year this license has been on as many PCs as the agreement allows, so the app cannot move it to a new PC. Write to the support.</value>
+  </data>
+  <data name="License_Details_CheckDue" xml:space="preserve">
+    <value>It is time to check the license with the license server, and the server could not be reached. Until it is, the app works as the free edition. Connect to the Internet and restart the app: the license comes back by itself.</value>
+  </data>
+
   <data name="Dialog_ReleaseLicense_Title" xml:space="preserve">
     <value>Remove the license from this PC?</value>
   </data>
@@ -2398,7 +2568,8 @@
     <value>key</value>
   </data>
   <data name="CommandLine_LicenseKey" xml:space="preserve">
-    <value>Activates a license on this PC with the key from the e-mail of the purchase. One key works on as many PCs as the license is bought for, and each PC takes one place.</value>
+    <value>Activates a license on this PC with the key from the e-mail of the purchase. One key works on as many PCs as the license is bought for, and each PC takes one place. An Internet connection is required.</value>
+
   </data>
   <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
     <value>The key is used after the startup checks are passed: a PC the app cannot start on takes no place. The presets of the same command line are applied after that.</value>

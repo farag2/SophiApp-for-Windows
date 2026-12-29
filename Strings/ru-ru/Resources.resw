@@ -417,6 +417,106 @@
   <data name="OsRequirements_RunWinUpdate.Text" xml:space="preserve">
     <value>Центр обновления Windows открыт: установите обновления, перезагрузите компьютер и запустите SophiApp for Windows заново.</value>
   </data>
+  <data name="UpdateRepairPage_Title.Text" xml:space="preserve">
+    <value>Починка обновлений Windows</value>
+  </data>
+  <data name="UpdateRepairPage_Intro.Text" xml:space="preserve">
+    <value>Если Windows не находит обновления или не может их установить, нажмите «Починить» (требуется соединение с интернетом). Программа проверит то, что обычно этому мешает, и исправит найденное:</value>
+  </data>
+  <data name="UpdateRepairPage_Consequences.Message" xml:space="preserve">
+    <value>Журнал обновлений в параметрах Windows очистится, а уже скачанные обновления скачаются заново. Приостановка обновлений будет снята. Политики, заданные вашей организацией, вернутся сами. Восстановление поврежденного хранилища компонентов может занять много времени.</value>
+  </data>
+  <data name="UpdateRepair_Step_Policies" xml:space="preserve">
+    <value>Политики, которые мешают обновлениям</value>
+  </data>
+  <data name="UpdateRepair_Step_Pause" xml:space="preserve">
+    <value>Приостановка обновлений</value>
+  </data>
+  <data name="UpdateRepair_Step_Services" xml:space="preserve">
+    <value>Службы обновления</value>
+  </data>
+  <data name="UpdateRepair_Step_Tasks" xml:space="preserve">
+    <value>Задания обновления в планировщике заданий</value>
+  </data>
+  <data name="UpdateRepair_Step_Programs" xml:space="preserve">
+    <value>Запрет запуска программ обновления</value>
+  </data>
+  <data name="UpdateRepair_Step_Hosts" xml:space="preserve">
+    <value>Серверы обновлений в файле hosts</value>
+  </data>
+  <data name="UpdateRepair_Step_Cache" xml:space="preserve">
+    <value>Кэш обновлений</value>
+  </data>
+  <data name="UpdateRepair_Step_Components" xml:space="preserve">
+    <value>Хранилище компонентов Windows</value>
+  </data>
+  <data name="UpdateRepair_Step_Scan" xml:space="preserve">
+    <value>Поиск обновлений</value>
+  </data>
+  <data name="UpdateRepair_PolicyRemoved" xml:space="preserve">
+    <value>Удалена политика {0}</value>
+  </data>
+  <data name="UpdateRepair_PauseLifted" xml:space="preserve">
+    <value>Приостановка обновлений снята</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabled" xml:space="preserve">
+    <value>Включена служба {0}</value>
+  </data>
+  <data name="UpdateRepair_ServiceEnabledAfterRestart" xml:space="preserve">
+    <value>Включена служба {0}: она заработает после перезагрузки</value>
+  </data>
+  <data name="UpdateRepair_ServiceNotEnabled" xml:space="preserve">
+    <value>Служба {0} отключена, и Windows не дает ее включить.</value>
+  </data>
+  <data name="UpdateRepair_ServiceMissing" xml:space="preserve">
+    <value>В Windows нет службы {0}. Вернуть ее может только установка Windows поверх с образа.</value>
+  </data>
+  <data name="UpdateRepair_TaskEnabled" xml:space="preserve">
+    <value>Включено задание {0}</value>
+  </data>
+  <data name="UpdateRepair_TaskNotEnabled" xml:space="preserve">
+    <value>Задание {0} отключено, и Windows не дает его включить.</value>
+  </data>
+  <data name="UpdateRepair_ProgramUnblocked" xml:space="preserve">
+    <value>Снят запрет запуска {0}</value>
+  </data>
+  <data name="UpdateRepair_HostsCleaned" xml:space="preserve">
+    <value>Закомментировано строк: {0}</value>
+  </data>
+  <data name="UpdateRepair_HostsNotCleaned" xml:space="preserve">
+    <value>Файл hosts направляет серверы обновлений по неверному адресу, а изменить его не удалось. Возможно, его охраняет антивирус.</value>
+  </data>
+  <data name="UpdateRepair_CacheCleared" xml:space="preserve">
+    <value>Кэш обновлений очищен</value>
+  </data>
+  <data name="UpdateRepair_CacheNotCleared" xml:space="preserve">
+    <value>Кэш обновлений очистить не удалось: его файлы заняты. Перезагрузите компьютер и повторите починку.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsRestored" xml:space="preserve">
+    <value>Хранилище компонентов восстановлено</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRestored" xml:space="preserve">
+    <value>Хранилище компонентов повреждено, и DISM не смог его восстановить (код {0}). Его исправит установка Windows поверх с образа.</value>
+  </data>
+  <data name="UpdateRepair_ComponentsNotRepairable" xml:space="preserve">
+    <value>Хранилище компонентов повреждено и не восстанавливается. Его исправит установка Windows поверх с образа.</value>
+  </data>
+  <data name="UpdateRepair_MeteredConnection" xml:space="preserve">
+    <value>Сеть помечена как лимитное подключение: по нему Windows может не скачивать обновления. Снимите эту отметку в параметрах сети.</value>
+  </data>
+  <data name="UpdateRepair_LittleFreeSpace" xml:space="preserve">
+    <value>На диске {0} свободно {1} ГБ: обновлениям может не хватить места.</value>
+  </data>
+  <data name="UpdateRepair_StepFailed" xml:space="preserve">
+    <value>Этот шаг не удалось выполнить (код {0}). Причина записана в журнале.</value>
+  </data>
+  <data name="UpdateRepair_Summary_Done" xml:space="preserve">
+    <value>Починка закончена, поиск обновлений запущен. Откройте Центр обновления Windows и установите обновления. Если они не находятся, перезагрузите компьютер и проверьте еще раз.</value>
+  </data>
+  <data name="UpdateRepair_Summary_Partial" xml:space="preserve">
+    <value>Исправить удалось не все: смотрите пометки выше. Откройте Центр обновления Windows и проверьте наличие обновлений. Если они все равно не устанавливаются, установите Windows поверх с образа: файлы и программы сохранятся.</value>
+  </data>
+
   <data name="OsRequirements_GetExternalServicesData" xml:space="preserve">
     <value>Получение данных из интернета…</value>
   </data>
@@ -2239,7 +2339,7 @@
     <value>Использовать лицензию на другом ПК</value>
   </data>
   <data name="SettingsPage_ReleaseLicense.Description" xml:space="preserve">
-    <value>Лицензия уходит с этого ПК, и ее ключ можно активировать на другом.</value>
+    <value>Лицензия уходит с этого ПК, и ее ключ можно активировать на другом. Требуется соединение с интернетом.</value>
   </data>
   <data name="License_Edition_Free" xml:space="preserve">
     <value>Бесплатная редакция</value>
@@ -2265,11 +2365,18 @@
   <data name="License_Details_Damaged" xml:space="preserve">
     <value>Файл лицензии на этом ПК не читается. Введите ключ заново или восстановите покупку.</value>
   </data>
+  <data name="License_Details_UnknownKey" xml:space="preserve">
+    <value>Файл лицензии подписан ключом, которого в этой версии программы нет. При запуске с доступом в интернет программа сама получает новый файл с сервера лицензий. Если это не помогло, установите последнюю версию программы.</value>
+  </data>
+  <data name="License_Details_DeviceUnknown" xml:space="preserve">
+    <value>Windows не сообщила номера оборудования этого ПК, поэтому файл лицензии не проверен. Перезапустите программу.</value>
+  </data>
+
   <data name="License_Outcome_Done" xml:space="preserve">
     <value>Готово.</value>
   </data>
   <data name="License_Outcome_WrongKey" xml:space="preserve">
-    <value>Такого ключа нет. Проверьте, что он введен так же, как в письме после покупки.</value>
+    <value>Такого ключа нет. Проверьте, что он введен без ошибок. Если вы получали новый ключ, прежний больше не действует.</value>
   </data>
   <data name="License_Outcome_DeviceLimit" xml:space="preserve">
     <value>Ключ уже используется на стольких ПК, на сколько куплена лицензия. Уберите лицензию с одного из них в настройках программы или напишите в поддержку.</value>
@@ -2281,7 +2388,7 @@
     <value>На этом ПК лицензия раньше не активировалась. Введите ключ из письма, полученного после покупки.</value>
   </data>
   <data name="License_Outcome_NoConnection" xml:space="preserve">
-    <value>Сервер лицензий не ответил. Проверьте подключение к Интернету и повторите попытку.</value>
+    <value>Сервер лицензий не ответил. Проверьте подключение к интернету и повторите попытку.</value>
   </data>
   <data name="License_Outcome_ServerError" xml:space="preserve">
     <value>Сервер лицензий дал ответ, который программа не понимает. Повторите попытку позже или обновите программу.</value>
@@ -2293,7 +2400,7 @@
     <value>В этой сборке программы активировать лицензию пока нельзя.</value>
   </data>
   <data name="License_Notice_Activated" xml:space="preserve">
-    <value>Редакция Pro активирована. Спасибо за покупку! Лицензия лежит в файле License.json рядом с программой: новые версии программы кладите в эту же папку.</value>
+    <value>Редакция Pro активирована. Спасибо за покупку! Лицензия лежит в файле License.json рядом с программой: новые версии программы кладите в эту же папку. Pro работает и без интернета, но через месяц после оплаты, а потом хотя бы раз в 90 дней программу нужно запустить с интернетом, чтобы сверить лицензию.</value>
   </data>
   <data name="License_Notice_Released" xml:space="preserve">
     <value>Лицензия убрана с этого ПК. Ее ключ можно активировать на другом.</value>
@@ -2332,7 +2439,7 @@
     <value>Ключ лицензии</value>
   </data>
   <data name="License_Key_Text.Text" xml:space="preserve">
-    <value>Введите ключ из письма, полученного после покупки.</value>
+    <value>Введите ключ из письма, полученного после покупки. Требуется соединение с интернетом.</value>
   </data>
   <data name="License_Key_Box.PlaceholderText" xml:space="preserve">
     <value>XXXXX-XXXXX-XXXXX-XXXXX</value>
@@ -2349,6 +2456,76 @@
   <data name="License_Key_Activate" xml:space="preserve">
     <value>Активировать</value>
   </data>
+  <data name="SettingsPage_NewLicenseKey.Header" xml:space="preserve">
+    <value>Ключ лицензии потерян</value>
+  </data>
+  <data name="SettingsPage_NewLicenseKey.Description" xml:space="preserve">
+    <value>Сервер лицензий выдаст этому ПК новый ключ, а прежний перестанет действовать. Ключ нужен, чтобы перенести лицензию на другой ПК. Требуется соединение с интернетом.</value>
+  </data>
+  <data name="Button_NewLicenseKey.Content" xml:space="preserve">
+    <value>Получить новый ключ</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Title" xml:space="preserve">
+    <value>Получить новый ключ лицензии?</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Text" xml:space="preserve">
+    <value>Прежний ключ перестанет действовать. Этот ПК останется активированным. Новый ключ программа покажет один раз.</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Done_Title" xml:space="preserve">
+    <value>Новый ключ лицензии</value>
+  </data>
+  <data name="Dialog_NewLicenseKey_Done_Text" xml:space="preserve">
+    <value>Сохраните ключ: программа показывает его один раз, а сервер лицензий хранит только его хеш. Прежний ключ больше не действует.</value>
+  </data>
+  <data name="Button_CopyKey" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="Button_KeyCopied" xml:space="preserve">
+    <value>Скопировано</value>
+  </data>
+  <data name="License_Outcome_DeviceNotProved" xml:space="preserve">
+    <value>Сервер лицензий не смог убедиться, что это тот самый ПК, на котором активирована лицензия. Запросите новый ключ на почту в окне ввода ключа или напишите в поддержку.</value>
+  </data>
+  <data name="License_Outcome_KeyForSeveralDevices" xml:space="preserve">
+    <value>Эта лицензия куплена на несколько ПК, поэтому новый ключ отправляется только на почту покупателя: нажмите «Ввести ключ лицензии», затем «Ключ потерян».</value>
+  </data>
+  <data name="License_Outcome_KeyTooOften" xml:space="preserve">
+    <value>Новый ключ этой лицензии уже выдавался за последние сутки. Повторите попытку позже.</value>
+  </data>
+  <data name="License_Key_Places.Text" xml:space="preserve">
+    <value>У лицензии нет свободного места. Если ПК, на котором она активирована, вам больше недоступен, отдайте его место этому ПК. Программа на том ПК станет бесплатной при следующем запуске.</value>
+  </data>
+  <data name="License_Key_Place" xml:space="preserve">
+    <value>ПК {0}: активирован {1}, версия программы {2}</value>
+  </data>
+  <data name="License_Key_Replace" xml:space="preserve">
+    <value>Отдать место этому ПК</value>
+  </data>
+  <data name="License_Key_Lost.Content" xml:space="preserve">
+    <value>Ключ потерян: прислать новый на почту</value>
+  </data>
+  <data name="License_Key_LostText.Text" xml:space="preserve">
+    <value>Введите адрес, который указали при покупке. На сервер лицензий уйдет только он. Новый ключ придет на этот адрес, а прежний перестанет действовать. Активированные ПК продолжат работать.</value>
+  </data>
+  <data name="License_Key_Email.PlaceholderText" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+  <data name="License_Key_Email.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Адрес электронной почты</value>
+  </data>
+  <data name="License_Key_SendKey.Content" xml:space="preserve">
+    <value>Отправить</value>
+  </data>
+  <data name="License_Key_LostSent" xml:space="preserve">
+    <value>Если на этот адрес куплена лицензия, письмо с новым ключом уже отправлено. Проверьте и папку «Спам». На один адрес ключ отправляется не чаще раза в сутки.</value>
+  </data>
+  <data name="License_Outcome_DeviceChanges" xml:space="preserve">
+    <value>За последний год эта лицензия побывала на стольких ПК, сколько допускает соглашение, поэтому перенести ее на новый ПК программа не может. Напишите в поддержку.</value>
+  </data>
+  <data name="License_Details_CheckDue" xml:space="preserve">
+    <value>Лицензию пора сверить с сервером лицензий, а связаться с ним не удалось. Пока связи нет, программа работает как бесплатная. Подключитесь к интернету и перезапустите программу: лицензия вернется сама.</value>
+  </data>
+
   <data name="Dialog_ReleaseLicense_Title" xml:space="preserve">
     <value>Убрать лицензию с этого ПК?</value>
   </data>
@@ -2401,7 +2578,8 @@
     <value>ключ</value>
   </data>
   <data name="CommandLine_LicenseKey" xml:space="preserve">
-    <value>Активирует лицензию на этом ПК ключом из письма о покупке. Один ключ работает на стольких ПК, на сколько куплена лицензия, и каждый ПК занимает одно место.</value>
+    <value>Активирует лицензию на этом ПК ключом из письма о покупке. Один ключ работает на стольких ПК, на сколько куплена лицензия, и каждый ПК занимает одно место. Требуется соединение с интернетом.</value>
+
   </data>
   <data name="CommandLine_LicenseKeyChecks" xml:space="preserve">
     <value>Ключ используется после того, как пройдены проверки при запуске: ПК, на котором программа не запускается, места не занимает. Пресеты той же командной строки применяются после этого.</value>

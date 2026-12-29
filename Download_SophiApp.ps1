@@ -7,7 +7,7 @@
 	If the folder already exists, only the app is replaced
 
 	.EXAMPLE
-	iwr app.sophia.team -useb | iex
+	iwr https://app.sophia.team -useb | iex
 
 	.NOTES
 	Current user

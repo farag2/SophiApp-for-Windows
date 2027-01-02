@@ -796,7 +796,7 @@ The error may have been caused by a utility that tampers with Microsoft Defender
     <value>Presets</value>
   </data>
   <data name="PresetsDialog_Intro.Text" xml:space="preserve">
-    <value>A preset chooses a ready-made list of settings on their pages. Nothing is applied until you select Apply.</value>
+    <value>A preset chooses a ready-&#x2060;made list of settings on their pages. Nothing is applied until you select Apply.</value>
   </data>
   <data name="PresetsDialog_Ready.Text" xml:space="preserve">
     <value>Ready-made presets</value>
@@ -1313,9 +1313,6 @@ The welcome screen is not shown at startup either. Restart Adobe Acrobat for the
   <data name="AppName_Notepad" xml:space="preserve">
     <value>Notepad</value>
   </data>
-  <data name="AppName_WindowsSandbox" xml:space="preserve">
-    <value>Windows Sandbox</value>
-  </data>
   <data name="AppName_WindowsTerminal" xml:space="preserve">
     <value>Windows Terminal</value>
   </data>
@@ -1492,21 +1489,8 @@ The installer will be downloaded from the Microsoft server (an Internet connecti
     <value>Apps built for .NET 11 need this version even if other .NET versions are installed. It is an STS (Standard Term Support) release.
 The installer will be downloaded from the Microsoft server (an Internet connection is required).</value>
   </data>
-  <data name="UIModel_WindowsSandbox_Title" xml:space="preserve">
-    <value>Enable Windows Sandbox</value>
-  </data>
-  <data name="UIModel_WindowsSandbox_Description" xml:space="preserve">
-    <value>Windows Sandbox is a temporary desktop for running apps safely. Whatever is installed in it does not affect the main system and is deleted when the sandbox is closed.
-It needs the Pro, Enterprise, or Education edition and virtualization turned on in the UEFI settings. A restart is required.</value>
-  </data>
-  <data name="UIModel_Exception_WindowsSandbox_UndefinedState" xml:space="preserve">
-    <value>The Windows Sandbox state is undefined.</value>
-  </data>
   <data name="UIModel_Exception_VirtualizationDisabled" xml:space="preserve">
     <value>Enable virtualization in UEFI.</value>
-  </data>
-  <data name="UIModel_Exception_WindowsSandbox_UnsupportedEdition" xml:space="preserve">
-    <value>Windows Home edition doesn't support the "{0}" function.</value>
   </data>
   <data name="UIModel_Recall_Title" xml:space="preserve">
     <value>Windows Recall</value>
@@ -2913,7 +2897,7 @@ With `Never notify`, this protection is off. Not recommended.</value>
     <value>Pro edition</value>
   </data>
   <data name="License_Details_Free" xml:space="preserve">
-    <value>The System, UWP apps, Gaming and Windows maintenance pages, presets, and the command line are part of the Pro edition.</value>
+    <value>The System, UWP apps, Gaming settings and Windows maintenance pages, presets, and the command line are part of the Pro edition.</value>
   </data>
   <data name="License_Details_Pro" xml:space="preserve">
     <value>Updates until {0}. The versions released by that day keep the Pro edition for good.</value>
@@ -3001,7 +2985,7 @@ Pro works without the Internet too, but a month after the payment, and then at l
     <value>Fixing the configuration belongs to the Pro edition. The check and its list work in every edition.</value>
   </data>
   <data name="License_Upgrade_Has" xml:space="preserve">
-    <value>The Pro edition has the System, UWP apps, Gaming and Windows maintenance pages, presets, and applying presets from the command line.</value>
+    <value>The Pro edition has the System, UWP apps, Gaming settings and Windows maintenance pages, presets, and applying presets from the command line.</value>
   </data>
   <data name="License_Upgrade_Terms" xml:space="preserve">
     <value>One purchase, no subscription. One license is for one PC; for several PCs you get one key for all of them. The license comes with a year of updates. The versions released in that year keep the Pro edition for good.</value>
@@ -3079,7 +3063,7 @@ Pro works without the Internet too, but a month after the payment, and then at l
     <value>Give the place to this PC</value>
   </data>
   <data name="License_Key_Lost.Content" xml:space="preserve">
-    <value>The key is lost: send a new one by e-mail</value>
+    <value>The key is lost: send a new one by e-&#x2060;mail</value>
   </data>
   <data name="License_Key_LostText.Text" xml:space="preserve">
     <value>Enter the address you gave when you bought the license. Only the address goes to the license server. A new key comes to this address. The old one works until you activate a PC with the new one. The PCs that are already activated keep working.</value>
@@ -3189,11 +3173,11 @@ GitHub and the GitHub logo are trademarks of GitHub, Inc.
 LinkedIn and the LinkedIn logo are trademarks of LinkedIn Corporation.
 AMD, Radeon, FidelityFX, and the AMD logo are trademarks of Advanced Micro Devices, Inc.
 Intel and the Intel logo are trademarks of Intel Corporation or its subsidiaries.
-NVIDIA, G-SYNC, and the NVIDIA logo are trademarks of NVIDIA Corporation.
+NVIDIA, G-&#x2060;SYNC, and the NVIDIA logo are trademarks of NVIDIA Corporation.
 Qualcomm is a trademark of Qualcomm Incorporated.
 Realtek is a trademark of Realtek Semiconductor Corp.
-Counter-Strike and Steam are trademarks of Valve Corporation.
-Easy Anti-Cheat is a trademark of Epic Games, Inc.
+Counter-&#x2060;Strike and Steam are trademarks of Valve Corporation.
+Easy Anti-&#x2060;Cheat is a trademark of Epic Games, Inc.
 Adobe, Acrobat, and the Acrobat logo are trademarks of Adobe Inc.
 Firefox, Thunderbird, and their logos are trademarks of the Mozilla Foundation.
 Brave and the Brave logo are trademarks of Brave Software, Inc.
@@ -3203,7 +3187,7 @@ OpenDNS and the OpenDNS logo are trademarks of Cisco Technology, Inc.
 AdGuard and the AdGuard logo are trademarks of Adguard Software Limited.
 Quad9 and the Quad9 logo are trademarks of the Quad9 Foundation.
 Discord and the Discord logo are trademarks of Discord Inc.
-Telegram and the Telegram logo are trademarks of Telegram FZ-LLC.
+Telegram and the Telegram logo are trademarks of Telegram FZ-&#x2060;LLC.
 Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
 Ubuntu and the Ubuntu logo are trademarks of Canonical Ltd.
 Debian and the Debian logo are trademarks of Software in the Public Interest, Inc.
@@ -3212,7 +3196,7 @@ SUSE, openSUSE, and their logos are trademarks of SUSE LLC or its affiliates.
 AlmaLinux and the AlmaLinux logo are trademarks of the AlmaLinux OS Foundation.
 Arch Linux and the Arch Linux logo are trademarks of Levente Polyák and Judd Vinet.
 Kali Linux and the Kali Linux logo are trademarks of OffSec Services Limited.
-Wi-Fi® is a registered trademark of Wi-Fi Alliance.
+Wi-&#x2060;Fi® is a registered trademark of Wi-&#x2060;Fi Alliance.
 
 The other names and logos are trademarks of their owners.</value>
   </data>
@@ -3298,7 +3282,7 @@ The other names and logos are trademarks of their owners.</value>
     <value>Ultimate Performance</value>
   </data>
   <data name="NavigationItem_Gaming.Content" xml:space="preserve">
-    <value>Gaming</value>
+    <value>Gaming settings</value>
   </data>
   <data name="Preset_CS2.Text" xml:space="preserve">
     <value>Counter-Strike 2</value>
@@ -3328,7 +3312,7 @@ The other names and logos are trademarks of their owners.</value>
     <value>Check of the game configuration</value>
   </data>
   <data name="GameConfig_Description.Text" xml:space="preserve">
-    <value>Looks in autoexec.cfg and in the files it runs for commands that Counter-Strike 2 does not have: old ones from CS:GO and typing errors. Nothing is changed until you confirm it.</value>
+    <value>Looks in autoexec.cfg and in the files it runs for commands that Counter-&#x2060;Strike 2 does not have: old ones from CS:GO and typing errors. Nothing is changed until you confirm it.</value>
   </data>
   <data name="GameConfig_Check" xml:space="preserve">
     <value>Check</value>
@@ -3400,7 +3384,7 @@ The other names and logos are trademarks of their owners.</value>
     <value>Launch options</value>
   </data>
   <data name="GameLaunch_Description.Text" xml:space="preserve">
-    <value>Choose the options, copy the line and paste it in Steam: right-click the game, then Properties &gt; General &gt; Launch options. None of them raises FPS by itself.</value>
+    <value>Choose the options, copy the line and paste it in Steam: right-&#x2060;click the game, then Properties &gt; General &gt; Launch options. None of them raises FPS by itself.</value>
   </data>
   <data name="GameLaunch_Fullscreen" xml:space="preserve">
     <value>Starts the game in fullscreen mode.</value>
@@ -3418,7 +3402,7 @@ The other names and logos are trademarks of their owners.</value>
     <value>Copy</value>
   </data>
   <data name="GameLaunch_Useless.Text" xml:space="preserve">
-    <value>The options -tickrate 128, +mat_queue_mode 2, +cl_forcepreload 1 and +cl_updaterate 128 from guides do not work in Counter-Strike 2.
+    <value>The options -tickrate 128, +mat_queue_mode 2, +cl_forcepreload 1 and +cl_updaterate 128 from guides do not work in Counter-&#x2060;Strike 2.
 Do not add -threads: with it, FPS is often lower. Do not add -allow_third_party_software either: it turns off the trusted mode of the game.</value>
   </data>
   <data name="UIModel_GameMode_Title" xml:space="preserve">
@@ -3443,7 +3427,7 @@ Do not add -threads: with it, FPS is often lower. Do not add -allow_third_party_
     <value>If the game is short of FPS</value>
   </data>
   <data name="GameTips_Description.Text" xml:space="preserve">
-    <value>The settings of the game itself raise the average FPS most: lower the resolution, the anti-aliasing, and the shadow quality, and turn on FidelityFX Super Resolution.
+    <value>The settings of the game itself raise the average FPS most: lower the resolution, the anti-&#x2060;aliasing, and the shadow quality, and turn on FidelityFX Super Resolution.
 Other things help against stutters: close the programs you do not need, remove them from startup, and turn off the background recording of games in Steam.</value>
   </data>
   <data name="GameTips_Startup.Content" xml:space="preserve">
@@ -3730,9 +3714,6 @@ Other things help against stutters: close the programs you do not need, remove t
   </data>
   <data name="GameLaunchCheck_Description.Text" xml:space="preserve">
     <value>Looks for what is harmful or useless in the launch options of CS2 in Steam. It changes nothing in Steam: paste the finished line there yourself. If you have just changed the options, close Steam first, or the old line is checked.</value>
-  </data>
-  <data name="GameLaunchCheck_NoSteam" xml:space="preserve">
-    <value>Steam is not found on this PC.</value>
   </data>
   <data name="GameLaunchCheck_Empty" xml:space="preserve">
     <value>No launch options are set, so there is nothing to remove.</value>

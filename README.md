@@ -114,8 +114,8 @@ href="https://trendshift.io/repositories/7056"><img src="https://trendshift.io/a
 * The app does not change game files (only your own `autoexec.cfg` for Counter-Strike 2, and only when you tell it to) and does not interfere with anti-cheats such as [VAC](https://help.steampowered.com/faqs/view/571A-97DA-70E9-FF74#whatisvac) and Easy Anti-Cheat
 * Configure Windows privacy, security, and personalization: File Explorer, the taskbar, Start, appearance
 * [Turn off the telemetry of other apps](#telemetry-of-other-apps): Microsoft Edge, Firefox, Visual Studio Code, AMD, Intel, and NVIDIA software, and more
-* Games: a check of the monitor, the memory and the graphics card, a search for harmful and useless tweaks of other optimizers and their return to the Windows defaults, a check of the configuration and the launch options of Counter-Strike 2
-* Configure Windows AI: Recall, Click to Do, Copilot in Notepad, Paint, Microsoft 365 apps, and Microsoft Edge
+* Gaming settings: a check of the monitor, the memory and the graphics card, a search for harmful and useless tweaks of other optimizers and their return to the Windows defaults, a check of the configuration and the launch options of Counter-Strike 2
+* Configure Windows AI: Copilot in Notepad, Paint, Microsoft 365 apps, and Microsoft Edge, and on Copilot+ PCs also Recall and Click to Do
 * Uninstall UWP apps showing their localized names and icons
 * Uninstall OneDrive
 * Applied registry policies are displayed in the Local Group Policy Editor snap-in (gpedit.msc)
@@ -211,8 +211,8 @@ The description of each setting says which data is no longer sent and which stil
 | Search, restore points                                       | ✔    | ✔   |
 | Returning any setting to the Windows default                 | ✔    | ✔   |
 | Search for unused installer files, old drivers, and driver installer leftovers on the `Windows maintenance` page | ✔ | ✔ |
-| Checks on the `Gaming` page: the PC, tweaks left by other programs with a return to the Windows values, the config and the launch options of Counter-Strike 2 | ✔ | ✔ |
-| The settings of the `System`, `UWP apps`, `Gaming`, `Windows maintenance` pages |      | ✔   |
+| Checks on the `Gaming settings` page: the PC, tweaks left by other programs with a return to the Windows values, the config and the launch options of Counter-Strike 2 | ✔ | ✔ |
+| The settings of the `System`, `UWP apps`, `Gaming settings`, `Windows maintenance` pages |      | ✔   |
 | Removing what the search has found, fixing the Counter-Strike 2 config |      | ✔   |
 | Presets: ready-made, import, and export                      |      | ✔   |
 | Applying presets from the command line                       |      | ✔   |

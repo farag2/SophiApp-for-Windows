@@ -1313,9 +1313,6 @@ Brave может показывать, что им управляет орган
   <data name="AppName_Notepad" xml:space="preserve">
     <value>Блокнот</value>
   </data>
-  <data name="AppName_WindowsSandbox" xml:space="preserve">
-    <value>Песочница Windows</value>
-  </data>
   <data name="AppName_WindowsTerminal" xml:space="preserve">
     <value>Терминал Windows</value>
   </data>
@@ -1492,21 +1489,8 @@ Brave может показывать, что им управляет орган
     <value>.NET 11 нужен приложениям, созданным для этой версии, даже если установлены другие версии .NET. Это выпуск STS (Standard Term Support, стандартный срок поддержки).
 Установщик будет скачан с сервера Microsoft (требуется соединение с интернетом).</value>
   </data>
-  <data name="UIModel_WindowsSandbox_Title" xml:space="preserve">
-    <value>Включить Песочницу Windows</value>
-  </data>
-  <data name="UIModel_WindowsSandbox_Description" xml:space="preserve">
-    <value>Песочница Windows — временный рабочий стол для безопасного запуска программ. Все, что в ней установлено, не затрагивает основную систему и удаляется при закрытии.
-Нужны редакция Pro, Enterprise или Education и виртуализация, включенная в UEFI. Необходима перезагрузка.</value>
-  </data>
-  <data name="UIModel_Exception_WindowsSandbox_UndefinedState" xml:space="preserve">
-    <value>Состояние Песочницы Windows не определено.</value>
-  </data>
   <data name="UIModel_Exception_VirtualizationDisabled" xml:space="preserve">
     <value>Включите виртуализацию в UEFI.</value>
-  </data>
-  <data name="UIModel_Exception_WindowsSandbox_UnsupportedEdition" xml:space="preserve">
-    <value>Домашняя редакция Windows не поддерживает функцию "{0}".</value>
   </data>
   <data name="UIModel_Recall_Title" xml:space="preserve">
     <value>Недавнее (Recall)</value>
@@ -1933,7 +1917,7 @@ Microsoft Edge будет показывать, что им управляет �
     <value>Домашняя редакция Windows не поддерживает оснастку Редактора локальной групповой политики (gpedit.msc).</value>
   </data>
   <data name="UwpPage_UwpAppsNotFound.Message" xml:space="preserve">
-    <value>Нет UWP-приложений, которые можно удалить.</value>
+    <value>Нет UWP-&#x2060;приложений, которые можно удалить.</value>
   </data>
   <data name="PageNote_UwpApps_Title" xml:space="preserve">
     <value>UWP-приложения</value>
@@ -2583,7 +2567,7 @@ Microsoft Edge будет показывать, что им управляет �
     <value>Параметры Windows по умолчанию</value>
   </data>
   <data name="SettingsPage_Reset.Description" xml:space="preserve">
-    <value>Вернуть параметрам из этой программы значения чистой Windows. Удаленные UWP-приложения не восстанавливаются.</value>
+    <value>Вернуть параметрам из этой программы значения чистой Windows. Удаленные UWP-&#x2060;приложения не восстанавливаются.</value>
   </data>
   <data name="Button_ResetToDefaults.Content" xml:space="preserve">
     <value>Сбросить</value>
@@ -2913,7 +2897,7 @@ Microsoft Edge будет показывать, что им управляет �
     <value>Редакция Pro</value>
   </data>
   <data name="License_Details_Free" xml:space="preserve">
-    <value>Страницы «Система», «UWP-приложения», «Игры» и «Обслуживание Windows», пресеты и запуск из командной строки входят в редакцию Pro.</value>
+    <value>Страницы «Система», «UWP-приложения», «Настройки для игр» и «Обслуживание Windows», пресеты и запуск из командной строки входят в редакцию Pro.</value>
   </data>
   <data name="License_Details_Pro" xml:space="preserve">
     <value>Обновления до {0}. Версии, выпущенные до этого дня, остаются в редакции Pro навсегда.</value>
@@ -3001,7 +2985,7 @@ Pro работает и без интернета, но через месяц п
     <value>Исправление конфига входит в редакцию Pro. Проверка и список доступны в любой редакции.</value>
   </data>
   <data name="License_Upgrade_Has" xml:space="preserve">
-    <value>В редакции Pro есть страницы «Система», «UWP-приложения», «Игры» и «Обслуживание Windows», пресеты и применение пресетов из командной строки.</value>
+    <value>В редакции Pro есть страницы «Система», «UWP-приложения», «Настройки для игр» и «Обслуживание Windows», пресеты и применение пресетов из командной строки.</value>
   </data>
   <data name="License_Upgrade_Terms" xml:space="preserve">
     <value>Одна покупка, без подписки. Одна лицензия — один ПК, для нескольких ПК вы получите один ключ на все. В лицензию входит год обновлений. Версии, выпущенные за этот год, остаются в редакции Pro навсегда.</value>
@@ -3189,11 +3173,11 @@ GitHub и логотип GitHub являются товарными знакам
 LinkedIn и логотип LinkedIn являются товарными знаками LinkedIn Corporation.
 AMD, Radeon, FidelityFX и логотип AMD являются товарными знаками Advanced Micro Devices, Inc.
 Intel и логотип Intel являются товарными знаками Intel Corporation или ее дочерних компаний.
-NVIDIA, G-SYNC и логотип NVIDIA являются товарными знаками NVIDIA Corporation.
+NVIDIA, G-&#x2060;SYNC и логотип NVIDIA являются товарными знаками NVIDIA Corporation.
 Qualcomm является товарным знаком Qualcomm Incorporated.
 Realtek является товарным знаком Realtek Semiconductor Corp.
-Counter-Strike и Steam являются товарными знаками Valve Corporation.
-Easy Anti-Cheat является товарным знаком Epic Games, Inc.
+Counter-&#x2060;Strike и Steam являются товарными знаками Valve Corporation.
+Easy Anti-&#x2060;Cheat является товарным знаком Epic Games, Inc.
 Adobe, Acrobat и логотип Acrobat являются товарными знаками Adobe Inc.
 Firefox, Thunderbird и их логотипы являются товарными знаками Mozilla Foundation.
 Brave и логотип Brave являются товарными знаками Brave Software, Inc.
@@ -3203,7 +3187,7 @@ OpenDNS и логотип OpenDNS являются товарными знака
 AdGuard и логотип AdGuard являются товарными знаками Adguard Software Limited.
 Quad9 и логотип Quad9 являются товарными знаками Quad9 Foundation.
 Discord и логотип Discord являются товарными знаками Discord Inc.
-Telegram и логотип Telegram являются товарными знаками Telegram FZ-LLC.
+Telegram и логотип Telegram являются товарными знаками Telegram FZ-&#x2060;LLC.
 Linux® является зарегистрированным товарным знаком Linus Torvalds в США и других странах.
 Ubuntu и логотип Ubuntu являются товарными знаками Canonical Ltd.
 Debian и логотип Debian являются товарными знаками Software in the Public Interest, Inc.
@@ -3212,7 +3196,7 @@ SUSE, openSUSE и их логотипы являются товарными зн
 AlmaLinux и логотип AlmaLinux являются товарными знаками AlmaLinux OS Foundation.
 Arch Linux и логотип Arch Linux являются товарными знаками Levente Polyák и Judd Vinet.
 Kali Linux и логотип Kali Linux являются товарными знаками OffSec Services Limited.
-Wi-Fi® является зарегистрированным товарным знаком Wi-Fi Alliance.
+Wi-&#x2060;Fi® является зарегистрированным товарным знаком Wi-&#x2060;Fi Alliance.
 
 Остальные названия и логотипы являются товарными знаками их владельцев.</value>
   </data>
@@ -3298,7 +3282,7 @@ Wi-Fi® является зарегистрированным товарным �
     <value>Максимальная производительность</value>
   </data>
   <data name="NavigationItem_Gaming.Content" xml:space="preserve">
-    <value>Игры</value>
+    <value>Настройки для игр</value>
   </data>
   <data name="Preset_CS2.Text" xml:space="preserve">
     <value>Counter-Strike 2</value>
@@ -3328,7 +3312,7 @@ Wi-Fi® является зарегистрированным товарным �
     <value>Проверка конфига игры</value>
   </data>
   <data name="GameConfig_Description.Text" xml:space="preserve">
-    <value>Ищет в autoexec.cfg и в файлах, которые он запускает, команды, которых в Counter-Strike 2 нет: старые из CS:GO и опечатки. Без вашего подтверждения ничего не меняется.</value>
+    <value>Ищет в autoexec.cfg и в файлах, которые он запускает, команды, которых в Counter-&#x2060;Strike 2 нет: старые из CS:GO и опечатки. Без вашего подтверждения ничего не меняется.</value>
   </data>
   <data name="GameConfig_Check" xml:space="preserve">
     <value>Проверить</value>
@@ -3418,7 +3402,7 @@ Wi-Fi® является зарегистрированным товарным �
     <value>Копировать</value>
   </data>
   <data name="GameLaunch_Useless.Text" xml:space="preserve">
-    <value>Параметры -tickrate 128, +mat_queue_mode 2, +cl_forcepreload 1 и +cl_updaterate 128 из гайдов в Counter-Strike 2 не действуют.
+    <value>Параметры -tickrate 128, +mat_queue_mode 2, +cl_forcepreload 1 и +cl_updaterate 128 из гайдов в Counter-&#x2060;Strike 2 не действуют.
 Не добавляйте -threads: с ним FPS часто ниже. Не добавляйте и -allow_third_party_software: он отключает доверенный режим игры.</value>
   </data>
   <data name="UIModel_GameMode_Title" xml:space="preserve">
@@ -3465,7 +3449,7 @@ Wi-Fi® является зарегистрированным товарным �
     <value>Проверка монитора, памяти и видеокарты</value>
   </data>
   <data name="GamePc_Description.Text" xml:space="preserve">
-    <value>Показывает, из-за чего ПК работает в играх медленнее, чем может: низкая частота монитора, память без профиля XMP или EXPO или в одном канале, монитор, подключенный не к той видеокарте. Ничего не меняет.</value>
+    <value>Показывает, из-&#x2060;за чего ПК работает в играх медленнее, чем может: низкая частота монитора, память без профиля XMP или EXPO или в одном канале, монитор, подключенный не к той видеокарте. Ничего не меняет.</value>
   </data>
   <data name="GamePc_Found" xml:space="preserve">
     <value>Можно улучшить: {0}.</value>
@@ -3730,9 +3714,6 @@ Wi-Fi® является зарегистрированным товарным �
   </data>
   <data name="GameLaunchCheck_Description.Text" xml:space="preserve">
     <value>Ищет в параметрах запуска CS2 в Steam вредное и бесполезное. В Steam ничего не меняет: готовую строку вставьте туда сами. Если вы только что изменили параметры, сначала закройте Steam, иначе проверится старая строка.</value>
-  </data>
-  <data name="GameLaunchCheck_NoSteam" xml:space="preserve">
-    <value>Steam на этом ПК не найден.</value>
   </data>
   <data name="GameLaunchCheck_Empty" xml:space="preserve">
     <value>Параметры запуска не заданы, убирать нечего.</value>
